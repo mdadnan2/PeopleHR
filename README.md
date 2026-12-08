@@ -1,0 +1,36 @@
+# People HR Analysis
+
+## Purpose
+
+Read-only functional and technical discovery of the authenticated People HR
+portal, to inform a separately proposed HRMS implementation.
+
+## Safety and evidence rules
+
+- Production inspection is strictly read-only.
+- Do not activate actions that submit, save, approve, reject, upload, download,
+  or alter filters, settings, attendance, or records.
+- Label findings `OBSERVED`, `INFERRED`, or `UNKNOWN`.
+- Do not record employee names, contact details, salary values, or other
+  personal information. Raw browser snapshots may contain such data and must
+  remain local and access-restricted.
+- Proposed designs describe the replacement HRMS, not the original portal.
+
+## Progress
+
+Dashboard documentation is the first completed module. Other modules are
+identified in [01-discovery-register.md](./01-discovery-register.md) and will
+be documented incrementally.
+
+## Documents
+
+- [Project overview](./00-project-overview.md)
+- [Discovery register](./01-discovery-register.md)
+- [Functional requirements](./02-functional-requirements.md)
+- [Business rules](./03-business-rules.md)
+- [RBAC matrix](./04-rbac-matrix.md)
+- [System architecture](./05-system-architecture.md)
+- [Database design](./06-database-design.md)
+- [API specification](./07-api-specification.md)
+- [Open questions](./08-open-questions.md)
+- [Dashboard module](./modules/dashboard.md)
