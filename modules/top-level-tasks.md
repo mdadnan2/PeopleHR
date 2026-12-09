@@ -65,7 +65,8 @@ opened.
 ## 5. Functional analysis and requirement
 
 - **VERIFIED:** `TTASK-FR-001` records the Employee session's ability to
-  reach Top-level Tasks through primary navigation.
+  reach Top-level Tasks through primary navigation; `TTASK-FR-002` records
+  the verified navigation among its seven visible submodules.
 - **UNKNOWN:** Task titles, descriptions, categories, owners, assignees,
   due dates, statuses, attachments, comments, assignment, completion,
   filtering, notifications, and persistence were not established.
@@ -96,15 +97,17 @@ endpoint is proposed. See [API specification](../07-api-specification.md).
 ## 8. Diagram and workflow
 
 The [Top-level Tasks diagram](../diagrams/top-level-tasks.md) and
-[navigation record](../workflows/README.md) show only the verified primary
-navigation path. No task lifecycle, assignment, status, approval, or
-notification workflow is inferred.
+[navigation record](../workflows/README.md) show the verified primary
+navigation path and the seven visible Tasks subnavigation destinations. They
+do not establish submodule semantics or imply a task lifecycle, assignment,
+status, approval, or notification workflow.
 
 ## 9. Open questions
 
-See `TTASK-UNK-001` through `TTASK-UNK-008` in
+See `TTASK-UNK-001` through `TTASK-UNK-015` in
 [open questions](../08-open-questions.md). They cover page structure,
-task/list semantics and content, controls, permissions, behavior, page
+task/list content and semantics, submodule membership, controls and their
+effects, permissions and role availability, behavior, page
 states/accessibility, and original data/API design.
 
 ## 10. Evidence and privacy limitations
