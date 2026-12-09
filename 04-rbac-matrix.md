@@ -107,3 +107,14 @@ authorization for any action.
 
 Navigation visibility does not establish access to tax information, data
 scope, or authorization for any declaration or proof action.
+
+## Me → Salary Loan
+
+| Capability | Employee | Manager | HR | Administrator | Evidence |
+|---|---|---|---|---|---|
+| Navigate to Me → Salary Loan in the inspected session | VERIFIED for the available Employee account | UNKNOWN | UNKNOWN | UNKNOWN | `FYHBA-SLOAN-001`, `FYHBA-SLOAN-002` |
+| View loan or financial information | UNKNOWN; content was not inspected | UNKNOWN | UNKNOWN | UNKNOWN | `FYHBA-SLOAN-002` |
+| Apply for, edit, submit, approve, or process a loan | UNKNOWN; no loan-related action was activated | UNKNOWN | UNKNOWN | UNKNOWN | `FYHBA-SLOAN-002` |
+
+Navigation visibility does not establish access to loan information, data
+scope, or authorization for any financial or document action.

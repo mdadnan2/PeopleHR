@@ -148,3 +148,16 @@ for its restricted location and sanitized evidence references.
 | TDS-UNK-006 | UNKNOWN | What tax calculations, declaration rules, validation, proof requirements, or financial-year rules apply? None were established by safe inspection. |
 | TDS-UNK-007 | UNKNOWN | What loading, empty, error, and accessibility states apply? Content text and control labels were not inspected. |
 | TDS-UNK-008 | UNKNOWN | What are the original TDS Declaration data ownership, database schema, API contracts, and integrations? No database or API was inspected. |
+
+## Me → Salary Loan
+
+| Question ID | Classification | Open question |
+|---|---|---|
+| SLOAN-UNK-001 | UNKNOWN | What safe, generic headings and content structure are intended for this view? Heading text and content-bearing elements were not inspected. |
+| SLOAN-UNK-002 | UNKNOWN | What information and functionality, if any, does Me → Salary Loan provide beyond the verified navigation entry? Sensitive content was not inspected. |
+| SLOAN-UNK-003 | UNKNOWN | What loan records, if any, are represented, and how are they organized? No record or repayment entry was opened or inspected. |
+| SLOAN-UNK-004 | UNKNOWN | What loan-related actions or documents, if any, are available, and what are their behavior and authorization requirements? No action was activated. |
+| SLOAN-UNK-005 | UNKNOWN | What loan information may the Employee session view, and what are the Manager, HR, and Administrator permissions and data scopes? |
+| SLOAN-UNK-006 | UNKNOWN | What eligibility, loan terms, interest, repayment, deduction, required-document, or validation rules apply? None were established by safe inspection. |
+| SLOAN-UNK-007 | UNKNOWN | What loading, empty, error, and accessibility states apply? Content text and control labels were not inspected. |
+| SLOAN-UNK-008 | UNKNOWN | What are the original Salary Loan data ownership, database schema, API contracts, and integrations? No database or API was inspected. |

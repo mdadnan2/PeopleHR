@@ -83,3 +83,9 @@ No tax-domain or validation business rule was confirmed. Tax calculations,
 declarations, proof requirements, financial-year rules, and validation remain
 **UNKNOWN**. No tax values, declaration options, or proof information were
 inspected.
+
+## Me → Salary Loan
+
+No loan-domain or validation business rule was confirmed. Loan eligibility,
+terms, interest, repayment, salary deductions, required documents, and
+validation remain **UNKNOWN**. No loan or financial values were inspected.

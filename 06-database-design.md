@@ -133,3 +133,10 @@ No tax declaration fields, financial values, proof metadata, record
 relationships, or data ownership were established by the privacy-safe
 inspection. The original database schema is **UNKNOWN**. No replacement tax
 entity or attributes are proposed from the available evidence.
+
+## Me → Salary Loan data concepts
+
+No loan fields, financial values, document metadata, record relationships, or
+data ownership were established by the privacy-safe inspection. The original
+database schema is **UNKNOWN**. No replacement loan entity or attributes are
+proposed from the available evidence.

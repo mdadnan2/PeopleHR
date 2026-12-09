@@ -25,6 +25,8 @@ reproduced in shareable evidence.
 | `FYHBA-MTH-002` | Me → Thanks view structure | Sanitized DOM-derived structural transcription | [FYHBA-MTH-002-thanks-dom.redacted.md](./FYHBA-MTH-002-thanks-dom.redacted.md) | Value-free structure and navigation metadata; no posts, comments, or personal content transcribed. | Sanitized transcription only; no raw DOM or appreciation content included. | [Thanks module](../modules/employee-thanks.md), [requirements](../02-functional-requirements.md), [RBAC](../04-rbac-matrix.md). |
 | `FYHBA-TDS-001` | Me → TDS Declaration navigation | Playwright element screenshot | [FYHBA-TDS-001.png](../screenshots/FYHBA-TDS-001.png) | Cropped to the active Me secondary-navigation TDS Declaration link only; excludes declaration content. | Sanitized by capture scope; no tax, financial, or employee content visible. | [TDS Declaration module](../modules/employee-tds-declaration.md), [discovery register](../01-discovery-register.md). |
 | `FYHBA-TDS-002` | Me → TDS Declaration view structure | Sanitized DOM-derived structural transcription | [FYHBA-TDS-002-tds-dom.redacted.md](./FYHBA-TDS-002-tds-dom.redacted.md) | Value-free structure and navigation metadata; no tax, financial, proof, or personal content transcribed. | Sanitized transcription only; no raw DOM or declaration content included. | [TDS Declaration module](../modules/employee-tds-declaration.md), [requirements](../02-functional-requirements.md), [RBAC](../04-rbac-matrix.md). |
+| `FYHBA-SLOAN-001` | Me → Salary Loan navigation | Playwright element screenshot | [FYHBA-SLOAN-001.png](../screenshots/FYHBA-SLOAN-001.png) | Cropped to the active Me secondary-navigation Salary Loan link only; excludes loan content. | Sanitized by capture scope; no loan, financial, or employee content visible. | [Salary Loan module](../modules/employee-salary-loan.md), [discovery register](../01-discovery-register.md). |
+| `FYHBA-SLOAN-002` | Me → Salary Loan view structure | Sanitized DOM-derived structural transcription | [FYHBA-SLOAN-002-salary-loan-dom.redacted.md](./FYHBA-SLOAN-002-salary-loan-dom.redacted.md) | Value-free structure and navigation metadata; no loan, financial, document, or personal content transcribed. | Sanitized transcription only; no raw DOM or loan content included. | [Salary Loan module](../modules/employee-salary-loan.md), [requirements](../02-functional-requirements.md), [RBAC](../04-rbac-matrix.md). |
 
 ## Capture context
 
@@ -74,3 +76,10 @@ reproduced in shareable evidence.
   structure and the verified navigation state; tax values, option labels,
   declarations, proofs, and non-navigation link labels were not inspected.
   Raw browser captures remain private under `.playwright-mcp/`.
+- **Me → Salary Loan capture:** Captured 2026-12-09 from
+  `https://fyhba.peopleapps.in/Pages/LeftSegment/MyDetails.aspx` in the
+  authenticated Employee session. `FYHBA-SLOAN-001` is cropped to the active
+  Me secondary-navigation link only. `FYHBA-SLOAN-002` records aggregate
+  structure and the verified navigation state; loan records, financial
+  values, repayment details, documents, and non-navigation link labels were
+  not inspected. Raw browser captures remain private under `.playwright-mcp/`.

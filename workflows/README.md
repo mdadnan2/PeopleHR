@@ -166,3 +166,19 @@ tax-related control was activated.
 
 **Not verified:** Any declaration, tax calculation, proof, validation,
 submission, confirmation, or approval workflow.
+
+## Me → Salary Loan — verified read-only navigation
+
+```mermaid
+flowchart LR
+    A[Authenticated Employee session] --> B[Me primary navigation]
+    B --> C[Select Me secondary-navigation Salary Loan]
+    C --> D[Salary Loan link becomes active]
+```
+
+**Evidence:** `FYHBA-SLOAN-001` and `FYHBA-SLOAN-002`. Only the Me secondary
+navigation item was selected. No loan record, repayment entry, or document
+was opened; no financial or data-changing control was activated.
+
+**Not verified:** Any loan application, approval, disbursement, repayment,
+deduction, document, or other financial workflow.

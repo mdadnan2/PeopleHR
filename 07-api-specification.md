@@ -91,3 +91,10 @@ No production endpoint was called or inferred from the page URL. The original
 Me → TDS Declaration API, request/response contracts, and permissions remain
 **UNKNOWN**. No replacement endpoint is proposed because declaration data,
 ownership, and authorization requirements were not established safely.
+
+## Me → Salary Loan — API boundary
+
+No production endpoint was called or inferred from the page URL. The original
+Me → Salary Loan API, request/response contracts, and permissions remain
+**UNKNOWN**. No replacement endpoint is proposed because loan data, ownership,
+and authorization requirements were not established safely.

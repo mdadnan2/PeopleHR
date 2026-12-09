@@ -19,10 +19,10 @@ portal, to inform a separately proposed HRMS implementation.
 ## Progress
 
 Dashboard, Me → Personal, Me → Contacts, Me → Skills, Me → Salary Details,
-Me → Planner, Me → Expenses, Me → Documents, Me → Thanks, and Me → TDS
-Declaration are documented from read-only inspection. Other modules are
-identified in [01-discovery-register.md](./01-discovery-register.md) and will
-be documented incrementally.
+Me → Planner, Me → Expenses, Me → Documents, Me → Thanks, Me → TDS
+Declaration, and Me → Salary Loan are documented from read-only inspection.
+Other modules are identified in [01-discovery-register.md](./01-discovery-register.md)
+and will be documented incrementally.
 
 ## Documents
 
@@ -45,4 +45,5 @@ be documented incrementally.
 - [Me → Documents module](./modules/employee-documents.md)
 - [Me → Thanks module](./modules/employee-thanks.md)
 - [Me → TDS Declaration module](./modules/employee-tds-declaration.md)
+- [Me → Salary Loan module](./modules/employee-salary-loan.md)
 - [Evidence register](./evidence/evidence-register.md)

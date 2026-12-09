@@ -65,3 +65,9 @@ inferred; the separate top-level Thanks destination was not opened.
 [Employee TDS Declaration diagram](./employee-tds-declaration.md) shows only
 the verified Me → TDS Declaration navigation path. No declaration, proof,
 tax, or payroll workflow is inferred.
+
+## Me → Salary Loan
+
+[Employee Salary Loan diagram](./employee-salary-loan.md) shows only the
+verified Me → Salary Loan navigation path. Loan records, financial
+information, documents, and workflows are not inferred.

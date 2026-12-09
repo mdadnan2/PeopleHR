@@ -13,7 +13,7 @@
 | Me — Skills | Documented | Employee-session inspection; see [module notes](./modules/employee-skills.md) and evidence IDs `FYHBA-SKL-001`–`FYHBA-SKL-002`. |
 | Me — Thanks | Documented | Employee-session inspection; see [module notes](./modules/employee-thanks.md) and evidence IDs `FYHBA-MTH-001`–`FYHBA-MTH-002`. Appreciation content was not inspected. The separate top-level Thanks module was not opened. |
 | Me — TDS Declaration | Documented | Employee-session inspection; see [module notes](./modules/employee-tds-declaration.md) and evidence IDs `FYHBA-TDS-001`–`FYHBA-TDS-002`. Tax and declaration content was not inspected; unrelated top-level tax/payroll destinations were not opened. |
-| Me — Salary Loan | Identified; detailed documentation pending | Secondary section visible in Me navigation. |
+| Me — Salary Loan | Documented | Employee-session inspection; see [module notes](./modules/employee-salary-loan.md) and evidence IDs `FYHBA-SLOAN-001`–`FYHBA-SLOAN-002`. Loan and financial content was not inspected; unrelated top-level destinations were not opened. |
 | Documents | Identified; detailed documentation pending | Previously observed company-document page with no documents listed. |
 | Thanks | Identified; detailed documentation pending | Previously observed posts and Give Thanks / Add Comment affordances. |
 | Planner | Identified; detailed documentation pending | Previously observed annual calendar and event/task filters. |
@@ -118,3 +118,10 @@
 |---|---|---|---|
 | TDS-OBS-001 | VERIFIED | An authenticated Employee session can navigate to TDS Declaration within the Me secondary navigation; it becomes active and the URL remains `MyDetails.aspx`. | `FYHBA-TDS-001`, `FYHBA-TDS-002` |
 | TDS-OBS-002 | OBSERVED | The view has one visible section and three heading elements; no visible native form, table, button, input, or textarea was found. One native select and 23 visible links were detected. No control values or labels beyond navigation were inspected. | `FYHBA-TDS-002` |
+
+## Me → Salary Loan findings
+
+| Finding ID | Classification | Summary | Evidence |
+|---|---|---|---|
+| SLOAN-OBS-001 | VERIFIED | An authenticated Employee session can navigate to Salary Loan within the Me secondary navigation; it becomes active and the URL remains `MyDetails.aspx`. | `FYHBA-SLOAN-001`, `FYHBA-SLOAN-002` |
+| SLOAN-OBS-002 | OBSERVED | The view has one visible section and three heading elements; no visible native form, table, button, input, select, or textarea was found. There are 27 visible links. Heading text and non-navigation link labels were not inspected. | `FYHBA-SLOAN-002` |
