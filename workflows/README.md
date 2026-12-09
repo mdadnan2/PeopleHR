@@ -200,3 +200,20 @@ opened, and no document action was activated.
 **Not verified:** Any document content, metadata, access scope, upload,
 download, preview, print, export, sharing, approval, retention, or storage
 workflow.
+
+## Top-level Thanks — verified read-only navigation
+
+```mermaid
+flowchart LR
+    A[Authenticated Employee session] --> B[Top-level primary navigation]
+    B --> C[Select Thanks]
+    C --> D[Top-level Thanks becomes active]
+```
+
+**Evidence:** `FYHBA-TTHANK-001` and `FYHBA-TTHANK-002`. Only the primary
+navigation Thanks item was selected. Me → Thanks is a separate destination.
+No post, comment, or profile was opened, and no content-level action was
+activated.
+
+**Not verified:** Any appreciation content, posting, commenting, reaction,
+sharing, moderation, notification, or other interaction workflow.

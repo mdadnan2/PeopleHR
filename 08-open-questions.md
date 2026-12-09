@@ -174,3 +174,16 @@ for its restricted location and sanitized evidence references.
 | TDOC-UNK-006 | UNKNOWN | What document types, categories, formats, access, retention, deletion, or validation rules apply? None were established safely. |
 | TDOC-UNK-007 | UNKNOWN | What loading, empty, error, and accessibility states apply? Content text and control labels were not inspected. |
 | TDOC-UNK-008 | UNKNOWN | What are the original top-level Documents data ownership, database schema, API contracts, storage design, and integrations? No database or API was inspected. |
+
+## Top-level Thanks
+
+| Question ID | Classification | Open question |
+|---|---|---|
+| TTHANK-UNK-001 | UNKNOWN | What safe, generic headings and content structure are intended for this destination? Heading text and content-bearing elements were not inspected. |
+| TTHANK-UNK-002 | UNKNOWN | What appreciation information, if any, does top-level Thanks present, and how is it organized? No post or comment was inspected. |
+| TTHANK-UNK-003 | UNKNOWN | Which content-level actions, if any, are available, and what are their purposes and authorization requirements? No action was activated. |
+| TTHANK-UNK-004 | UNKNOWN | What appreciation or employee-specific content may the Employee session view, and what are the Manager, HR, and Administrator permissions and data scopes? |
+| TTHANK-UNK-005 | UNKNOWN | What categories, posting, commenting, reactions, sharing, moderation, notification, or content-lifecycle rules apply? None were established safely. |
+| TTHANK-UNK-006 | UNKNOWN | What loading, empty, error, and accessibility states apply? Content text and control labels were not inspected. |
+| TTHANK-UNK-007 | UNKNOWN | What are the intended names and keyboard interactions of the visible content links and controls? No content-level element was inspected or activated. |
+| TTHANK-UNK-008 | UNKNOWN | What are the original top-level Thanks data ownership, database schema, API contracts, and integrations? No database or API was inspected. |

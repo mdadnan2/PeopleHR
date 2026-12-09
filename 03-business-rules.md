@@ -95,3 +95,10 @@ validation remain **UNKNOWN**. No loan or financial values were inspected.
 No document-domain or validation business rule was confirmed. Document
 types, categories, access, sharing, approval, retention, and deletion rules
 remain **UNKNOWN**. No document content or metadata was inspected.
+
+## Top-level Thanks
+
+No appreciation-domain or validation business rule was confirmed.
+Categories, posting, commenting, reactions, moderation, notifications,
+content lifecycle, and retention remain **UNKNOWN**. No appreciation content
+was inspected.

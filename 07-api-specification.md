@@ -105,3 +105,10 @@ No production endpoint was called or inferred from the page URL. The original
 top-level Documents API, request/response contracts, and permissions remain
 **UNKNOWN**. No replacement endpoint is proposed because document data,
 ownership, and authorization requirements were not established safely.
+
+## Top-level Thanks — API boundary
+
+No production endpoint was called or inferred from the page URL. The original
+top-level Thanks API, request/response contracts, and permissions remain
+**UNKNOWN**. No replacement endpoint is proposed because content, ownership,
+and authorization requirements were not established safely.

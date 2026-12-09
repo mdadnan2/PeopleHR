@@ -77,3 +77,9 @@ information, documents, and workflows are not inferred.
 [Top-level Documents diagram](./top-level-documents.md) shows only the
 verified primary-navigation path. It is separate from Me → Documents;
 document content, metadata, storage, and workflows are not inferred.
+
+## Top-level Thanks
+
+[Top-level Thanks diagram](./top-level-thanks.md) shows only the verified
+primary-navigation path. It is separate from Me → Thanks; appreciation
+content and interactions are not inferred.

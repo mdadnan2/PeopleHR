@@ -130,3 +130,15 @@ scope, or authorization for any financial or document action.
 Top-level navigation visibility does not establish document access, data
 scope, or authorization for any document action. Me → Documents is a separate
 navigation destination.
+
+## Top-level Thanks
+
+| Capability | Employee | Manager | HR | Administrator | Evidence |
+|---|---|---|---|---|---|
+| Navigate to top-level Thanks in the inspected session | VERIFIED for the available Employee account | UNKNOWN | UNKNOWN | UNKNOWN | `FYHBA-TTHANK-001`, `FYHBA-TTHANK-002` |
+| View appreciation or employee-specific content | UNKNOWN; content was not inspected | UNKNOWN | UNKNOWN | UNKNOWN | `FYHBA-TTHANK-002` |
+| Post, comment, react, share, or otherwise interact with content | UNKNOWN; no content-level action was activated | UNKNOWN | UNKNOWN | UNKNOWN | `FYHBA-TTHANK-002` |
+
+Primary-navigation visibility does not establish access to content, data
+scope, or authorization for any action. Me → Thanks is a separate
+navigation destination.

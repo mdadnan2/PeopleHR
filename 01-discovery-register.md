@@ -15,7 +15,7 @@
 | Me — TDS Declaration | Documented | Employee-session inspection; see [module notes](./modules/employee-tds-declaration.md) and evidence IDs `FYHBA-TDS-001`–`FYHBA-TDS-002`. Tax and declaration content was not inspected; unrelated top-level tax/payroll destinations were not opened. |
 | Me — Salary Loan | Documented | Employee-session inspection; see [module notes](./modules/employee-salary-loan.md) and evidence IDs `FYHBA-SLOAN-001`–`FYHBA-SLOAN-002`. Loan and financial content was not inspected; unrelated top-level destinations were not opened. |
 | Top-level Documents | Documented | Employee-session inspection; see [module notes](./modules/top-level-documents.md) and evidence IDs `FYHBA-TDOC-001`–`FYHBA-TDOC-002`. This primary-navigation destination is separate from Me → Documents. No document rows or cards were inspected and no empty state was established. |
-| Thanks | Identified; detailed documentation pending | Previously observed posts and Give Thanks / Add Comment affordances. |
+| Top-level Thanks | Documented | Employee-session inspection; see [module notes](./modules/top-level-thanks.md) and evidence IDs `FYHBA-TTHANK-001`–`FYHBA-TTHANK-002`. This primary-navigation destination is separate from Me → Thanks; appreciation content was not inspected. |
 | Planner | Identified; detailed documentation pending | Previously observed annual calendar and event/task filters. |
 | Tasks | Identified; detailed documentation pending | Previously observed task categories and empty list. |
 | Authorizations — Leave / Other Event Requests | Identified; detailed documentation pending | Previously observed request list and related filter controls. |
@@ -132,3 +132,10 @@
 |---|---|---|---|
 | TDOC-OBS-001 | VERIFIED | An authenticated Employee session can navigate to top-level Documents; the primary-navigation item becomes active. This destination is separate from Me → Documents. | `FYHBA-TDOC-001`, `FYHBA-TDOC-002` |
 | TDOC-OBS-002 | OBSERVED | The view has one visible heading element and no visible section elements; one form, one native button, and 17 links were detected. No visible native table, input, select, or textarea was found. Heading text and all document content/metadata were not inspected. | `FYHBA-TDOC-002` |
+
+## Top-level Thanks findings
+
+| Finding ID | Classification | Summary | Evidence |
+|---|---|---|---|
+| TTHANK-OBS-001 | VERIFIED | An authenticated Employee session can navigate to top-level Thanks; the primary-navigation item becomes active. This destination is separate from Me → Thanks. | `FYHBA-TTHANK-001`, `FYHBA-TTHANK-002` |
+| TTHANK-OBS-002 | OBSERVED | The view has one visible heading and one section; one form, one native table, 19 links, two native list elements, and seven image elements were detected. No visible native button, input, select, or textarea was found. No post, comment, or image content was inspected. | `FYHBA-TTHANK-002` |

@@ -29,6 +29,8 @@ reproduced in shareable evidence.
 | `FYHBA-SLOAN-002` | Me → Salary Loan view structure | Sanitized DOM-derived structural transcription | [FYHBA-SLOAN-002-salary-loan-dom.redacted.md](./FYHBA-SLOAN-002-salary-loan-dom.redacted.md) | Value-free structure and navigation metadata; no loan, financial, document, or personal content transcribed. | Sanitized transcription only; no raw DOM or loan content included. | [Salary Loan module](../modules/employee-salary-loan.md), [requirements](../02-functional-requirements.md), [RBAC](../04-rbac-matrix.md). |
 | `FYHBA-TDOC-001` | Top-level Documents navigation | Playwright element screenshot | [FYHBA-TDOC-001.png](../screenshots/FYHBA-TDOC-001.png) | Cropped to the active top-level primary-navigation Documents link only; excludes document content. | Sanitized by capture scope; no document or personal content visible. | [Top-level Documents module](../modules/top-level-documents.md), [discovery register](../01-discovery-register.md). |
 | `FYHBA-TDOC-002` | Top-level Documents view structure | Sanitized DOM-derived structural transcription | [FYHBA-TDOC-002-top-level-documents-dom.redacted.md](./FYHBA-TDOC-002-top-level-documents-dom.redacted.md) | Aggregate structure and navigation metadata only; no document rows, card text, metadata, or contents transcribed. | Sanitized transcription only; no raw DOM or document content included. | [Top-level Documents module](../modules/top-level-documents.md), [requirements](../02-functional-requirements.md), [RBAC](../04-rbac-matrix.md). |
+| `FYHBA-TTHANK-001` | Top-level Thanks navigation | Playwright element screenshot | [FYHBA-TTHANK-001.png](../screenshots/FYHBA-TTHANK-001.png) | Cropped to the active top-level primary-navigation Thanks link only; excludes appreciation content. | Sanitized by capture scope; no appreciation or employee content visible. | [Top-level Thanks module](../modules/top-level-thanks.md), [discovery register](../01-discovery-register.md). |
+| `FYHBA-TTHANK-002` | Top-level Thanks view structure | Sanitized DOM-derived structural transcription | [FYHBA-TTHANK-002-top-level-thanks-dom.redacted.md](./FYHBA-TTHANK-002-top-level-thanks-dom.redacted.md) | Aggregate structure and navigation metadata only; no posts, comments, or personal content transcribed. | Sanitized transcription only; no raw DOM or appreciation content included. | [Top-level Thanks module](../modules/top-level-thanks.md), [requirements](../02-functional-requirements.md), [RBAC](../04-rbac-matrix.md). |
 
 ## Capture context
 
@@ -93,3 +95,11 @@ reproduced in shareable evidence.
   metadata, and contents were not inspected. Me → Documents is a separate
   secondary-navigation destination. Raw browser captures remain private
   under `.playwright-mcp/`.
+- **Top-level Thanks capture:** Captured 2026-12-09 from
+  `https://fyhba.peopleapps.in/Pages/LeftSegment/Thanks.aspx` in the
+  authenticated Employee session. `FYHBA-TTHANK-001` is cropped to the
+  active primary-navigation Thanks link only. `FYHBA-TTHANK-002` records
+  aggregate structure and the verified navigation state; posts, comments,
+  employee details, and image content were not inspected. Me → Thanks is a
+  separate secondary-navigation destination. Raw browser captures remain
+  private under `.playwright-mcp/`.

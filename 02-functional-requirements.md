@@ -133,3 +133,13 @@ Priority is a proposed replacement-project priority, not an observed portal sett
 | TDOC-FR-001 | An authenticated Employee must be able to reach the top-level Documents destination through primary navigation. | `FYHBA-TDOC-001`, `FYHBA-TDOC-002` | VERIFIED | P1 — preserves observed Employee navigation. | Selecting the top-level primary-navigation Documents item marks it active; Me → Documents remains a separate destination. | Authentication and primary navigation. | What content and access scope does this destination provide? |
 
 No document access, upload, download, preview, print, export, sharing, or other operational workflow requirement is established by this inspection.
+
+## Top-level Thanks
+
+Priority is a proposed replacement-project priority, not an observed portal setting. Classification describes the source status; no appreciation behavior is inferred.
+
+| Requirement ID | Requirement description | Source evidence ID | Classification | Priority and justification | Acceptance criteria | Dependencies | Open questions |
+|---|---|---|---|---|---|---|---|
+| TTHANK-FR-001 | An authenticated Employee must be able to reach the top-level Thanks destination through primary navigation. | `FYHBA-TTHANK-001`, `FYHBA-TTHANK-002` | VERIFIED | P1 — preserves observed Employee navigation. | Selecting the top-level primary-navigation Thanks item marks it active; Me → Thanks remains a separate destination. | Authentication and primary navigation. | What content and access scope does this destination provide? |
+
+No appreciation content, posting, commenting, reaction, or other operational workflow requirement is established by this inspection.
