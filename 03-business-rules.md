@@ -21,3 +21,16 @@
 
 No assumptions are recorded as business rules. Any replacement behavior must
 be confirmed with stakeholders or documented from a safe test environment.
+
+## Me → Personal
+
+No Personal-domain business or validation rule was confirmed. The following
+is a directly observed presentation convention only; it must not be treated as
+proof of required-field validation.
+
+| Rule ID | Rule description | Evidence | Scope | Exceptions | Verification status |
+|---|---|---|---|---|---|
+| PER-BR-001 | The visible labels for First Name, Last Name, Job Role, Company, Location, Department, and Employment Type include an asterisk. | `FYHBA-PER-002` | Personal UI label presentation only. | No other starred field label was observed in the inspected field list. | FYHBA-OBSERVED marker; whether it means mandatory input or is enforced is UNKNOWN. |
+
+**Confirmed policy rules:** None. No field validation, conditional behavior,
+calculation, save, or approval rule was exercised or established.

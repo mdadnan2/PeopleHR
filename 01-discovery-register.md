@@ -7,7 +7,7 @@
 | Me — Planner | Identified; detailed documentation pending | Secondary section visible in Me navigation. |
 | Me — Expenses | Identified; detailed documentation pending | Secondary section visible in Me navigation. |
 | Me — Documents | Identified; detailed documentation pending | Secondary section visible in Me navigation. |
-| Me — Personal | Identified; detailed documentation pending | Secondary section visible in Me navigation. |
+| Me — Personal | Documented | Employee-session inspection; see [module notes](./modules/employee-personal.md) and evidence IDs `FYHBA-PER-001`–`FYHBA-PER-003`. |
 | Me — Salary Details | Identified; detailed documentation pending | Secondary section visible in Me navigation. |
 | Me — Contacts | Identified; detailed documentation pending | Secondary section visible in Me navigation. |
 | Me — Skills | Identified; detailed documentation pending | Secondary section visible in Me navigation. |
@@ -37,3 +37,14 @@
 | DASH-OBS-004 | OBSERVED | The page includes working-hours and on-time-arrival summary panels. | Same snapshot. |
 | DASH-OBS-005 | OBSERVED | The page includes team leave, pending leave approval, holiday, leave-balance, and other-event areas. | Same snapshot. |
 | DASH-OBS-006 | UNKNOWN | Meaning/effect of unlabeled controls and the behavior of attendance and event-request affordances were not tested. | Read-only boundary. |
+
+## Me → Personal findings
+
+| Finding ID | Classification | Summary | Evidence |
+|---|---|---|---|
+| PER-OBS-001 | VERIFIED | An authenticated Employee session can navigate Me → Personal; the Personal secondary-navigation item becomes active while the page remains at `MyDetails.aspx`. | `FYHBA-PER-001`, `FYHBA-PER-002` |
+| PER-OBS-002 | FYHBA-OBSERVED | The Personal panel contains 29 labeled field blocks spanning personal, employment/organization, and identity attributes. Values are intentionally omitted. | `FYHBA-PER-002` |
+| PER-OBS-003 | FYHBA-OBSERVED | The rendered controls expose mixed read-only, disabled, visually non-editable, and non-read-only states; actual save/edit behavior was not tested. | `FYHBA-PER-002` |
+| PER-OBS-004 | FYHBA-OBSERVED | Asterisk markers are visible on First Name, Last Name, Job Role, Company, Location, Department, and Employment Type. Their validation/policy meaning is not verified. | `FYHBA-PER-002` |
+| PER-OBS-005 | FYHBA-OBSERVED | An Employee Photo file input and unlabeled icon links are present. Their effects are unknown and they were not activated. | `FYHBA-PER-002` |
+| PER-OBS-006 | UNKNOWN | Whether fields that appear editable can be saved, which role may update them, and what validation applies are not established. | `FYHBA-PER-002`; see `PER-UNK-*` in [open questions](./08-open-questions.md). |

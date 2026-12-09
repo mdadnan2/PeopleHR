@@ -19,6 +19,8 @@ PostgreSQL, Prisma, Jest, and Playwright, using a modular monolith architecture.
 ## Current status
 
 - Dashboard: documented from the existing signed-in page snapshot.
+- Me → Personal: inspected read-only in an authenticated Employee session;
+  personal values are omitted from shareable evidence.
 - Other modules: previously identified; detailed documentation pending.
 - Screenshots: none captured for Dashboard to avoid retaining unnecessary
   personal information. Existing page snapshots are referenced in the module

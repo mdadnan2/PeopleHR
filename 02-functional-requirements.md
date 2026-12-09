@@ -11,3 +11,16 @@ proposed replacement-project priority, not an observed People HR setting.
 | DASH-FR-004 | The dashboard shall display work-hours and on-time-arrival summary panels when data is available. | P2 (proposed) | DASH-OBS-004 | OBSERVED display; calculation rules UNKNOWN. |
 | DASH-FR-005 | The dashboard shall display leave/event balance and team leave/approval summary areas when available to the user. | P1 (proposed) | DASH-OBS-005 | OBSERVED display; data access rules UNKNOWN. |
 | DASH-FR-006 | The dashboard may expose attendance and event-request actions, but the replacement workflow must be specified and authorized before implementation. | P1 (proposed) | DASH-OBS-003, DASH-OBS-005, DASH-UNK-004 | INFERRED affordance; workflow UNKNOWN. |
+
+## Me → Personal
+
+Priority is a proposed replacement-project priority, not an observed portal setting. Classification describes the source status; proposed replacement behavior remains separate from original-system facts.
+
+| Requirement ID | Requirement description | Source evidence ID | Classification | Priority and justification | Acceptance criteria | Dependencies | Open questions |
+|---|---|---|---|---|---|---|---|
+| PER-FR-001 | An authenticated Employee must be able to reach the Personal view through Me → Personal. | `FYHBA-PER-001`, `FYHBA-PER-002` | VERIFIED | P1 — core employee self-service navigation. | From the signed-in portal, selecting Me and then Personal displays the Personal view and marks Personal active. | Authentication and employee navigation. | Is this view available to other roles, and what is each role's data scope? |
+| PER-FR-002 | The replacement Personal view should present the observed labeled personal, employment/organization, and identity-data categories without copying production values into documentation or test fixtures. | `FYHBA-PER-002` | FYHBA-OBSERVED | P1 — the module contains core and sensitive employee information. | A synthetic-data test confirms all documented field labels are represented; no live values are used. | Approved field ownership, privacy policy, and data model. | Which fields are required, optional, editable, or withheld by role? |
+| PER-FR-003 | The replacement must enforce explicit field- and role-level authorization for sensitive Personal data; visible controls alone must not grant update permission. | `FYHBA-PER-002` | INFERRED | P1 — the view includes national identifiers and personal data. | Authorized and unauthorized test identities receive only the fields/actions specified by an approved access matrix; update requests without permission are rejected. | Approved RBAC and field-level privacy decisions. | Who may view or update each sensitive field? |
+| PER-FR-004 | Replacement Personal controls should expose accessible names that correspond to their visible labels. | `FYHBA-PER-002` | INFERRED | P2 — the accessibility snapshot did not expose the Personal field controls. | Automated accessibility inspection finds an accessible name for each field/control matching its visible label or approved equivalent. | Accessible component design and validated field labels. | Is the snapshot omission caused by custom markup, hidden controls, or another accessibility-layer issue? |
+
+The requirements above do not establish original-system update behavior or validation rules.

@@ -14,8 +14,28 @@
 | DASH-UNK-008 | UNKNOWN | What error and loading states appear when dashboard data is unavailable? |
 | DASH-UNK-009 | UNKNOWN | What are the original application's database schema, API contracts, and internal architecture? No production APIs or databases were inspected. |
 
+## Me → Personal
+
+| Question ID | Classification | Open question |
+|---|---|---|
+| PER-UNK-001 | UNKNOWN | Which employee roles may view this page and each field? Does Employee access guarantee that only the signed-in employee's own record is shown? |
+| PER-UNK-002 | UNKNOWN | Which visible controls are editable in normal use, and what explicit save/update workflow exists? No save or submit action was activated. |
+| PER-UNK-003 | UNKNOWN | Does the Employee Photo file input or adjacent edit icon initiate an upload/change, and what are the file, approval, and audit rules? Neither was activated. |
+| PER-UNK-004 | UNKNOWN | Do asterisk markers denote required data, and what validation is applied? The inspected HTML required attributes were false; client/server validation was not tested. |
+| PER-UNK-005 | UNKNOWN | What is the complete Marital Status option set and current selection? Five non-selected labels were observed; the selected option was intentionally not recorded. |
+| PER-UNK-006 | UNKNOWN | What are the option sets and effective editability for Title, Reports to, Additional Reports To, Job Role, Grade, Company, Location, Department, Nationality, and Employment Type? Dropdowns were not opened. |
+| PER-UNK-007 | UNKNOWN | What do the unlabeled icon links adjacent to fields do? None were activated. |
+| PER-UNK-008 | UNKNOWN | What are the field-level data types, source systems, ownership, history, and retention rules for profile and national-identity data? |
+| PER-UNK-009 | UNKNOWN | Why does the accessibility snapshot omit the Personal field controls that are present in the DOM, and what accessible names/keyboard behavior are intended? |
+| PER-UNK-010 | UNKNOWN | Are there loading, empty, validation, or error states for Personal data? None were observed during this read-only session. |
+
 ## Evidence / privacy
 
 The referenced browser snapshot includes personal information in the source
 capture. Do not copy those values into project documentation or distribute the
-raw capture. No screenshot was captured for this module.
+raw capture. The earlier Dashboard inspection did not capture a screenshot.
+
+For Me → Personal, a full-page screenshot contains employee data and remains
+local in the git-ignored `.playwright-mcp/` directory; it is not copied into
+shareable evidence. See [the evidence register](./evidence/evidence-register.md)
+for its restricted location and sanitized evidence references.

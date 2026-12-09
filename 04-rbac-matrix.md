@@ -2,8 +2,8 @@
 
 ## Status
 
-Dashboard-only initial evidence is insufficient to establish the original
-portal's role permissions. The following entries are deliberately conservative.
+Available evidence is insufficient to establish the original portal's role
+permissions. The following entries are deliberately conservative.
 
 | Capability | Employee | Manager | HR | Administrator | Evidence |
 |---|---|---|---|---|---|
@@ -11,6 +11,9 @@ portal's role permissions. The following entries are deliberately conservative.
 | View team leave / pending-approval summaries | UNKNOWN | UNKNOWN | UNKNOWN | UNKNOWN | DASH-OBS-005 |
 | Trigger attendance controls | UNKNOWN; visible affordance only | UNKNOWN | UNKNOWN | UNKNOWN | DASH-OBS-003, DASH-UNK-004 |
 | Request other events from Dashboard | UNKNOWN; visible affordance only | UNKNOWN | UNKNOWN | UNKNOWN | DASH-OBS-005, DASH-UNK-004 |
+| Open Me → Personal in the inspected session | VERIFIED for the available Employee account; does not establish self-only data scope | UNKNOWN | UNKNOWN | UNKNOWN | `FYHBA-PER-001`, `FYHBA-PER-002` |
+| View each Personal field / national identifier | UNKNOWN beyond the current session rendering; field-level policy not tested | UNKNOWN | UNKNOWN | UNKNOWN | `FYHBA-PER-002` |
+| Edit or save Personal fields / upload photo | UNKNOWN; some fields look non-read-only and a file input is visible, but no action was attempted | UNKNOWN | UNKNOWN | UNKNOWN | `FYHBA-PER-002` |
 
 Do not treat the current authenticated session as proof of role-specific
 authorization behavior.

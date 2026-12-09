@@ -18,9 +18,9 @@ portal, to inform a separately proposed HRMS implementation.
 
 ## Progress
 
-Dashboard documentation is the first completed module. Other modules are
-identified in [01-discovery-register.md](./01-discovery-register.md) and will
-be documented incrementally.
+Dashboard and Me → Personal are documented from read-only inspection. Other
+modules are identified in [01-discovery-register.md](./01-discovery-register.md)
+and will be documented incrementally.
 
 ## Documents
 
@@ -34,3 +34,5 @@ be documented incrementally.
 - [API specification](./07-api-specification.md)
 - [Open questions](./08-open-questions.md)
 - [Dashboard module](./modules/dashboard.md)
+- [Me → Personal module](./modules/employee-personal.md)
+- [Evidence register](./evidence/evidence-register.md)
