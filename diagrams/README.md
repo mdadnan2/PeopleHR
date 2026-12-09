@@ -59,3 +59,9 @@ workflows are not inferred.
 [Employee Thanks diagram](./employee-thanks.md) shows only the verified
 Me → Thanks navigation path. Appreciation content and interactions are not
 inferred; the separate top-level Thanks destination was not opened.
+
+## Me → TDS Declaration
+
+[Employee TDS Declaration diagram](./employee-tds-declaration.md) shows only
+the verified Me → TDS Declaration navigation path. No declaration, proof,
+tax, or payroll workflow is inferred.

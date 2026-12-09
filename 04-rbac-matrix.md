@@ -96,3 +96,14 @@ for document actions.
 
 Navigation visibility does not establish content access, data scope, or
 authorization for any action.
+
+## Me → TDS Declaration
+
+| Capability | Employee | Manager | HR | Administrator | Evidence |
+|---|---|---|---|---|---|
+| Navigate to Me → TDS Declaration in the inspected session | VERIFIED for the available Employee account | UNKNOWN | UNKNOWN | UNKNOWN | `FYHBA-TDS-001`, `FYHBA-TDS-002` |
+| View tax declaration or financial information | UNKNOWN; content was not inspected | UNKNOWN | UNKNOWN | UNKNOWN | `FYHBA-TDS-002` |
+| Create, edit, submit, confirm, or verify declaration information | UNKNOWN; no declaration control was activated | UNKNOWN | UNKNOWN | UNKNOWN | `FYHBA-TDS-002` |
+
+Navigation visibility does not establish access to tax information, data
+scope, or authorization for any declaration or proof action.

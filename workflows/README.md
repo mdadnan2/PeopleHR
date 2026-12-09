@@ -150,3 +150,19 @@ opened, and no content-level action was activated.
 
 **Not verified:** Any content, posting, commenting, reaction, moderation,
 notification, permission, or other Thanks workflow.
+
+## Me → TDS Declaration — verified read-only navigation
+
+```mermaid
+flowchart LR
+    A[Authenticated Employee session] --> B[Me primary navigation]
+    B --> C[Select Me secondary-navigation TDS Declaration]
+    C --> D[TDS Declaration link becomes active]
+```
+
+**Evidence:** `FYHBA-TDS-001` and `FYHBA-TDS-002`. Only the Me secondary
+navigation item was selected. No declaration or proof was opened; no
+tax-related control was activated.
+
+**Not verified:** Any declaration, tax calculation, proof, validation,
+submission, confirmation, or approval workflow.

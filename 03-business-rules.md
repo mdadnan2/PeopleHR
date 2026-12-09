@@ -76,3 +76,10 @@ No document-domain or validation business rule was confirmed. Document types,
 categories, file formats, requiredness, access, approval, retention, and
 deletion rules remain **UNKNOWN**. No document names, metadata, or contents
 were inspected.
+
+## Me → TDS Declaration
+
+No tax-domain or validation business rule was confirmed. Tax calculations,
+declarations, proof requirements, financial-year rules, and validation remain
+**UNKNOWN**. No tax values, declaration options, or proof information were
+inspected.

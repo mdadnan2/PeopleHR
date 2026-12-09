@@ -103,3 +103,13 @@ Priority is a proposed replacement-project priority, not an observed portal sett
 | MTH-FR-002 | PROPOSED replacement safeguard: expose appreciation or employee-related content only under an explicitly approved privacy and role-access policy; do not use live production content in documentation or test fixtures. | `FYHBA-MTH-002` | PROPOSED | P1 — the content may contain personal information. | Synthetic-data tests confirm that only explicitly approved information is available to authorized roles; no live values are used. | Approved data inventory, privacy policy, and RBAC decisions. | Which content and roles, if any, are approved for the replacement view? |
 
 No appreciation content, posting, commenting, reaction, or other operational workflow requirement is established by this inspection.
+
+## Me → TDS Declaration
+
+Priority is a proposed replacement-project priority, not an observed portal setting. Classification describes the source status; no tax declaration behavior is inferred.
+
+| Requirement ID | Requirement description | Source evidence ID | Classification | Priority and justification | Acceptance criteria | Dependencies | Open questions |
+|---|---|---|---|---|---|---|---|
+| TDS-FR-001 | An authenticated Employee must be able to reach the TDS Declaration subsection through Me navigation. | `FYHBA-TDS-001`, `FYHBA-TDS-002` | VERIFIED | P1 — preserves observed Employee navigation. | Selecting the Me secondary-navigation TDS Declaration item marks it active while the URL remains `MyDetails.aspx`. | Authentication and employee navigation. | What content and access scope does this view provide? |
+
+No tax declaration, calculation, proof, or operational workflow requirement is established by this inspection.

@@ -135,3 +135,16 @@ for its restricted location and sanitized evidence references.
 | MTH-UNK-006 | UNKNOWN | What loading, empty, and error states appear? Content and message text were not inspected; no alert, status, progress, busy, or live-region indicator was detected. |
 | MTH-UNK-007 | UNKNOWN | What accessible names and keyboard interactions are intended for any content-level controls? No such control was activated or behaviorally tested. |
 | MTH-UNK-008 | UNKNOWN | What are the original Thanks data ownership, database schema, API contracts, and integrations? No database or API was inspected. |
+
+## Me → TDS Declaration
+
+| Question ID | Classification | Open question |
+|---|---|---|
+| TDS-UNK-001 | UNKNOWN | What safe, generic headings and content structure are intended for this view? Heading text and content-bearing elements were not inspected. |
+| TDS-UNK-002 | UNKNOWN | What information and functionality, if any, does Me → TDS Declaration provide beyond the verified navigation entry? Sensitive content was not inspected. |
+| TDS-UNK-003 | UNKNOWN | What is the purpose, option set, current state, and effect of the one visible native select? Its options and selected value were not read or changed. |
+| TDS-UNK-004 | UNKNOWN | What declaration, proof, or other content-level actions are available, and what are their behavior and authorization requirements? No such action was activated. |
+| TDS-UNK-005 | UNKNOWN | What tax information may the Employee session view, and what are the Manager, HR, and Administrator permissions and data scopes? |
+| TDS-UNK-006 | UNKNOWN | What tax calculations, declaration rules, validation, proof requirements, or financial-year rules apply? None were established by safe inspection. |
+| TDS-UNK-007 | UNKNOWN | What loading, empty, error, and accessibility states apply? Content text and control labels were not inspected. |
+| TDS-UNK-008 | UNKNOWN | What are the original TDS Declaration data ownership, database schema, API contracts, and integrations? No database or API was inspected. |
