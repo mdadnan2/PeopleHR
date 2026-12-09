@@ -80,3 +80,16 @@ for its restricted location and sanitized evidence references.
 | SAL-UNK-006 | UNKNOWN | What tax or declaration workflows, validation, and approval processes exist? They were not tested. |
 | SAL-UNK-007 | UNKNOWN | What are the financial-data ownership, retention, history, and audit requirements? |
 | SAL-UNK-008 | UNKNOWN | What are the original Salary Details database schema and API contracts? No database or API was inspected. |
+
+## Me → Planner
+
+| Question ID | Classification | Open question |
+|---|---|---|
+| MPL-UNK-001 | UNKNOWN | What is the intended Planner view type, displayed period, and safe page heading? These labels were not established. |
+| MPL-UNK-002 | UNKNOWN | What do the two table structures represent, and where are weekday headers and date organization provided? Cell content was not inspected. |
+| MPL-UNK-003 | UNKNOWN | Which categories, filters, or legends belong specifically to Me → Planner? Top-level Planner categories have not been attributed to this subsection. |
+| MPL-UNK-004 | UNKNOWN | Which links or controls navigate calendar periods or change views, and are those interactions read-only? Their labels and effects were not safely established. |
+| MPL-UNK-005 | UNKNOWN | What do visible calendar/event/task indicators represent? No event descriptions or color semantics were inspected. |
+| MPL-UNK-006 | UNKNOWN | Which create/edit/delete actions, permissions, validations, and workflows, if any, are available for this Employee session? No action was activated. |
+| MPL-UNK-007 | UNKNOWN | What loading, empty, and error states occur in Me → Planner? No such state was established safely. |
+| MPL-UNK-008 | UNKNOWN | What are the original Planner data ownership, database schema, API contracts, and relationships? No production API or database was inspected. |

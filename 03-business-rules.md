@@ -54,3 +54,11 @@ validation, approval, and save behavior remain **UNKNOWN**.
 No salary, payroll, tax, payment, calculation, requiredness, validation,
 approval, or retention business rule was confirmed. The Salary Details
 navigation state and sanitized DOM control metadata are UI observations only.
+
+## Me → Planner
+
+No Planner-specific business rule was confirmed. Calendar date organization,
+event/task classification, leave rules, recurrence, notifications,
+permissions, and action behavior remain **UNKNOWN**. The previously recorded
+Office, Absence, Earned Leaves, and Late filters belong to the separate
+top-level Planner observation and are not attributed to Me → Planner.

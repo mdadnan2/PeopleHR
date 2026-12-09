@@ -96,3 +96,12 @@ No replacement entity or attributes are proposed from this limited evidence.
 Any future compensation/payroll model must be explicitly **PROPOSED** and
 requires approved field definitions, ownership, access, retention, history,
 and audit requirements.
+
+## Me → Planner data concepts
+
+**OBSERVED UI structure only:** the Me → Planner view contains two HTML
+tables. Their cell contents, labels, and relationships were not inspected.
+No original event, task, leave, or calendar data model is established.
+
+The original schema and data ownership remain **UNKNOWN**. No replacement
+entity or relationship is proposed from this limited structural evidence.

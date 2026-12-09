@@ -59,3 +59,14 @@ Priority is a proposed replacement-project priority, not an observed portal sett
 | SAL-FR-002 | PROPOSED replacement safeguard: Do not expose salary, payroll, tax, or payment data until field-level visibility and role authorization are explicitly approved. | `FYHBA-SAL-002` | INFERRED | P1 — financial and employment data is highly sensitive. | Given an approved field/role access matrix, tests confirm unauthorized roles and requests receive no protected fields; no unapproved field is returned. | Approved data inventory, privacy policy, and RBAC decisions. | Which data categories and roles are authorized? |
 
 These requirements do not establish original-system salary visibility, editing, document access, or validation behavior.
+
+## Me → Planner
+
+Priority is a proposed replacement-project priority, not an observed portal setting. Classification describes the source status; replacement navigation recommendations remain proposals.
+
+| Requirement ID | Requirement description | Source evidence ID | Classification | Priority and justification | Acceptance criteria | Dependencies | Open questions |
+|---|---|---|---|---|---|---|---|
+| MPL-FR-001 | An authenticated Employee must be able to reach Me → Planner through the Me secondary navigation. | `FYHBA-MPL-001`, `FYHBA-MPL-002` | VERIFIED | P1 — preserves observed employee navigation. | Selecting Me and then the secondary Planner link displays the view and marks that link current. | Authentication and employee navigation. | What view and calendar functions are intended? |
+| MPL-FR-002 | PROPOSED replacement requirement: distinguish Me → Planner from the separate top-level Planner destination in navigation. | `FYHBA-MPL-002` | INFERRED | P2 — both destinations are visibly labelled Planner. | The replacement navigation makes the Me hierarchy and top-level Planner destination distinguishable without relying on an ambiguous duplicate label alone. | Approved navigation and information architecture. | Should the two Planner destinations remain separate in the replacement? |
+
+These requirements do not establish original event, task, calendar, or filter behavior.

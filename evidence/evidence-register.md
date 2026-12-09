@@ -15,6 +15,8 @@ reproduced in shareable evidence.
 | `FYHBA-SKL-002` | Me → Skills / Personal Skills | Sanitized Playwright DOM inspection/transcription | [FYHBA-SKL-002-skills-dom.redacted.md](./FYHBA-SKL-002-skills-dom.redacted.md) | Value-free structure, navigation, control metadata, and inspection limitations. | Employee identifiers and individual skill values omitted; not a raw browser snapshot. | [Skills module](../modules/employee-skills.md), [requirements](../02-functional-requirements.md), [RBAC](../04-rbac-matrix.md). |
 | `FYHBA-SAL-001` | Me → Salary Details navigation | Playwright element screenshot | [FYHBA-SAL-001.png](../screenshots/FYHBA-SAL-001.png) | Screenshot cropped to the Salary Details navigation tab only. | Sanitized by capture scope; no financial or employee values visible. | [Salary Details module](../modules/employee-salary-details.md), [discovery register](../01-discovery-register.md). |
 | `FYHBA-SAL-002` | Me → Salary Details content | Sanitized Playwright DOM inspection/transcription | [FYHBA-SAL-002-salary-details-dom.redacted.md](./FYHBA-SAL-002-salary-details-dom.redacted.md) | Value-free structure and control metadata; sensitive headings, values, and unapproved link labels omitted. | Sanitized transcription only; no raw DOM or financial values included. | [Salary Details module](../modules/employee-salary-details.md), [requirements](../02-functional-requirements.md), [RBAC](../04-rbac-matrix.md). |
+| `FYHBA-MPL-001` | Me → Planner navigation | Playwright element screenshot | [FYHBA-MPL-001.png](../screenshots/FYHBA-MPL-001.png) | Screenshot cropped to the Me secondary-navigation Planner link only; excludes calendar content. | Sanitized by capture scope; no event or employee values visible. | [Planner module](../modules/employee-planner.md), [discovery register](../01-discovery-register.md). |
+| `FYHBA-MPL-002` | Me → Planner content | Sanitized Playwright DOM inspection/transcription | [FYHBA-MPL-002-planner-dom.redacted.md](./FYHBA-MPL-002-planner-dom.redacted.md) | Value-free page, table, and control structure; calendar cell content and unsafe labels omitted. | Sanitized transcription only; no raw DOM or event values included. | [Planner module](../modules/employee-planner.md), [requirements](../02-functional-requirements.md), [RBAC](../04-rbac-matrix.md). |
 
 ## Capture context
 
@@ -37,4 +39,8 @@ reproduced in shareable evidence.
 - **Salary Details capture:** `FYHBA-SAL-001` is cropped to the navigation
   tab. `FYHBA-SAL-002` records structural metadata only; headings and other
   link labels that could contain financial or personal data were omitted.
+  Raw browser snapshots remain private under `.playwright-mcp/`.
+- **Me → Planner capture:** `FYHBA-MPL-001` is cropped to the secondary
+  navigation link. `FYHBA-MPL-002` records structural metadata only; event
+  text, dates, and other personal calendar content were not transcribed.
   Raw browser snapshots remain private under `.playwright-mcp/`.

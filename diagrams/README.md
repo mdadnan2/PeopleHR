@@ -35,3 +35,9 @@ skill values, original data relationships, or an edit workflow.
 [Employee Salary Details diagrams](./employee-salary-details.md) shows only
 the verified navigation path. Financial sections and data relationships were
 not safely established and are not diagrammed.
+
+## Me → Planner
+
+[Employee Planner diagrams](./employee-planner.md) shows the verified
+Me → Planner navigation path only. Calendar cell content and table
+relationships are not inferred.

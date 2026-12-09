@@ -56,3 +56,10 @@ No replacement endpoint is proposed yet because safe inspection did not
 establish field names, response scope, or authorization. Any future API must
 be explicitly **PROPOSED** and wait for approved field-level privacy and
 RBAC requirements. No financial write endpoint is specified.
+
+## Me → Planner — API boundary
+
+No production endpoint was called or inferred from the page URL. The original
+Me → Planner API, request/response contracts, and permissions remain
+**UNKNOWN**. No replacement endpoint is proposed because the observed view's
+function, fields, categories, and data ownership were not established safely.

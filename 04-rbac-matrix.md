@@ -52,3 +52,14 @@ employees' skill records or permissions for any role.
 
 Page access in this Employee session does not establish field-level access or
 authorization for any financial action.
+
+## Me → Planner
+
+| Capability | Employee | Manager | HR | Administrator | Evidence |
+|---|---|---|---|---|---|
+| Open Me → Planner in the inspected session | VERIFIED for the available Employee account | UNKNOWN | UNKNOWN | UNKNOWN | `FYHBA-MPL-001`, `FYHBA-MPL-002` |
+| View any particular event/task content or category | UNKNOWN; cell content was not read or recorded | UNKNOWN | UNKNOWN | UNKNOWN | `FYHBA-MPL-002` |
+| Create, edit, delete, or submit Planner data | UNKNOWN; no action was activated | UNKNOWN | UNKNOWN | UNKNOWN | `FYHBA-MPL-002` |
+
+The separate top-level Planner link and the Me → Planner link do not establish
+permissions or data scope for either destination.

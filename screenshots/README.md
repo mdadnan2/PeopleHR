@@ -8,6 +8,7 @@
 | `FYHBA-CON-001` | [FYHBA-CON-001.png](./FYHBA-CON-001.png) | Cropped to the Contacts secondary-navigation tab; no contact values are included. |
 | `FYHBA-SKL-001` | [FYHBA-SKL-001.png](./FYHBA-SKL-001.png) | Cropped to the Skills secondary-navigation tab; no employee or skill values are included. |
 | `FYHBA-SAL-001` | [FYHBA-SAL-001.png](./FYHBA-SAL-001.png) | Cropped to the Salary Details navigation tab only; no financial or employee values are included. |
+| `FYHBA-MPL-001` | [FYHBA-MPL-001.png](./FYHBA-MPL-001.png) | Cropped to the Me secondary-navigation Planner link; no calendar content is included. |
 
 ## Restricted captures
 

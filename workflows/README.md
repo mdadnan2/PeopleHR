@@ -77,3 +77,22 @@ headings, values, and unapproved link labels were not transcribed.
 **Not verified:** Any salary calculation, payroll-document access, edit,
 tax/declaration, save, validation, or approval workflow. No financial action
 or content link was activated.
+
+## Me → Planner — verified read-only navigation
+
+```mermaid
+flowchart LR
+    A[Authenticated Employee session] --> B[Select Me]
+    B --> C[MyDetails page]
+    C --> D[Select Me secondary Planner]
+    D --> E[Planner subsection becomes current]
+    E --> F[Inspect structure without reading calendar cell content]
+```
+
+**Evidence:** `FYHBA-MPL-001` and `FYHBA-MPL-002`. The Me secondary
+navigation link was selected; the separate top-level Planner destination was
+not opened. The URL remained `MyDetails.aspx`.
+
+**Not verified:** Any event/task content, filter, date/view navigation,
+create/edit/delete action, or calendar workflow. No calendar control or
+content link was activated.

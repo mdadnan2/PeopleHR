@@ -4,7 +4,7 @@
 |---|---|---|
 | Dashboard | Documented | `OBSERVED`; see [module notes](./modules/dashboard.md) and [redacted snapshot transcription](./evidence/dashboard.snapshot.redacted.md). |
 | News | Identified; detailed documentation pending | Previously observed empty-state page. |
-| Me — Planner | Identified; detailed documentation pending | Secondary section visible in Me navigation. |
+| Me — Planner | Documented | Employee-session inspection; see [module notes](./modules/employee-planner.md) and evidence IDs `FYHBA-MPL-001`–`FYHBA-MPL-002`. Calendar cell contents were not transcribed. |
 | Me — Expenses | Identified; detailed documentation pending | Secondary section visible in Me navigation. |
 | Me — Documents | Identified; detailed documentation pending | Secondary section visible in Me navigation. |
 | Me — Personal | Documented | Employee-session inspection; see [module notes](./modules/employee-personal.md) and evidence IDs `FYHBA-PER-001`–`FYHBA-PER-003`. |
@@ -80,3 +80,13 @@
 | SAL-OBS-003 | OBSERVED | Four visible text inputs were enabled, not read-only, and not natively required; none had an associated label, `aria-label`, `aria-labelledby`, or title. | `FYHBA-SAL-002` |
 | SAL-OBS-004 | OBSERVED | Twenty-seven visible links and no visible native buttons, selects, or textareas were counted. Only the Salary Details navigation label was transcribed; other link labels were withheld and no action was activated. | `FYHBA-SAL-002` |
 | SAL-OBS-005 | UNKNOWN | Salary-specific sections, field labels, payroll documents, payment/tax details, and any calculations were not established safely. | `FYHBA-SAL-002`; see `SAL-UNK-*` in [open questions](./08-open-questions.md). |
+
+## Me → Planner findings
+
+| Finding ID | Classification | Summary | Evidence |
+|---|---|---|---|
+| MPL-OBS-001 | VERIFIED | An authenticated Employee session can navigate Me → Planner; the Me secondary-navigation Planner link becomes current while the URL remains `MyDetails.aspx`. | `FYHBA-MPL-001`, `FYHBA-MPL-002` |
+| MPL-OBS-002 | OBSERVED | The page title is People. The value-free structural check found three visible headings, seventeen visible section elements, and two visible tables without header cells; table contents were not read. | `FYHBA-MPL-002` |
+| MPL-OBS-003 | OBSERVED | The two tables contain nine rows each; the first has one cell per row and the second has thirty-one cells per row. No ARIA grid roles or safe weekday headers were identified. | `FYHBA-MPL-002` |
+| MPL-OBS-004 | OBSERVED | Thirty-four visible links and no visible native buttons, forms, inputs, selects, or textareas were detected. Only the two distinct Planner navigation labels were retained; other link text was not transcribed. | `FYHBA-MPL-002` |
+| MPL-OBS-005 | UNKNOWN | Calendar view type, period navigation, weekday/date organization, categories, legends, event/task meanings, and empty/error states were not safely established. | `FYHBA-MPL-002`; see `MPL-UNK-*` in [open questions](./08-open-questions.md). |
