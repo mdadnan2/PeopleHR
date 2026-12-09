@@ -36,6 +36,8 @@ reproduced in shareable evidence.
 | `FYHBA-TTASK-001` | Top-level Tasks navigation | Playwright element screenshot | [FYHBA-TTASK-001.png](../screenshots/FYHBA-TTASK-001.png) | Cropped to the active top-level primary-navigation Tasks item only; excludes task content. | Sanitized by capture scope; no task or employee content visible. | [Top-level Tasks module](../modules/top-level-tasks.md), [discovery register](../01-discovery-register.md). |
 | `FYHBA-TTASK-002` | Top-level Tasks view structure | Sanitized DOM-derived structural transcription | [FYHBA-TTASK-002-top-level-tasks-dom.redacted.md](./FYHBA-TTASK-002-top-level-tasks-dom.redacted.md) | Aggregate structure and navigation metadata only; no task content transcribed. | Sanitized transcription only; no raw DOM or personal task content included. | [Top-level Tasks module](../modules/top-level-tasks.md), [requirements](../02-functional-requirements.md), [RBAC](../04-rbac-matrix.md). |
 | `FYHBA-TTASK-003` | Top-level Tasks subnavigation and controls | Sanitized DOM-derived structural transcription | [FYHBA-TTASK-003-top-level-tasks-submodules.redacted.md](./FYHBA-TTASK-003-top-level-tasks-submodules.redacted.md) | Active-state verification and aggregate structure for seven visible submodules, generic parent-control metadata, and the navigation-panel scroll check. | Sanitized transcription only; no task values, control values, raw DOM, or personal content included. | [Top-level Tasks module](../modules/top-level-tasks.md), [discovery register](../01-discovery-register.md), [requirements](../02-functional-requirements.md). |
+| `FYHBA-TAUTH-001` | Top-level Authorizations navigation | Reviewed navigation-only composite screenshot | [FYHBA-TAUTH-001.png](../screenshots/FYHBA-TAUTH-001.png) | Composite contains only the active primary Authorizations item and the five-item subnavigation panel. | Reviewed and sanitized by element-level capture; no record content is visible. | [Top-level Authorizations module](../modules/top-level-authorizations.md), [discovery register](../01-discovery-register.md). |
+| `FYHBA-TAUTH-002` | Top-level Authorizations submodules and structure | Sanitized structural transcription | [FYHBA-TAUTH-002-top-level-authorizations-submodules.redacted.md](./FYHBA-TAUTH-002-top-level-authorizations-submodules.redacted.md) | Active-state verification, aggregate counts for five submodules, safe shared-control metadata, and sidebar bottom-scroll result. | Sanitized transcription only; no record values, personal data, raw DOM, or HTML snapshot included. | [Top-level Authorizations module](../modules/top-level-authorizations.md), [discovery register](../01-discovery-register.md), [requirements](../02-functional-requirements.md), [RBAC](../04-rbac-matrix.md). |
 
 ## Capture context
 
@@ -131,3 +133,10 @@ reproduced in shareable evidence.
   subnavigation panel to its bottom. No task records, dates, employee values,
   filter options, or control effects were inspected. Raw browser captures
   remain private under `.playwright-mcp/`.
+- **Top-level Authorizations capture:** Captured 2026-12-09 from
+  `https://fyhba.peopleapps.in/Pages/LeftSegment/Authorization.aspx` in the
+  authenticated Employee session. `FYHBA-TAUTH-001` is a reviewed composite
+  of two element-level navigation captures only. `FYHBA-TAUTH-002` records
+  five active submodules and value-free aggregate structure. No request,
+  attendance, timesheet, logbook, expense, or employee content was inspected.
+  Raw browser captures remain private under `.playwright-mcp/`.

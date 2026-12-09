@@ -257,3 +257,23 @@ task record or content-level control was inspected or activated.
 
 **Not verified:** Any task title or description, assignment, status change,
 completion, filtering, notification, approval, or other task workflow.
+
+## Top-level Authorizations — verified navigation only
+
+```mermaid
+flowchart LR
+    A[Authenticated Employee session] --> B[Primary navigation]
+    B --> C[Top-level Authorizations active]
+    C --> D[Leave & Other Event]
+    C --> E[Timesheet]
+    C --> F[Timesheet - Week View]
+    C --> G[Logbook]
+    C --> H[Expenses]
+```
+
+**Evidence:** `FYHBA-TAUTH-001` and `FYHBA-TAUTH-002`. The five visible
+submodules were selected and verified active. No record, filter, approval,
+timesheet, logbook, or expense action was activated.
+
+**Not verified:** Record contents, authorization rules, calculations,
+approval routing, and all operational workflows.

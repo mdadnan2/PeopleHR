@@ -128,3 +128,10 @@ top-level Tasks API, request/response contracts, and permissions remain
 and authorization requirements were not established safely.
 The seven observed subnavigation destinations do not establish separate API
 operations or request/response behavior.
+
+## Top-level Authorizations API boundary
+
+No production endpoint was called or inferred from the page URL. The
+original Authorizations API, request/response contracts, permissions, and
+integrations remain **UNKNOWN**. The five visible submodules do not establish
+separate API operations. No replacement endpoint is proposed.

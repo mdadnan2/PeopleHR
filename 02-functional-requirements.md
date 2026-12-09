@@ -104,6 +104,19 @@ Priority is a proposed replacement-project priority, not an observed portal sett
 
 No appreciation content, posting, commenting, reaction, or other operational workflow requirement is established by this inspection.
 
+## Top-level Authorizations
+
+Priority is a proposed replacement-project priority, not an observed portal
+setting. Classification describes verified navigation only; no operational
+behavior is inferred.
+
+| Requirement ID | Requirement description | Source evidence ID | Classification | Priority and justification | Acceptance criteria | Dependencies | Open questions |
+|---|---|---|---|---|---|---|---|
+| TAUTH-FR-001 | An authenticated Employee must be able to reach Top-level Authorizations through primary navigation. | `FYHBA-TAUTH-001`, `FYHBA-TAUTH-002` | VERIFIED | P1 — preserves observed Employee navigation. | Selecting the primary Authorizations item marks it active and reaches the observed Authorizations route. | Authentication and primary navigation. | What record content and data scope does the destination provide? |
+| TAUTH-FR-002 | An authenticated Employee must be able to select each of the five observed Authorizations submodules. | `FYHBA-TAUTH-002` | VERIFIED | P1 — preserves observed subnavigation. | Selecting Leave & Other Event, Timesheet, Timesheet - Week View, Logbook, or Expenses marks that item active. | Authentication and Top-level Authorizations navigation. | What does each submodule include or mean? |
+
+No request processing, approval, attendance, timesheet, logbook, or expense workflow requirement is established by this inspection.
+
 ## Top-level Planner
 
 Priority is a proposed replacement-project priority, not an observed portal setting. Classification describes the source status; no calendar behavior is inferred.

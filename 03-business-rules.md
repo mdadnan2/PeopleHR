@@ -120,3 +120,11 @@ inspected or activated.
 The seven verified subnavigation labels do not establish task membership,
 overdue/date calculations, category meanings, completion semantics, or any
 other business rule. Those semantics remain **UNKNOWN**.
+
+## Top-level Authorizations
+
+No Authorizations-specific approval, leave, attendance, timesheet, logbook,
+expense, calculation, eligibility, or validation rule was verified. The
+visible subnavigation labels do not establish record status, date rules,
+approval routing, reimbursement, or any other business rule. These remain
+**UNKNOWN**.

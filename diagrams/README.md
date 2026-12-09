@@ -97,3 +97,10 @@ primary-navigation path. It does not represent task content or task-related
 references in Planner, Me, or Authorizations.
 Its visible subnavigation destinations are shown without inferring their
 task semantics or workflows.
+
+## Top-level Authorizations
+
+[Top-level Authorizations diagram](./top-level-authorizations.md) shows only
+the verified primary-navigation path and its five visible submodules. It does
+not represent approval, attendance, timesheet, logbook, or expense
+workflows.

@@ -170,3 +170,16 @@ Me, and Authorizations are outside this inspection.
 
 Navigation among submodule labels does not establish task-data access or
 scope. Manager, HR, and Administrator permissions remain **UNKNOWN**.
+
+## Top-level Authorizations
+
+| Capability | Employee | Manager | HR | Administrator | Evidence |
+|---|---|---|---|---|---|
+| Navigate to Top-level Authorizations in the inspected session | VERIFIED for the available Employee account | UNKNOWN | UNKNOWN | UNKNOWN | `FYHBA-TAUTH-001`, `FYHBA-TAUTH-002` |
+| Navigate among the five visible submodules | VERIFIED for the available Employee account | UNKNOWN | UNKNOWN | UNKNOWN | `FYHBA-TAUTH-002` |
+| View request, attendance, timesheet, logbook, or expense records | UNKNOWN; record content was not inspected | UNKNOWN | UNKNOWN | UNKNOWN | `FYHBA-TAUTH-002` |
+| Approve, reject, create, edit, submit, or otherwise process a record | UNKNOWN; no record-level action was activated | UNKNOWN | UNKNOWN | UNKNOWN | `FYHBA-TAUTH-002` |
+
+Navigation visibility does not establish record access, data scope, or
+authorization for any action. Top-level Authorizations → Expenses is a
+separate destination from Me → Expenses.

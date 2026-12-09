@@ -18,11 +18,7 @@
 | Top-level Thanks | Documented | Employee-session inspection; see [module notes](./modules/top-level-thanks.md) and evidence IDs `FYHBA-TTHANK-001`–`FYHBA-TTHANK-002`. This primary-navigation destination is separate from Me → Thanks; appreciation content was not inspected. |
 | Top-level Planner | Documented | Employee-session inspection; see [module notes](./modules/top-level-planner.md) and evidence IDs `FYHBA-TPLAN-001`–`FYHBA-TPLAN-002`. This primary-navigation destination is separate from Me → Planner. Calendar cell and event/task content was not inspected. |
 | Top-level Tasks | Documented | Employee-session inspection; see [module notes](./modules/top-level-tasks.md) and evidence IDs `FYHBA-TTASK-001`–`FYHBA-TTASK-002`. The prior register noted task categories and an empty list; these were not re-inspected or used as evidence here. This primary-navigation destination is distinct from task-related references in Planner, Me, and Authorizations. |
-| Authorizations — Leave / Other Event Requests | Identified; detailed documentation pending | Previously observed request list and related filter controls. |
-| Authorizations — Timesheet | Identified; detailed documentation pending | Subsection visible; not inspected. |
-| Authorizations — Timesheet - Week View | Identified; detailed documentation pending | Subsection visible; not inspected. |
-| Authorizations — Logbook | Identified; detailed documentation pending | Subsection visible; not inspected. |
-| Authorizations — Expenses | Identified; detailed documentation pending | Subsection visible; not inspected. |
+| Top-level Authorizations | Documented | Employee-session inspection; see [module notes](./modules/top-level-authorizations.md) and evidence IDs `FYHBA-TAUTH-001`–`FYHBA-TAUTH-002`. Includes five verified subnavigation children: Leave & Other Event, Timesheet, Timesheet - Week View, Logbook, and Expenses. Top-level Authorizations → Expenses is distinct from Me → Expenses. |
 | Reports | Identified; detailed documentation pending | Previously observed report catalog. |
 | Notifications | Identified; detailed documentation pending | Previously observed notification page and filters. |
 | Org Chart | Identified; detailed documentation pending | Previously observed chart and filter controls. |
@@ -169,3 +165,18 @@
 | TTASK-OBS-016 | OBSERVED | All Tasks has 1 heading, 0 sections/forms, 1 button, 53 links, 0 tables, 3 lists/6 list items, 0 inputs/selects/textareas, and 2 images. Two task/todo class or ID markers were counted in the main area; record presence remains UNKNOWN. | `FYHBA-TTASK-003` |
 | TTASK-OBS-017 | OBSERVED | The left subnavigation panel was scrolled to its bottom; no labels beyond the seven recorded submodules were found in this Employee session. Other roles or states were not checked. | `FYHBA-TTASK-003` |
 | TTASK-OBS-018 | OBSERVED | The supplied parent view shows plus, search, date-range, and Category controls. Structural inspection found link-shaped plus/search/Category controls and an enabled date-range button. No control was activated; safe names and effects remain unknown except for the generic Category label. | `FYHBA-TTASK-003` |
+
+## Top-level Authorizations findings
+
+| Finding ID | Classification | Summary | Evidence |
+|---|---|---|---|
+| TAUTH-OBS-001 | VERIFIED | An authenticated Employee session can navigate to top-level Authorizations; the primary item became active. The title is People and the actual URL is `Authorization.aspx`. | `FYHBA-TAUTH-001`, `FYHBA-TAUTH-002` |
+| TAUTH-OBS-002 | OBSERVED | Leave & Other Event rendered with one heading, one button/button-role element, 26 links, three lists/eight list items, and two images. No table, form, or input was detected; four generic content-area class/ID markers were counted. Record presence is UNKNOWN. | `FYHBA-TAUTH-002` |
+| TAUTH-OBS-003 | OBSERVED | Timesheet rendered with one heading, one button/button-role element, 26 links, three lists/eight list items, and two images. No table, form, or input was detected; four generic content-area class/ID markers were counted. Record presence is UNKNOWN. | `FYHBA-TAUTH-002` |
+| TAUTH-OBS-004 | OBSERVED | Timesheet - Week View rendered with one heading, 18 links, two lists/three list items, and two images. No button, table, form, or input was detected; two generic content-area class/ID markers were counted. Record presence is UNKNOWN. | `FYHBA-TAUTH-002` |
+| TAUTH-OBS-005 | OBSERVED | Logbook rendered with one heading, 23 links, three lists/five list items, and two images. No button, table, form, or input was detected; three generic content-area class/ID markers were counted. Record presence is UNKNOWN. | `FYHBA-TAUTH-002` |
+| TAUTH-OBS-006 | OBSERVED | Expenses rendered with one heading, 23 links, three lists/five list items, one checkbox input, and two images. No button, table, or form was detected; four generic content-area class/ID markers were counted. Record presence is UNKNOWN. | `FYHBA-TAUTH-002` |
+| TAUTH-OBS-007 | VERIFIED | Each of the five visible subnavigation labels became active when selected. The left panel was scrolled to its bottom; no additional label appeared in this Employee session. | `FYHBA-TAUTH-002` |
+| TAUTH-OBS-008 | OBSERVED | Live structural checks found Leave Type and Quick Filters as link-shaped controls in Leave & Other Event; Quick Filters also appeared in Timesheet, Logbook, and Expenses. An enabled unnamed button was present in Leave & Other Event and Timesheet; an enabled unnamed checkbox was present in Expenses. No control was activated. | `FYHBA-TAUTH-002` |
+| TAUTH-OBS-009 | OBSERVED | No visible loading/spinner marker, busy element, alert, status region, or progressbar was detected in the five inspected views. | `FYHBA-TAUTH-002` |
+| TAUTH-OBS-010 | OBSERVED | `FYHBA-TAUTH-001` is a reviewed navigation-only composite of the active Authorizations primary item and the subnavigation panel; no record content is visible. | `FYHBA-TAUTH-001` |

@@ -27,7 +27,9 @@ Top-level Documents, Thanks, and Planner are separate from their respective
 Me subsections. Top-level Tasks is distinct from task-related references in
 Planner, Me, and Authorizations. The seven visible Tasks subnavigation
 destinations are documented structurally; their task semantics remain
-unknown. Other modules are identified in
+unknown. Top-level Authorizations and its five visible submodules are
+documented structurally; record content, permissions, and operational
+behavior remain unknown. Other modules are identified in
 [01-discovery-register.md](./01-discovery-register.md) and will be documented
 incrementally.
 
@@ -50,6 +52,7 @@ incrementally.
 - [Me → Planner module](./modules/employee-planner.md)
 - [Top-level Planner module](./modules/top-level-planner.md)
 - [Top-level Tasks module](./modules/top-level-tasks.md)
+- [Top-level Authorizations module](./modules/top-level-authorizations.md)
 - [Me → Expenses module](./modules/employee-expenses.md)
 - [Me → Documents module](./modules/employee-documents.md)
 - [Top-level Documents module](./modules/top-level-documents.md)

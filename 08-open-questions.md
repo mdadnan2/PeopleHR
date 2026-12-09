@@ -220,3 +220,22 @@ for its restricted location and sanitized evidence references.
 | TTASK-UNK-013 | UNKNOWN | What options, task scope, and filtering behavior, if any, does the Category control provide? It was not activated. |
 | TTASK-UNK-014 | UNKNOWN | What accessible names and keyboard interactions are available for the custom plus, search, date-range, and Category controls? No keyboard or control interaction was tested. |
 | TTASK-UNK-015 | UNKNOWN | Are additional Tasks subnavigation entries available in other roles, states, or contexts? No further label was visible after scrolling the current Employee navigation panel to its bottom. |
+
+## Top-level Authorizations
+
+| Question ID | Classification | Open question |
+|---|---|---|
+| TAUTH-UNK-001 | UNKNOWN | What record content and safe content structure, if any, are displayed in each Authorizations submodule? No record content was inspected. |
+| TAUTH-UNK-002 | UNKNOWN | What request types, inclusion rules, statuses, and actions, if any, belong to Leave & Other Event? |
+| TAUTH-UNK-003 | UNKNOWN | What timesheet data, periods, attendance rules, calculations, and approval behavior, if any, are represented? |
+| TAUTH-UNK-004 | UNKNOWN | How does Timesheet - Week View differ from Timesheet, and what date or aggregation rules apply? |
+| TAUTH-UNK-005 | UNKNOWN | What do Logbook records represent, and what are their date, ownership, and access rules? |
+| TAUTH-UNK-006 | UNKNOWN | What expense data and processing behavior, if any, are available under Top-level Authorizations, and how is this scope distinct from Me → Expenses? |
+| TAUTH-UNK-007 | UNKNOWN | What record access and action permissions apply to Employee, Manager, HR, and Administrator? Navigation visibility does not establish these permissions. |
+| TAUTH-UNK-008 | UNKNOWN | What are the purpose, accessible names, keyboard interactions, and effects of the unnamed button and checkbox and the visible custom controls? No control was activated. |
+| TAUTH-UNK-009 | UNKNOWN | What are the types, states, and effects of Search and Select date range described in the supplied screenshot? They were not activated or safely matched to live controls. |
+| TAUTH-UNK-010 | UNKNOWN | What do Leave Type and Quick Filters filter, and what options or rules do they use? No filter was opened or changed. |
+| TAUTH-UNK-011 | UNKNOWN | What approval, leave, attendance, timesheet, logbook, expense, calculation, routing, and validation rules apply? None were verified. |
+| TAUTH-UNK-012 | UNKNOWN | What loading, empty, error, and accessibility states apply? The structural checks do not establish all such states. |
+| TAUTH-UNK-013 | UNKNOWN | What are the original Authorizations data ownership, database schema, API contracts, integrations, and retention rules? No database or API was inspected. |
+| TAUTH-UNK-014 | UNKNOWN | Are any additional Authorizations submodules available in other roles, states, or contexts? No further label appeared in the inspected Employee session. |
