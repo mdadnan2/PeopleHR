@@ -167,3 +167,5 @@ available evidence.
 No task fields, records, relationships, or data ownership were established
 by the privacy-safe inspection. The original database schema is **UNKNOWN**.
 No replacement entity or attributes are proposed from the available evidence.
+The seven visible subnavigation labels do not establish distinct entities,
+fields, or task relationships.

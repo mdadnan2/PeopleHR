@@ -95,3 +95,5 @@ and workflows are not inferred.
 [Top-level Tasks diagram](./top-level-tasks.md) shows only the verified
 primary-navigation path. It does not represent task content or task-related
 references in Planner, Me, or Authorizations.
+Its visible subnavigation destinations are shown without inferring their
+task semantics or workflows.

@@ -25,7 +25,9 @@ top-level Planner and top-level Tasks are documented from read-only
 inspection.
 Top-level Documents, Thanks, and Planner are separate from their respective
 Me subsections. Top-level Tasks is distinct from task-related references in
-Planner, Me, and Authorizations. Other modules are identified in
+Planner, Me, and Authorizations. The seven visible Tasks subnavigation
+destinations are documented structurally; their task semantics remain
+unknown. Other modules are identified in
 [01-discovery-register.md](./01-discovery-register.md) and will be documented
 incrementally.
 

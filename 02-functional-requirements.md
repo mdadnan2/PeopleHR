@@ -121,6 +121,7 @@ Priority is a proposed replacement-project priority, not an observed portal sett
 | Requirement ID | Requirement description | Source evidence ID | Classification | Priority and justification | Acceptance criteria | Dependencies | Open questions |
 |---|---|---|---|---|---|---|---|
 | TTASK-FR-001 | An authenticated Employee must be able to reach the top-level Tasks destination through primary navigation. | `FYHBA-TTASK-001`, `FYHBA-TTASK-002` | VERIFIED | P1 — preserves observed Employee navigation. | Selecting the top-level primary-navigation Tasks item marks it active; task-related references in Planner, Me, and Authorizations remain separate. | Authentication and primary navigation. | What content and access scope does this destination provide? |
+| TTASK-FR-002 | An authenticated Employee must be able to reach each of the seven observed subnavigation destinations within Top-level Tasks. | `FYHBA-TTASK-003` | VERIFIED | P1 — preserves observed subnavigation. | Selecting My Tasks, Overdue, New, Due Today, Upcoming, Completed, or All Tasks makes the selected subnavigation item active. | Authentication and Top-level Tasks navigation. | What does each submodule include or mean? |
 
 No task creation, assignment, status, filtering, notification, or other operational workflow requirement is established by this inspection.
 

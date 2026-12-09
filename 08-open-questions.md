@@ -213,3 +213,10 @@ for its restricted location and sanitized evidence references.
 | TTASK-UNK-006 | UNKNOWN | What create, assign, edit, status, completion, notification, and persistence behaviors, if any, are supported? No task-level action was activated. |
 | TTASK-UNK-007 | UNKNOWN | What loading, empty, error, and accessibility states apply? Task content and control labels were not inspected. |
 | TTASK-UNK-008 | UNKNOWN | What are the original top-level Tasks data ownership, database schema, API contracts, and integrations? No database or API was inspected. |
+| TTASK-UNK-009 | UNKNOWN | What task membership and business meaning do My Tasks, Overdue, New, Due Today, Upcoming, Completed, and All Tasks have? Navigation labels alone do not establish their semantics. |
+| TTASK-UNK-010 | UNKNOWN | What is the purpose, permission requirement, and effect of the visible plus control? It was not activated. |
+| TTASK-UNK-011 | UNKNOWN | What search scope and behavior, if any, does the visible search control provide? It was not activated. |
+| TTASK-UNK-012 | UNKNOWN | What date range, timezone, and filtering behavior, if any, does the date-range control use? Its displayed values were not read and it was not activated. |
+| TTASK-UNK-013 | UNKNOWN | What options, task scope, and filtering behavior, if any, does the Category control provide? It was not activated. |
+| TTASK-UNK-014 | UNKNOWN | What accessible names and keyboard interactions are available for the custom plus, search, date-range, and Category controls? No keyboard or control interaction was tested. |
+| TTASK-UNK-015 | UNKNOWN | Are additional Tasks subnavigation entries available in other roles, states, or contexts? No further label was visible after scrolling the current Employee navigation panel to its bottom. |

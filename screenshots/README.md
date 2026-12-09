@@ -29,3 +29,8 @@ restriction. No Dashboard screenshot was captured.
 
 No full-page Contacts screenshot was committed because the live page contains
 private employee contact information.
+
+No additional Top-level Tasks submodule screenshots were added. The main
+content area may contain task information; subnavigation and structural
+observations are documented in the sanitized transcription
+[`FYHBA-TTASK-003`](../evidence/FYHBA-TTASK-003-top-level-tasks-submodules.redacted.md).

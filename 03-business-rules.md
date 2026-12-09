@@ -116,3 +116,7 @@ No Tasks-specific or validation business rule was confirmed. Task categories,
 assignment, status, priority, due dates, notifications, completion, and
 persistence remain **UNKNOWN**. No task content or task-related control was
 inspected or activated.
+
+The seven verified subnavigation labels do not establish task membership,
+overdue/date calculations, category meanings, completion semantics, or any
+other business rule. Those semantics remain **UNKNOWN**.

@@ -126,3 +126,5 @@ No production endpoint was called or inferred from the page URL. The original
 top-level Tasks API, request/response contracts, and permissions remain
 **UNKNOWN**. No replacement endpoint is proposed because task data, ownership,
 and authorization requirements were not established safely.
+The seven observed subnavigation destinations do not establish separate API
+operations or request/response behavior.

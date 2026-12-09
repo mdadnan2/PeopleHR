@@ -240,14 +240,20 @@ event/task/leave workflow, scheduling, approval, or synchronization behavior.
 ```mermaid
 flowchart LR
     A[Authenticated Employee session] --> B[Top-level primary navigation]
-    B --> C[Select Tasks]
-    C --> D[Top-level Tasks becomes active]
+    B --> C[Top-level Tasks becomes active]
+    C --> D[My Tasks]
+    C --> E[Overdue]
+    C --> F[New]
+    C --> G[Due Today]
+    C --> H[Upcoming]
+    C --> I[Completed]
+    C --> J[All Tasks]
 ```
 
-**Evidence:** `FYHBA-TTASK-001` and `FYHBA-TTASK-002`. Only the primary
-navigation Tasks item was selected. Task-related references in Planner, Me,
-and Authorizations are separate. No task record or content-level control was
-inspected or activated.
+**Evidence:** `FYHBA-TTASK-001`, `FYHBA-TTASK-002`, and `FYHBA-TTASK-003`.
+Each visible Tasks subnavigation item was selected and verified active.
+Task-related references in Planner, Me, and Authorizations are separate. No
+task record or content-level control was inspected or activated.
 
 **Not verified:** Any task title or description, assignment, status change,
 completion, filtering, notification, approval, or other task workflow.

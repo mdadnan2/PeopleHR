@@ -35,6 +35,7 @@ reproduced in shareable evidence.
 | `FYHBA-TPLAN-002` | Top-level Planner view structure | Sanitized DOM-derived structural transcription | [FYHBA-TPLAN-002-top-level-planner-dom.redacted.md](./FYHBA-TPLAN-002-top-level-planner-dom.redacted.md) | Aggregate structure and navigation metadata only; no calendar cells or event/task content transcribed. | Sanitized transcription only; no raw DOM or personal schedule content included. | [Top-level Planner module](../modules/top-level-planner.md), [requirements](../02-functional-requirements.md), [RBAC](../04-rbac-matrix.md). |
 | `FYHBA-TTASK-001` | Top-level Tasks navigation | Playwright element screenshot | [FYHBA-TTASK-001.png](../screenshots/FYHBA-TTASK-001.png) | Cropped to the active top-level primary-navigation Tasks item only; excludes task content. | Sanitized by capture scope; no task or employee content visible. | [Top-level Tasks module](../modules/top-level-tasks.md), [discovery register](../01-discovery-register.md). |
 | `FYHBA-TTASK-002` | Top-level Tasks view structure | Sanitized DOM-derived structural transcription | [FYHBA-TTASK-002-top-level-tasks-dom.redacted.md](./FYHBA-TTASK-002-top-level-tasks-dom.redacted.md) | Aggregate structure and navigation metadata only; no task content transcribed. | Sanitized transcription only; no raw DOM or personal task content included. | [Top-level Tasks module](../modules/top-level-tasks.md), [requirements](../02-functional-requirements.md), [RBAC](../04-rbac-matrix.md). |
+| `FYHBA-TTASK-003` | Top-level Tasks subnavigation and controls | Sanitized DOM-derived structural transcription | [FYHBA-TTASK-003-top-level-tasks-submodules.redacted.md](./FYHBA-TTASK-003-top-level-tasks-submodules.redacted.md) | Active-state verification and aggregate structure for seven visible submodules, generic parent-control metadata, and the navigation-panel scroll check. | Sanitized transcription only; no task values, control values, raw DOM, or personal content included. | [Top-level Tasks module](../modules/top-level-tasks.md), [discovery register](../01-discovery-register.md), [requirements](../02-functional-requirements.md). |
 
 ## Capture context
 
@@ -123,3 +124,10 @@ reproduced in shareable evidence.
   assignees, dates, and other task content were not inspected. Task-related
   references in Planner, Me, and Authorizations remain separate. Raw browser
   captures remain private under `.playwright-mcp/`.
+- **Top-level Tasks submodule capture:** Captured 2026-12-09 from the same
+  Tasks route in the authenticated Employee session. `FYHBA-TTASK-003` records
+  only the seven visible subnavigation labels, active states, aggregate
+  structure, generic shared-control metadata, and the result of scrolling the
+  subnavigation panel to its bottom. No task records, dates, employee values,
+  filter options, or control effects were inspected. Raw browser captures
+  remain private under `.playwright-mcp/`.
