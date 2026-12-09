@@ -23,3 +23,9 @@ The Dashboard read-only workflow remains embedded in
 [Employee Contacts diagrams](./employee-contacts.md) shows the observed
 navigation and visible component groups. It does not infer a contact
 relationship model or an add/edit workflow.
+
+## Me → Skills
+
+[Employee Skills diagrams](./employee-skills.md) shows the verified
+navigation and observed Skills navigation hierarchy. It does not represent
+skill values, original data relationships, or an edit workflow.

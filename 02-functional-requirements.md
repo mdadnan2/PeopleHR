@@ -36,3 +36,15 @@ Priority is a proposed replacement-project priority, not an observed portal sett
 | CON-FR-003 | Replacement contact controls must expose accessible names and programmatic label associations for their visible field labels. | `FYHBA-CON-002` | INFERRED | P1 — no programmatic names were found for the inspected controls. | Automated accessibility inspection confirms each contact input has an accessible name and each visible field label is programmatically associated or has an approved equivalent. | Accessible component design and verified field labels. | What are the intended labels and keyboard interactions for each control? |
 
 These requirements do not verify original-system save, edit, add, or validation behavior.
+
+## Me → Skills
+
+Priority is a proposed replacement-project priority, not an observed portal setting. Classification describes the source status; proposed replacement behavior remains separate from original-system facts.
+
+| Requirement ID | Requirement description | Source evidence ID | Classification | Priority and justification | Acceptance criteria | Dependencies | Open questions |
+|---|---|---|---|---|---|---|---|
+| SKL-FR-001 | An authenticated Employee must be able to reach Skills through Me → Skills and see Personal Skills as the active subsection. | `FYHBA-SKL-001`, `FYHBA-SKL-002` | VERIFIED | P1 — core employee self-service navigation. | From the signed-in portal, selecting Me and then Skills displays the Skills view with Personal Skills active. | Authentication and employee navigation. | Does Employee access include any other Skills scope? |
+| SKL-FR-002 | The replacement Skills view should represent the observed Personal Skills subsection without copying production skill values into documentation or test fixtures. | `FYHBA-SKL-002` | OBSERVED | P1 — employee skill data may be personal and employment-related. | A synthetic-data test confirms the documented safe labels and navigation are represented; no live values are used. | Approved Skills fields, privacy policy, and data model. | Which skill fields, categories, or indicators are intended? |
+| SKL-FR-003 | Replacement Skills controls must expose accessible names and programmatic label associations. | `FYHBA-SKL-002` | INFERRED | P2 — none of the three visible text inputs had a programmatic name. | Automated accessibility inspection confirms each Skills input and action has an accessible name and each visible field label is associated or has an approved equivalent. | Accessible component design and verified field labels. | What are the intended names and keyboard interactions for each control? |
+
+These requirements do not verify original-system skill editing, proficiency rules, or validation.

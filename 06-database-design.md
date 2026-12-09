@@ -72,3 +72,16 @@ details and relationship metadata. Confirm ownership, relationship categories,
 emergency designation, effective dating, retention, access, and audit
 requirements before defining fields or relationships. Do not create an
 emergency-contact relationship or cardinality from the section heading alone.
+
+## Me → Skills data concepts
+
+**OBSERVED UI concepts only:** a Personal Skills subsection and a visible
+Team Skills tab. Skill names, categories, proficiency values, relationships,
+and data ownership are not recorded or established.
+
+**PROPOSED replacement design, not the original schema:** an `EmployeeSkill`
+concept may associate an employee with approved skill information. Define
+attributes, categories, proficiency/experience measures, source, history,
+visibility, and audit requirements only after stakeholder and authorization
+decisions. Do not infer the original schema or Team Skills data scope from the
+visible tab.

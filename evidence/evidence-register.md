@@ -11,6 +11,8 @@ reproduced in shareable evidence.
 | `FYHBA-PER-003` | Me → Personal full page | Screenshot | Restricted local path: `.playwright-mcp/FYHBA-PER-003-private.png` | Private full-page visual record for the inspection; includes production employee information. | **Raw, not redacted.** Retained only in the git-ignored local Playwright directory; do not copy, commit, or distribute. | [Personal module](../modules/employee-personal.md), [screenshots README](../screenshots/README.md). |
 | `FYHBA-CON-001` | Me → Contacts secondary navigation | Playwright element screenshot | [FYHBA-CON-001.png](../screenshots/FYHBA-CON-001.png) | Screenshot cropped to the Contacts navigation tab only; demonstrates the selected module without employee values. | Sanitized by capture scope; no contact details visible. | [Contacts module](../modules/employee-contacts.md), [discovery register](../01-discovery-register.md). |
 | `FYHBA-CON-002` | Me → Contacts content | Sanitized Playwright DOM inspection/transcription | [FYHBA-CON-002-contacts-dom.redacted.md](./FYHBA-CON-002-contacts-dom.redacted.md) | Value-free transcription of visible structure, recognized labels, control metadata, and limitations. | Contact names, values, and label text that could identify a person are omitted; not a raw browser snapshot. | [Contacts module](../modules/employee-contacts.md), [requirements](../02-functional-requirements.md), [RBAC](../04-rbac-matrix.md). |
+| `FYHBA-SKL-001` | Me → Skills navigation | Playwright element screenshot | [FYHBA-SKL-001.png](../screenshots/FYHBA-SKL-001.png) | Screenshot cropped to the active Skills secondary-navigation tab; no employee or skill values visible. | Sanitized by capture scope. | [Skills module](../modules/employee-skills.md), [discovery register](../01-discovery-register.md). |
+| `FYHBA-SKL-002` | Me → Skills / Personal Skills | Sanitized Playwright DOM inspection/transcription | [FYHBA-SKL-002-skills-dom.redacted.md](./FYHBA-SKL-002-skills-dom.redacted.md) | Value-free structure, navigation, control metadata, and inspection limitations. | Employee identifiers and individual skill values omitted; not a raw browser snapshot. | [Skills module](../modules/employee-skills.md), [requirements](../02-functional-requirements.md), [RBAC](../04-rbac-matrix.md). |
 
 ## Capture context
 
@@ -27,3 +29,6 @@ reproduced in shareable evidence.
   Raw browser snapshots generated during inspection remain private under the
   git-ignored `.playwright-mcp/` directory; only the sanitized transcription
   `FYHBA-CON-002` is shareable.
+- **Skills capture:** `FYHBA-SKL-001` is cropped to the Skills navigation
+  tab. Raw browser snapshots remain private under `.playwright-mcp/`; only
+  the sanitized transcription `FYHBA-SKL-002` is shareable.

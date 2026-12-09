@@ -10,7 +10,7 @@
 | Me — Personal | Documented | Employee-session inspection; see [module notes](./modules/employee-personal.md) and evidence IDs `FYHBA-PER-001`–`FYHBA-PER-003`. |
 | Me — Salary Details | Identified; detailed documentation pending | Secondary section visible in Me navigation. |
 | Me — Contacts | Documented | Employee-session inspection; see [module notes](./modules/employee-contacts.md) and evidence IDs `FYHBA-CON-001`–`FYHBA-CON-002`. |
-| Me — Skills | Identified; detailed documentation pending | Secondary section visible in Me navigation. |
+| Me — Skills | Documented | Employee-session inspection; see [module notes](./modules/employee-skills.md) and evidence IDs `FYHBA-SKL-001`–`FYHBA-SKL-002`. |
 | Me — Thanks | Identified; detailed documentation pending | Secondary section visible in Me navigation. |
 | Me — TDS Declaration | Identified; detailed documentation pending | Secondary section visible in Me navigation. |
 | Me — Salary Loan | Identified; detailed documentation pending | Secondary section visible in Me navigation. |
@@ -59,3 +59,14 @@
 | CON-OBS-004 | OBSERVED | The page exposes two address-edit-style icon links, thirteen unlabeled `icntime` icon links, and an Add New link. No action was activated. | `FYHBA-CON-002` |
 | CON-OBS-005 | OBSERVED | No visible control had a programmatically associated label or an `aria-label`/`aria-labelledby` name in the inspected DOM. Keyboard and assistive-technology behavior were not tested. | `FYHBA-CON-002` |
 | CON-OBS-006 | UNKNOWN | The text of six additional field labels and the exact behavior of visible edit/add affordances were not established safely. | `FYHBA-CON-002`; see `CON-UNK-*` in [open questions](./08-open-questions.md). |
+
+## Me → Skills findings
+
+| Finding ID | Classification | Summary | Evidence |
+|---|---|---|---|
+| SKL-OBS-001 | VERIFIED | An authenticated Employee session can navigate Me → Skills; Skills becomes active while the URL remains `MyDetails.aspx`. | `FYHBA-SKL-001`, `FYHBA-SKL-002` |
+| SKL-OBS-002 | OBSERVED | Personal Skills is the active subsection; a separate Team Skills tab is visible but was not opened. | `FYHBA-SKL-002` |
+| SKL-OBS-003 | OBSERVED | The page contains one form and three visible text inputs; no native table or select was observed. Skill-specific labels and values were not safely transcribed. | `FYHBA-SKL-002` |
+| SKL-OBS-004 | OBSERVED | A Select link and two unlabeled icon links are visible. No control was activated. | `FYHBA-SKL-002` |
+| SKL-OBS-005 | OBSERVED | The three visible text inputs have no associated labels or `aria-label`/`aria-labelledby` names in the inspected DOM. | `FYHBA-SKL-002` |
+| SKL-OBS-006 | UNKNOWN | Skill categories, proficiency/rating labels, record layout, and control purposes were not established without inspecting individual skill values or activating controls. | `FYHBA-SKL-002`; see `SKL-UNK-*` in [open questions](./08-open-questions.md). |

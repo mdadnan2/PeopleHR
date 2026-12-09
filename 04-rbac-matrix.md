@@ -28,3 +28,15 @@ authorization behavior.
 
 The visible Add New and edit-style controls do not establish permission or
 successful behavior for any role.
+
+## Me → Skills
+
+| Capability | Employee | Manager | HR | Administrator | Evidence |
+|---|---|---|---|---|---|
+| Open Me → Skills in the inspected session | VERIFIED for the available Employee account | UNKNOWN | UNKNOWN | UNKNOWN | `FYHBA-SKL-001`, `FYHBA-SKL-002` |
+| View Personal Skills in the inspected session | OBSERVED; personal skill values intentionally omitted | UNKNOWN | UNKNOWN | UNKNOWN | `FYHBA-SKL-002` |
+| Open Team Skills or inspect team skill records | UNKNOWN; tab visible but not opened | UNKNOWN | UNKNOWN | UNKNOWN | `FYHBA-SKL-002` |
+| Add, edit, or delete skill data | UNKNOWN; no such action was tested | UNKNOWN | UNKNOWN | UNKNOWN | `FYHBA-SKL-002` |
+
+Visibility of the Team Skills tab does not establish access to other
+employees' skill records or permissions for any role.

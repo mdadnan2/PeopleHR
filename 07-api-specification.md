@@ -35,3 +35,14 @@ No production endpoint was called or inferred from the page URL.
 
 No write, upload, or delete endpoint is proposed. Original endpoints and
 request/response schemas remain **UNKNOWN**.
+
+## Me → Skills — replacement proposal only
+
+No production endpoint was called or inferred from the page URL.
+
+| Method | Proposed endpoint | Purpose | Request / response | Proposed permission | Status |
+|---|---|---|---|---|---|
+| GET | `/api/v1/me/skills` | Return the authenticated user's approved Skills view. | No request body. Response fields, privacy rules, and any proficiency model require approval. | `skills:read:self` (PROPOSED; not verified) | PROPOSED replacement API only. |
+
+No write endpoint is proposed. Original Skills endpoints and request/response
+schemas remain **UNKNOWN**.

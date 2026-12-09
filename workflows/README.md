@@ -39,3 +39,22 @@ were read without recording values.
 
 **Not verified:** Any edit, save, add, delete, upload, relationship, or
 validation workflow. No control other than normal navigation was activated.
+
+## Me → Skills — observed and verified read-only navigation
+
+```mermaid
+flowchart LR
+    A[Authenticated Employee session] --> B[Select Me]
+    B --> C[MyDetails page]
+    C --> D[Select Skills]
+    D --> E[Skills navigation becomes active]
+    E --> F[Personal Skills subsection is active]
+    F --> G[Inspect visible Skills structure without recording values]
+```
+
+**Evidence:** `FYHBA-SKL-001` and `FYHBA-SKL-002`. The Skills navigation and
+Personal Skills subsection were observed in the Employee session. Team Skills
+was not opened.
+
+**Not verified:** Any skill data change, add/edit/delete, save, proficiency,
+or validation workflow. No action other than normal navigation was activated.

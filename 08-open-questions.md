@@ -54,3 +54,16 @@ for its restricted location and sanitized evidence references.
 | CON-UNK-008 | UNKNOWN | What accessible names and keyboard interactions are intended for the fields, icon links, phone-country controls, and Add New? Keyboard behavior was not tested. |
 | CON-UNK-009 | UNKNOWN | What are the original data ownership, schema, API, privacy, and retention rules for contact information? No database or API was inspected. |
 | CON-UNK-010 | UNKNOWN | What loading, empty, validation, and error states appear when Contacts data is unavailable? None were observed during this inspection. |
+
+## Me → Skills
+
+| Question ID | Classification | Open question |
+|---|---|---|
+| SKL-UNK-001 | UNKNOWN | What are the exact labels and meanings of the visible Skills inputs and any skill-related content? Individual skill values were not transcribed. |
+| SKL-UNK-002 | UNKNOWN | Which skill categories, proficiency levels, ratings, experience measures, or status indicators does the original UI use? |
+| SKL-UNK-003 | UNKNOWN | What does the Select link and each unlabeled icon link do? None was activated. |
+| SKL-UNK-004 | UNKNOWN | What authorization applies to Personal Skills and Team Skills, and can the Employee role view any other employees' records? The Team Skills tab was not opened. |
+| SKL-UNK-005 | UNKNOWN | Which controls can add, edit, or delete skills, and what are their save, validation, and approval workflows? No data-changing action was attempted. |
+| SKL-UNK-006 | UNKNOWN | What accessible names and keyboard interactions are intended for the three visible text inputs and icon links? Keyboard behavior was not tested. |
+| SKL-UNK-007 | UNKNOWN | What loading, empty, validation, and error states appear when Skills data is unavailable? No state could be safely established from the inspected view. |
+| SKL-UNK-008 | UNKNOWN | What are the original Skills data model, ownership, retention rules, and API contracts? No database or API was inspected. |

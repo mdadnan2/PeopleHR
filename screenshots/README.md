@@ -6,6 +6,7 @@
 |---|---|---|
 | `FYHBA-PER-001` | [FYHBA-PER-001.png](./FYHBA-PER-001.png) | Cropped to the Personal secondary-navigation link; no employee values are included. |
 | `FYHBA-CON-001` | [FYHBA-CON-001.png](./FYHBA-CON-001.png) | Cropped to the Contacts secondary-navigation tab; no contact values are included. |
+| `FYHBA-SKL-001` | [FYHBA-SKL-001.png](./FYHBA-SKL-001.png) | Cropped to the Skills secondary-navigation tab; no employee or skill values are included. |
 
 ## Restricted captures
 
