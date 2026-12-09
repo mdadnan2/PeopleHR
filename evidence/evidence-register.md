@@ -31,6 +31,8 @@ reproduced in shareable evidence.
 | `FYHBA-TDOC-002` | Top-level Documents view structure | Sanitized DOM-derived structural transcription | [FYHBA-TDOC-002-top-level-documents-dom.redacted.md](./FYHBA-TDOC-002-top-level-documents-dom.redacted.md) | Aggregate structure and navigation metadata only; no document rows, card text, metadata, or contents transcribed. | Sanitized transcription only; no raw DOM or document content included. | [Top-level Documents module](../modules/top-level-documents.md), [requirements](../02-functional-requirements.md), [RBAC](../04-rbac-matrix.md). |
 | `FYHBA-TTHANK-001` | Top-level Thanks navigation | Playwright element screenshot | [FYHBA-TTHANK-001.png](../screenshots/FYHBA-TTHANK-001.png) | Cropped to the active top-level primary-navigation Thanks link only; excludes appreciation content. | Sanitized by capture scope; no appreciation or employee content visible. | [Top-level Thanks module](../modules/top-level-thanks.md), [discovery register](../01-discovery-register.md). |
 | `FYHBA-TTHANK-002` | Top-level Thanks view structure | Sanitized DOM-derived structural transcription | [FYHBA-TTHANK-002-top-level-thanks-dom.redacted.md](./FYHBA-TTHANK-002-top-level-thanks-dom.redacted.md) | Aggregate structure and navigation metadata only; no posts, comments, or personal content transcribed. | Sanitized transcription only; no raw DOM or appreciation content included. | [Top-level Thanks module](../modules/top-level-thanks.md), [requirements](../02-functional-requirements.md), [RBAC](../04-rbac-matrix.md). |
+| `FYHBA-TPLAN-001` | Top-level Planner navigation | Playwright element screenshot | [FYHBA-TPLAN-001.png](../screenshots/FYHBA-TPLAN-001.png) | Cropped to the active top-level primary-navigation Planner item only; excludes calendar content. | Sanitized by capture scope; no schedule or employee content visible. | [Top-level Planner module](../modules/top-level-planner.md), [discovery register](../01-discovery-register.md). |
+| `FYHBA-TPLAN-002` | Top-level Planner view structure | Sanitized DOM-derived structural transcription | [FYHBA-TPLAN-002-top-level-planner-dom.redacted.md](./FYHBA-TPLAN-002-top-level-planner-dom.redacted.md) | Aggregate structure and navigation metadata only; no calendar cells or event/task content transcribed. | Sanitized transcription only; no raw DOM or personal schedule content included. | [Top-level Planner module](../modules/top-level-planner.md), [requirements](../02-functional-requirements.md), [RBAC](../04-rbac-matrix.md). |
 
 ## Capture context
 
@@ -103,3 +105,11 @@ reproduced in shareable evidence.
   employee details, and image content were not inspected. Me → Thanks is a
   separate secondary-navigation destination. Raw browser captures remain
   private under `.playwright-mcp/`.
+- **Top-level Planner capture:** Captured 2026-12-09 from
+  `https://fyhba.peopleapps.in/Pages/LeftSegment/CompanyPlanner.aspx` in the
+  authenticated Employee session. `FYHBA-TPLAN-001` is cropped to the active
+  primary-navigation Planner item only. `FYHBA-TPLAN-002` records aggregate
+  structure and the verified navigation state; calendar cell text, event/task
+  details, dates, employee information, and image content were not inspected.
+  Me → Planner is a separate secondary-navigation destination. Raw browser
+  captures remain private under `.playwright-mcp/`.

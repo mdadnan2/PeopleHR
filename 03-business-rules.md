@@ -102,3 +102,10 @@ No appreciation-domain or validation business rule was confirmed.
 Categories, posting, commenting, reactions, moderation, notifications,
 content lifecycle, and retention remain **UNKNOWN**. No appreciation content
 was inspected.
+
+## Top-level Planner
+
+No Planner-specific or validation business rule was confirmed. Calendar
+periods, date organization, event/task classification, leave, recurrence,
+notifications, and persistence remain **UNKNOWN**. No calendar content was
+inspected.

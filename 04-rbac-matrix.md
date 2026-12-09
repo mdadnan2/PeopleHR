@@ -142,3 +142,15 @@ navigation destination.
 Primary-navigation visibility does not establish access to content, data
 scope, or authorization for any action. Me → Thanks is a separate
 navigation destination.
+
+## Top-level Planner
+
+| Capability | Employee | Manager | HR | Administrator | Evidence |
+|---|---|---|---|---|---|
+| Navigate to top-level Planner in the inspected session | VERIFIED for the available Employee account | UNKNOWN | UNKNOWN | UNKNOWN | `FYHBA-TPLAN-001`, `FYHBA-TPLAN-002` |
+| View calendar, event, task, or personal schedule content | UNKNOWN; content was not inspected | UNKNOWN | UNKNOWN | UNKNOWN | `FYHBA-TPLAN-002` |
+| Create, edit, delete, respond to, or otherwise process Planner content | UNKNOWN; no content-level action was activated | UNKNOWN | UNKNOWN | UNKNOWN | `FYHBA-TPLAN-002` |
+
+Primary-navigation visibility does not establish access to calendar content,
+data scope, or authorization for any action. Me → Planner is a separate
+navigation destination.

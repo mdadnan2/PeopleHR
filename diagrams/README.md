@@ -83,3 +83,9 @@ document content, metadata, storage, and workflows are not inferred.
 [Top-level Thanks diagram](./top-level-thanks.md) shows only the verified
 primary-navigation path. It is separate from Me → Thanks; appreciation
 content and interactions are not inferred.
+
+## Top-level Planner
+
+[Top-level Planner diagram](./top-level-planner.md) shows only the verified
+primary-navigation path. It is separate from Me → Planner; calendar content
+and workflows are not inferred.

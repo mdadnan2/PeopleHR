@@ -217,3 +217,20 @@ activated.
 
 **Not verified:** Any appreciation content, posting, commenting, reaction,
 sharing, moderation, notification, or other interaction workflow.
+
+## Top-level Planner — verified read-only navigation
+
+```mermaid
+flowchart LR
+    A[Authenticated Employee session] --> B[Top-level primary navigation]
+    B --> C[Select Planner]
+    C --> D[Top-level Planner becomes active]
+```
+
+**Evidence:** `FYHBA-TPLAN-001` and `FYHBA-TPLAN-002`. Only the primary
+navigation Planner item was selected. Me → Planner is a separate
+destination. No calendar cell, event/task entry, or content-level control
+was inspected or activated.
+
+**Not verified:** Any calendar view, date navigation, filtering,
+event/task/leave workflow, scheduling, approval, or synchronization behavior.

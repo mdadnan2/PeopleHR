@@ -187,3 +187,16 @@ for its restricted location and sanitized evidence references.
 | TTHANK-UNK-006 | UNKNOWN | What loading, empty, error, and accessibility states apply? Content text and control labels were not inspected. |
 | TTHANK-UNK-007 | UNKNOWN | What are the intended names and keyboard interactions of the visible content links and controls? No content-level element was inspected or activated. |
 | TTHANK-UNK-008 | UNKNOWN | What are the original top-level Thanks data ownership, database schema, API contracts, and integrations? No database or API was inspected. |
+
+## Top-level Planner
+
+| Question ID | Classification | Open question |
+|---|---|---|
+| TPLAN-UNK-001 | UNKNOWN | What safe, generic headings and content structure are intended for this destination? Heading and calendar cell text were not inspected. |
+| TPLAN-UNK-002 | UNKNOWN | What do the calendar-like class/ID structure, sections, native tables, and lists represent? No table or list content was inspected. |
+| TPLAN-UNK-003 | UNKNOWN | What calendar view, period, date organization, and navigation behavior, if any, are provided? No dates or calendar controls were inspected or activated. |
+| TPLAN-UNK-004 | UNKNOWN | What event/task content, categories, or personal schedule information, if any, is represented? No records were inspected. |
+| TPLAN-UNK-005 | UNKNOWN | What calendar, event, task, and personal-schedule data may the Employee session view, and what are the Manager, HR, and Administrator permissions and scopes? |
+| TPLAN-UNK-006 | UNKNOWN | What is the purpose and effect of the visible checkbox and other controls or links? No control label, content link, or control behavior was inspected or tested. |
+| TPLAN-UNK-007 | UNKNOWN | What loading, empty, error, and accessibility states apply? Calendar content and control labels were not inspected. |
+| TPLAN-UNK-008 | UNKNOWN | What are the original top-level Planner data ownership, database schema, API contracts, and integrations? No database or API was inspected. |

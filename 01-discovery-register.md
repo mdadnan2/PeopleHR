@@ -16,7 +16,7 @@
 | Me — Salary Loan | Documented | Employee-session inspection; see [module notes](./modules/employee-salary-loan.md) and evidence IDs `FYHBA-SLOAN-001`–`FYHBA-SLOAN-002`. Loan and financial content was not inspected; unrelated top-level destinations were not opened. |
 | Top-level Documents | Documented | Employee-session inspection; see [module notes](./modules/top-level-documents.md) and evidence IDs `FYHBA-TDOC-001`–`FYHBA-TDOC-002`. This primary-navigation destination is separate from Me → Documents. No document rows or cards were inspected and no empty state was established. |
 | Top-level Thanks | Documented | Employee-session inspection; see [module notes](./modules/top-level-thanks.md) and evidence IDs `FYHBA-TTHANK-001`–`FYHBA-TTHANK-002`. This primary-navigation destination is separate from Me → Thanks; appreciation content was not inspected. |
-| Planner | Identified; detailed documentation pending | Previously observed annual calendar and event/task filters. |
+| Top-level Planner | Documented | Employee-session inspection; see [module notes](./modules/top-level-planner.md) and evidence IDs `FYHBA-TPLAN-001`–`FYHBA-TPLAN-002`. This primary-navigation destination is separate from Me → Planner. Calendar cell and event/task content was not inspected. |
 | Tasks | Identified; detailed documentation pending | Previously observed task categories and empty list. |
 | Authorizations — Leave / Other Event Requests | Identified; detailed documentation pending | Previously observed request list and related filter controls. |
 | Authorizations — Timesheet | Identified; detailed documentation pending | Subsection visible; not inspected. |
@@ -139,3 +139,10 @@
 |---|---|---|---|
 | TTHANK-OBS-001 | VERIFIED | An authenticated Employee session can navigate to top-level Thanks; the primary-navigation item becomes active. This destination is separate from Me → Thanks. | `FYHBA-TTHANK-001`, `FYHBA-TTHANK-002` |
 | TTHANK-OBS-002 | OBSERVED | The view has one visible heading and one section; one form, one native table, 19 links, two native list elements, and seven image elements were detected. No visible native button, input, select, or textarea was found. No post, comment, or image content was inspected. | `FYHBA-TTHANK-002` |
+
+## Top-level Planner findings
+
+| Finding ID | Classification | Summary | Evidence |
+|---|---|---|---|
+| TPLAN-OBS-001 | VERIFIED | An authenticated Employee session can navigate to top-level Planner; the primary-navigation item becomes active. This destination is separate from Me → Planner. | `FYHBA-TPLAN-001`, `FYHBA-TPLAN-002` |
+| TPLAN-OBS-002 | OBSERVED | The view has one visible heading, 13 sections, one form, 21 links, 12 native tables, five native lists, one checkbox input, and two image elements. Twenty-five visible elements have a class or ID containing `calendar`; no calendar content was inspected. | `FYHBA-TPLAN-002` |
