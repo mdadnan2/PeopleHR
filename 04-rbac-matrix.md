@@ -154,3 +154,15 @@ navigation destination.
 Primary-navigation visibility does not establish access to calendar content,
 data scope, or authorization for any action. Me → Planner is a separate
 navigation destination.
+
+## Top-level Tasks
+
+| Capability | Employee | Manager | HR | Administrator | Evidence |
+|---|---|---|---|---|---|
+| Navigate to top-level Tasks in the inspected session | VERIFIED for the available Employee account | UNKNOWN | UNKNOWN | UNKNOWN | `FYHBA-TTASK-001`, `FYHBA-TTASK-002` |
+| View task content or data scope | UNKNOWN; content was not inspected | UNKNOWN | UNKNOWN | UNKNOWN | `FYHBA-TTASK-002` |
+| Create, assign, edit, complete, close, or otherwise process task content | UNKNOWN; no task-level action was activated | UNKNOWN | UNKNOWN | UNKNOWN | `FYHBA-TTASK-002` |
+
+Primary-navigation visibility does not establish access to task content, data
+scope, or authorization for any action. Task-related references in Planner,
+Me, and Authorizations are outside this inspection.

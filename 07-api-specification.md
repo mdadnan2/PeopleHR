@@ -119,3 +119,10 @@ No production endpoint was called or inferred from the page URL. The original
 top-level Planner API, request/response contracts, and permissions remain
 **UNKNOWN**. No replacement endpoint is proposed because calendar data,
 ownership, and authorization requirements were not established safely.
+
+## Top-level Tasks — API boundary
+
+No production endpoint was called or inferred from the page URL. The original
+top-level Tasks API, request/response contracts, and permissions remain
+**UNKNOWN**. No replacement endpoint is proposed because task data, ownership,
+and authorization requirements were not established safely.

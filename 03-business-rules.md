@@ -109,3 +109,10 @@ No Planner-specific or validation business rule was confirmed. Calendar
 periods, date organization, event/task classification, leave, recurrence,
 notifications, and persistence remain **UNKNOWN**. No calendar content was
 inspected.
+
+## Top-level Tasks
+
+No Tasks-specific or validation business rule was confirmed. Task categories,
+assignment, status, priority, due dates, notifications, completion, and
+persistence remain **UNKNOWN**. No task content or task-related control was
+inspected or activated.

@@ -234,3 +234,20 @@ was inspected or activated.
 
 **Not verified:** Any calendar view, date navigation, filtering,
 event/task/leave workflow, scheduling, approval, or synchronization behavior.
+
+## Top-level Tasks — verified read-only navigation
+
+```mermaid
+flowchart LR
+    A[Authenticated Employee session] --> B[Top-level primary navigation]
+    B --> C[Select Tasks]
+    C --> D[Top-level Tasks becomes active]
+```
+
+**Evidence:** `FYHBA-TTASK-001` and `FYHBA-TTASK-002`. Only the primary
+navigation Tasks item was selected. Task-related references in Planner, Me,
+and Authorizations are separate. No task record or content-level control was
+inspected or activated.
+
+**Not verified:** Any task title or description, assignment, status change,
+completion, filtering, notification, approval, or other task workflow.

@@ -21,9 +21,11 @@ portal, to inform a separately proposed HRMS implementation.
 Dashboard, Me → Personal, Me → Contacts, Me → Skills, Me → Salary Details,
 Me → Planner, Me → Expenses, Me → Documents, Me → Thanks, Me → TDS
 Declaration, Me → Salary Loan, top-level Documents, top-level Thanks, and
-top-level Planner are documented from read-only inspection. Top-level
-Documents, Thanks, and Planner are separate from their respective Me
-subsections. Other modules are identified in
+top-level Planner and top-level Tasks are documented from read-only
+inspection.
+Top-level Documents, Thanks, and Planner are separate from their respective
+Me subsections. Top-level Tasks is distinct from task-related references in
+Planner, Me, and Authorizations. Other modules are identified in
 [01-discovery-register.md](./01-discovery-register.md) and will be documented
 incrementally.
 
@@ -45,6 +47,7 @@ incrementally.
 - [Me → Salary Details module](./modules/employee-salary-details.md)
 - [Me → Planner module](./modules/employee-planner.md)
 - [Top-level Planner module](./modules/top-level-planner.md)
+- [Top-level Tasks module](./modules/top-level-tasks.md)
 - [Me → Expenses module](./modules/employee-expenses.md)
 - [Me → Documents module](./modules/employee-documents.md)
 - [Top-level Documents module](./modules/top-level-documents.md)

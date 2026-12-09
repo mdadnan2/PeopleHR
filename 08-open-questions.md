@@ -200,3 +200,16 @@ for its restricted location and sanitized evidence references.
 | TPLAN-UNK-006 | UNKNOWN | What is the purpose and effect of the visible checkbox and other controls or links? No control label, content link, or control behavior was inspected or tested. |
 | TPLAN-UNK-007 | UNKNOWN | What loading, empty, error, and accessibility states apply? Calendar content and control labels were not inspected. |
 | TPLAN-UNK-008 | UNKNOWN | What are the original top-level Planner data ownership, database schema, API contracts, and integrations? No database or API was inspected. |
+
+## Top-level Tasks
+
+| Question ID | Classification | Open question |
+|---|---|---|
+| TTASK-UNK-001 | UNKNOWN | What generic page headings and structures are intended for this destination? Heading text and content-bearing elements were not inspected. |
+| TTASK-UNK-002 | UNKNOWN | What do the task/todo class or ID markers, lists, and list items represent? No task or list content was inspected. |
+| TTASK-UNK-003 | UNKNOWN | What task categories, titles, descriptions, owners, assignees, or due-date information, if any, are represented? No records were inspected. |
+| TTASK-UNK-004 | UNKNOWN | What is the purpose and effect of visible buttons, links, or other controls? No labels or task-level control behavior were inspected or tested. |
+| TTASK-UNK-005 | UNKNOWN | What task data may the Employee session view, and what are the Manager, HR, and Administrator permissions and scopes? |
+| TTASK-UNK-006 | UNKNOWN | What create, assign, edit, status, completion, notification, and persistence behaviors, if any, are supported? No task-level action was activated. |
+| TTASK-UNK-007 | UNKNOWN | What loading, empty, error, and accessibility states apply? Task content and control labels were not inspected. |
+| TTASK-UNK-008 | UNKNOWN | What are the original top-level Tasks data ownership, database schema, API contracts, and integrations? No database or API was inspected. |

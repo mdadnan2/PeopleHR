@@ -89,3 +89,9 @@ content and interactions are not inferred.
 [Top-level Planner diagram](./top-level-planner.md) shows only the verified
 primary-navigation path. It is separate from Me → Planner; calendar content
 and workflows are not inferred.
+
+## Top-level Tasks
+
+[Top-level Tasks diagram](./top-level-tasks.md) shows only the verified
+primary-navigation path. It does not represent task content or task-related
+references in Planner, Me, or Authorizations.

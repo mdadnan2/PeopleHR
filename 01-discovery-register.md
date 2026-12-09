@@ -17,7 +17,7 @@
 | Top-level Documents | Documented | Employee-session inspection; see [module notes](./modules/top-level-documents.md) and evidence IDs `FYHBA-TDOC-001`–`FYHBA-TDOC-002`. This primary-navigation destination is separate from Me → Documents. No document rows or cards were inspected and no empty state was established. |
 | Top-level Thanks | Documented | Employee-session inspection; see [module notes](./modules/top-level-thanks.md) and evidence IDs `FYHBA-TTHANK-001`–`FYHBA-TTHANK-002`. This primary-navigation destination is separate from Me → Thanks; appreciation content was not inspected. |
 | Top-level Planner | Documented | Employee-session inspection; see [module notes](./modules/top-level-planner.md) and evidence IDs `FYHBA-TPLAN-001`–`FYHBA-TPLAN-002`. This primary-navigation destination is separate from Me → Planner. Calendar cell and event/task content was not inspected. |
-| Tasks | Identified; detailed documentation pending | Previously observed task categories and empty list. |
+| Top-level Tasks | Documented | Employee-session inspection; see [module notes](./modules/top-level-tasks.md) and evidence IDs `FYHBA-TTASK-001`–`FYHBA-TTASK-002`. The prior register noted task categories and an empty list; these were not re-inspected or used as evidence here. This primary-navigation destination is distinct from task-related references in Planner, Me, and Authorizations. |
 | Authorizations — Leave / Other Event Requests | Identified; detailed documentation pending | Previously observed request list and related filter controls. |
 | Authorizations — Timesheet | Identified; detailed documentation pending | Subsection visible; not inspected. |
 | Authorizations — Timesheet - Week View | Identified; detailed documentation pending | Subsection visible; not inspected. |
@@ -146,3 +146,10 @@
 |---|---|---|---|
 | TPLAN-OBS-001 | VERIFIED | An authenticated Employee session can navigate to top-level Planner; the primary-navigation item becomes active. This destination is separate from Me → Planner. | `FYHBA-TPLAN-001`, `FYHBA-TPLAN-002` |
 | TPLAN-OBS-002 | OBSERVED | The view has one visible heading, 13 sections, one form, 21 links, 12 native tables, five native lists, one checkbox input, and two image elements. Twenty-five visible elements have a class or ID containing `calendar`; no calendar content was inspected. | `FYHBA-TPLAN-002` |
+
+## Top-level Tasks findings
+
+| Finding ID | Classification | Summary | Evidence |
+|---|---|---|---|
+| TTASK-OBS-001 | VERIFIED | An authenticated Employee session can navigate to the top-level Tasks destination; the primary-navigation item becomes active. This inspection is separate from task-related references in Planner, Me, and Authorizations. | `FYHBA-TTASK-001`, `FYHBA-TTASK-002` |
+| TTASK-OBS-002 | OBSERVED | The view has one visible heading, one button/button-role element, 54 links, three list elements, seven list items, and two images. Eighteen visible elements have class or ID values matching task/todo terms. No task content was inspected. | `FYHBA-TTASK-002` |

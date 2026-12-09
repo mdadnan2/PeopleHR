@@ -114,6 +114,16 @@ Priority is a proposed replacement-project priority, not an observed portal sett
 
 No calendar, event/task, scheduling, leave, or other operational workflow requirement is established by this inspection.
 
+## Top-level Tasks
+
+Priority is a proposed replacement-project priority, not an observed portal setting. Classification describes the source status; no task behavior is inferred.
+
+| Requirement ID | Requirement description | Source evidence ID | Classification | Priority and justification | Acceptance criteria | Dependencies | Open questions |
+|---|---|---|---|---|---|---|---|
+| TTASK-FR-001 | An authenticated Employee must be able to reach the top-level Tasks destination through primary navigation. | `FYHBA-TTASK-001`, `FYHBA-TTASK-002` | VERIFIED | P1 — preserves observed Employee navigation. | Selecting the top-level primary-navigation Tasks item marks it active; task-related references in Planner, Me, and Authorizations remain separate. | Authentication and primary navigation. | What content and access scope does this destination provide? |
+
+No task creation, assignment, status, filtering, notification, or other operational workflow requirement is established by this inspection.
+
 ## Me → TDS Declaration
 
 Priority is a proposed replacement-project priority, not an observed portal setting. Classification describes the source status; no tax declaration behavior is inferred.

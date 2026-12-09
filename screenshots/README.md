@@ -17,6 +17,7 @@
 | `FYHBA-TDOC-001` | [FYHBA-TDOC-001.png](./FYHBA-TDOC-001.png) | Cropped to the active top-level primary-navigation Documents link only; no document content is included. |
 | `FYHBA-TTHANK-001` | [FYHBA-TTHANK-001.png](./FYHBA-TTHANK-001.png) | Cropped to the active top-level primary-navigation Thanks link only; no appreciation or employee content is included. |
 | `FYHBA-TPLAN-001` | [FYHBA-TPLAN-001.png](./FYHBA-TPLAN-001.png) | Cropped to the active top-level primary-navigation Planner item only; no calendar or employee content is included. |
+| `FYHBA-TTASK-001` | [FYHBA-TTASK-001.png](./FYHBA-TTASK-001.png) | Cropped to the active top-level primary-navigation Tasks item only; no task or employee content is included. |
 
 ## Restricted captures
 
