@@ -63,3 +63,14 @@ authorization for any financial action.
 
 The separate top-level Planner link and the Me → Planner link do not establish
 permissions or data scope for either destination.
+
+## Me → Expenses
+
+| Capability | Employee | Manager | HR | Administrator | Evidence |
+|---|---|---|---|---|---|
+| Navigate to Me → Expenses in the inspected session | VERIFIED for the available Employee account; does not establish access to or scope of financial records | UNKNOWN | UNKNOWN | UNKNOWN | `FYHBA-MEX-001`, `FYHBA-MEX-002` |
+| View expense or reimbursement data | UNKNOWN; financial and personal content was not inspected | UNKNOWN | UNKNOWN | UNKNOWN | `FYHBA-MEX-002` |
+| Create, edit, submit, cancel, approve, or otherwise process an expense | UNKNOWN; no action was activated | UNKNOWN | UNKNOWN | UNKNOWN | `FYHBA-MEX-002` |
+
+Navigation and visible controls do not establish permission to view or change
+financial records.

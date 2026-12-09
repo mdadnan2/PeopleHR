@@ -70,3 +70,14 @@ Priority is a proposed replacement-project priority, not an observed portal sett
 | MPL-FR-002 | PROPOSED replacement requirement: distinguish Me → Planner from the separate top-level Planner destination in navigation. | `FYHBA-MPL-002` | INFERRED | P2 — both destinations are visibly labelled Planner. | The replacement navigation makes the Me hierarchy and top-level Planner destination distinguishable without relying on an ambiguous duplicate label alone. | Approved navigation and information architecture. | Should the two Planner destinations remain separate in the replacement? |
 
 These requirements do not establish original event, task, calendar, or filter behavior.
+
+## Me → Expenses
+
+Priority is a proposed replacement-project priority, not an observed portal setting. Classification separates verified navigation from replacement-only recommendations.
+
+| Requirement ID | Requirement description | Source evidence ID | Classification | Priority and justification | Acceptance criteria | Dependencies | Open questions |
+|---|---|---|---|---|---|---|---|
+| MEX-FR-001 | An authenticated Employee must be able to reach the Expenses subsection through Me navigation. | `FYHBA-MEX-001`, `FYHBA-MEX-002` | VERIFIED | P1 — preserves observed employee navigation. | Selecting the Me Expenses secondary-navigation item marks it active while the URL remains `MyDetails.aspx`. | Authentication and employee navigation. | Does page access establish visibility of any financial data? |
+| MEX-FR-002 | PROPOSED replacement safeguard: expose expense or reimbursement information only after the data inventory, privacy controls, and role-level authorization are explicitly approved. | `FYHBA-MEX-002` | PROPOSED | P1 — the production content was withheld because it may contain sensitive financial and personal information. | Tests using synthetic data confirm that only explicitly approved fields are returned to authorized roles; no live values are used. | Approved data inventory, privacy policy, and RBAC decisions. | Which data fields and roles, if any, are approved for the replacement view? |
+
+No expense transaction or workflow requirements are established by this inspection.

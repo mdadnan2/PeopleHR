@@ -62,3 +62,10 @@ event/task classification, leave rules, recurrence, notifications,
 permissions, and action behavior remain **UNKNOWN**. The previously recorded
 Office, Absence, Earned Leaves, and Late filters belong to the separate
 top-level Planner observation and are not attributed to Me → Planner.
+
+## Me → Expenses
+
+No Expenses-domain or validation business rule was confirmed. Expense
+categories, transaction lifecycle, approvals, reimbursement, currencies,
+limits, required fields or attachments, and validation remain **UNKNOWN**.
+No expense values or transaction contents were read.

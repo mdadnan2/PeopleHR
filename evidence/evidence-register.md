@@ -17,6 +17,8 @@ reproduced in shareable evidence.
 | `FYHBA-SAL-002` | Me → Salary Details content | Sanitized Playwright DOM inspection/transcription | [FYHBA-SAL-002-salary-details-dom.redacted.md](./FYHBA-SAL-002-salary-details-dom.redacted.md) | Value-free structure and control metadata; sensitive headings, values, and unapproved link labels omitted. | Sanitized transcription only; no raw DOM or financial values included. | [Salary Details module](../modules/employee-salary-details.md), [requirements](../02-functional-requirements.md), [RBAC](../04-rbac-matrix.md). |
 | `FYHBA-MPL-001` | Me → Planner navigation | Playwright element screenshot | [FYHBA-MPL-001.png](../screenshots/FYHBA-MPL-001.png) | Screenshot cropped to the Me secondary-navigation Planner link only; excludes calendar content. | Sanitized by capture scope; no event or employee values visible. | [Planner module](../modules/employee-planner.md), [discovery register](../01-discovery-register.md). |
 | `FYHBA-MPL-002` | Me → Planner content | Sanitized Playwright DOM inspection/transcription | [FYHBA-MPL-002-planner-dom.redacted.md](./FYHBA-MPL-002-planner-dom.redacted.md) | Value-free page, table, and control structure; calendar cell content and unsafe labels omitted. | Sanitized transcription only; no raw DOM or event values included. | [Planner module](../modules/employee-planner.md), [requirements](../02-functional-requirements.md), [RBAC](../04-rbac-matrix.md). |
+| `FYHBA-MEX-001` | Me → Expenses navigation | Playwright element screenshot | [FYHBA-MEX-001.png](../screenshots/FYHBA-MEX-001.png) | Screenshot cropped to the active Me secondary-navigation Expenses link; no claim content visible. | Sanitized by capture scope. | [Expenses module](../modules/employee-expenses.md), [discovery register](../01-discovery-register.md). |
+| `FYHBA-MEX-002` | Me → Expenses content | Sanitized DOM-derived structural transcription | [FYHBA-MEX-002-expenses-dom.redacted.md](./FYHBA-MEX-002-expenses-dom.redacted.md) | Value-free structure, navigation, and control metadata; no financial or personal content transcribed. | Sanitized transcription only; no raw DOM, table-cell content, or financial values included. | [Expenses module](../modules/employee-expenses.md), [requirements](../02-functional-requirements.md), [RBAC](../04-rbac-matrix.md). |
 
 ## Capture context
 
@@ -44,3 +46,8 @@ reproduced in shareable evidence.
   navigation link. `FYHBA-MPL-002` records structural metadata only; event
   text, dates, and other personal calendar content were not transcribed.
   Raw browser snapshots remain private under `.playwright-mcp/`.
+- **Me → Expenses capture:** `FYHBA-MEX-001` is cropped to the active
+  secondary-navigation link. `FYHBA-MEX-002` records structural metadata
+  only; expense values, transaction contents, heading text, and non-navigation
+  link labels were not read or transcribed. Raw browser captures remain
+  private under `.playwright-mcp/`.

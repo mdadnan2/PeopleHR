@@ -41,3 +41,9 @@ not safely established and are not diagrammed.
 [Employee Planner diagrams](./employee-planner.md) shows the verified
 Me → Planner navigation path only. Calendar cell content and table
 relationships are not inferred.
+
+## Me → Expenses
+
+[Employee Expenses diagrams](./employee-expenses.md) shows the verified
+navigation path only. Expense content, transaction structure, and workflows
+are not inferred.

@@ -93,3 +93,17 @@ for its restricted location and sanitized evidence references.
 | MPL-UNK-006 | UNKNOWN | Which create/edit/delete actions, permissions, validations, and workflows, if any, are available for this Employee session? No action was activated. |
 | MPL-UNK-007 | UNKNOWN | What loading, empty, and error states occur in Me → Planner? No such state was established safely. |
 | MPL-UNK-008 | UNKNOWN | What are the original Planner data ownership, database schema, API contracts, and relationships? No production API or database was inspected. |
+
+## Me → Expenses
+
+| Question ID | Classification | Open question |
+|---|---|---|
+| MEX-UNK-001 | UNKNOWN | What are the safe, generic section labels and the purpose of the page's visible content? Heading and content labels were not transcribed. |
+| MEX-UNK-002 | UNKNOWN | What expense or reimbursement information and data layout does this view present? Transaction contents and values were not inspected. |
+| MEX-UNK-003 | UNKNOWN | What is the visible button's label, accessible name, and apparent purpose? It was not activated. |
+| MEX-UNK-004 | UNKNOWN | Which visible links, if any, are navigation or actions, and what do they do? Labels beyond the verified Me Expenses navigation were not recorded. |
+| MEX-UNK-005 | UNKNOWN | What loading, empty, and error states appear? No message text was inspected; no alert, status, progress, or busy indicator was detected. |
+| MEX-UNK-006 | UNKNOWN | What data can the Employee role view, and what are the Manager, HR, and Administrator permissions and data scopes? |
+| MEX-UNK-007 | UNKNOWN | What expense categories, lifecycle, approval, reimbursement, currency, limit, required-field, attachment, or validation rules apply? |
+| MEX-UNK-008 | UNKNOWN | What are the original Expenses data ownership, database schema, API contracts, and retention/audit requirements? No database or API was inspected. |
+| MEX-UNK-009 | UNKNOWN | What accessible names and keyboard interactions are intended for the visible button and page links? Keyboard behavior was not tested. |

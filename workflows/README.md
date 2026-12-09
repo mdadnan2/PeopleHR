@@ -96,3 +96,22 @@ not opened. The URL remained `MyDetails.aspx`.
 **Not verified:** Any event/task content, filter, date/view navigation,
 create/edit/delete action, or calendar workflow. No calendar control or
 content link was activated.
+
+## Me → Expenses — verified read-only navigation
+
+```mermaid
+flowchart LR
+    A[Authenticated Employee session] --> B[Select Me]
+    B --> C[MyDetails page]
+    C --> D[Select Me secondary Expenses]
+    D --> E[Expenses navigation becomes active]
+    E --> F[Inspect structure without reading financial content]
+```
+
+**Evidence:** `FYHBA-MEX-001` and `FYHBA-MEX-002`. The Me secondary
+navigation Expenses link was selected; the separate Authorizations → Expenses
+area was not opened. The URL remained `MyDetails.aspx`.
+
+**Not verified:** Any transaction content, filter, document access,
+create/edit/submit/cancel/approve action, validation, or expense workflow. No
+control other than normal navigation was activated.

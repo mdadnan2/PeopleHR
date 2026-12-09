@@ -5,7 +5,7 @@
 | Dashboard | Documented | `OBSERVED`; see [module notes](./modules/dashboard.md) and [redacted snapshot transcription](./evidence/dashboard.snapshot.redacted.md). |
 | News | Identified; detailed documentation pending | Previously observed empty-state page. |
 | Me — Planner | Documented | Employee-session inspection; see [module notes](./modules/employee-planner.md) and evidence IDs `FYHBA-MPL-001`–`FYHBA-MPL-002`. Calendar cell contents were not transcribed. |
-| Me — Expenses | Identified; detailed documentation pending | Secondary section visible in Me navigation. |
+| Me — Expenses | Documented | Employee-session inspection; see [module notes](./modules/employee-expenses.md) and evidence IDs `FYHBA-MEX-001`–`FYHBA-MEX-002`. Financial and personal content was not transcribed. |
 | Me — Documents | Identified; detailed documentation pending | Secondary section visible in Me navigation. |
 | Me — Personal | Documented | Employee-session inspection; see [module notes](./modules/employee-personal.md) and evidence IDs `FYHBA-PER-001`–`FYHBA-PER-003`. |
 | Me — Salary Details | Documented | Employee-session inspection; see [module notes](./modules/employee-salary-details.md) and evidence IDs `FYHBA-SAL-001`–`FYHBA-SAL-002`. Detailed financial content intentionally not transcribed. |
@@ -90,3 +90,10 @@
 | MPL-OBS-003 | OBSERVED | The two tables contain nine rows each; the first has one cell per row and the second has thirty-one cells per row. No ARIA grid roles or safe weekday headers were identified. | `FYHBA-MPL-002` |
 | MPL-OBS-004 | OBSERVED | Thirty-four visible links and no visible native buttons, forms, inputs, selects, or textareas were detected. Only the two distinct Planner navigation labels were retained; other link text was not transcribed. | `FYHBA-MPL-002` |
 | MPL-OBS-005 | UNKNOWN | Calendar view type, period navigation, weekday/date organization, categories, legends, event/task meanings, and empty/error states were not safely established. | `FYHBA-MPL-002`; see `MPL-UNK-*` in [open questions](./08-open-questions.md). |
+
+## Me → Expenses findings
+
+| Finding ID | Classification | Summary | Evidence |
+|---|---|---|---|
+| MEX-OBS-001 | VERIFIED | An authenticated Employee session can navigate to the Expenses item within Me; it becomes active and the URL remains `MyDetails.aspx`. | `FYHBA-MEX-001`, `FYHBA-MEX-002` |
+| MEX-OBS-002 | OBSERVED | The view has one visible section and three heading elements; no visible native form or table was found. One enabled native button and 36 visible links occur on the page; content labels and transaction text were not read. | `FYHBA-MEX-002` |

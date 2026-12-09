@@ -11,17 +11,17 @@ portal, to inform a separately proposed HRMS implementation.
 - Do not activate actions that submit, save, approve, reject, upload, download,
   or alter filters, settings, attendance, or records.
 - Label findings `OBSERVED`, `INFERRED`, or `UNKNOWN`.
-- Do not record employee names, contact details, salary values, or other
-  personal information. Raw browser snapshots may contain such data and must
-  remain local and access-restricted.
+- Do not record employee names, contact details, salary or expense values,
+  transaction details, or other personal information. Raw browser snapshots
+  may contain such data and must remain local and access-restricted.
 - Proposed designs describe the replacement HRMS, not the original portal.
 
 ## Progress
 
 Dashboard, Me → Personal, Me → Contacts, Me → Skills, Me → Salary Details,
-and Me → Planner are documented from read-only inspection. Other modules are
-identified in [01-discovery-register.md](./01-discovery-register.md) and will
-be documented incrementally.
+Me → Planner, and Me → Expenses are documented from read-only inspection.
+Other modules are identified in [01-discovery-register.md](./01-discovery-register.md)
+and will be documented incrementally.
 
 ## Documents
 
@@ -40,4 +40,5 @@ be documented incrementally.
 - [Me → Skills module](./modules/employee-skills.md)
 - [Me → Salary Details module](./modules/employee-salary-details.md)
 - [Me → Planner module](./modules/employee-planner.md)
+- [Me → Expenses module](./modules/employee-expenses.md)
 - [Evidence register](./evidence/evidence-register.md)

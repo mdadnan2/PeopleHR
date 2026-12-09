@@ -63,3 +63,10 @@ No production endpoint was called or inferred from the page URL. The original
 Me → Planner API, request/response contracts, and permissions remain
 **UNKNOWN**. No replacement endpoint is proposed because the observed view's
 function, fields, categories, and data ownership were not established safely.
+
+## Me → Expenses — API boundary
+
+No production endpoint was called or inferred from the page URL. The original
+Me → Expenses API, request/response contracts, and permissions remain
+**UNKNOWN**. No replacement endpoint is proposed because financial fields,
+data ownership, and authorization requirements were not established safely.
