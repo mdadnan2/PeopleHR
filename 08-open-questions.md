@@ -107,3 +107,18 @@ for its restricted location and sanitized evidence references.
 | MEX-UNK-007 | UNKNOWN | What expense categories, lifecycle, approval, reimbursement, currency, limit, required-field, attachment, or validation rules apply? |
 | MEX-UNK-008 | UNKNOWN | What are the original Expenses data ownership, database schema, API contracts, and retention/audit requirements? No database or API was inspected. |
 | MEX-UNK-009 | UNKNOWN | What accessible names and keyboard interactions are intended for the visible button and page links? Keyboard behavior was not tested. |
+
+## Me → Documents
+
+| Question ID | Classification | Open question |
+|---|---|---|
+| MDO-UNK-001 | UNKNOWN | What safe, generic headings and content structure are intended for this view? Heading text was not inspected. |
+| MDO-UNK-002 | UNKNOWN | Does the Me → Documents view display employee-specific documents or metadata? No document rows or labels were inspected. |
+| MDO-UNK-003 | UNKNOWN | Which visible links, if any, relate to documents, and what are their purposes? Labels and destinations other than the verified navigation item were not inspected. |
+| MDO-UNK-004 | UNKNOWN | What document types, categories, file formats, metadata, ownership, or relationships are supported? |
+| MDO-UNK-005 | UNKNOWN | Which roles may view document content or metadata, and what is the data scope for the Employee session? Manager, HR, and Administrator permissions are unknown. |
+| MDO-UNK-006 | UNKNOWN | What upload, download, preview, print, edit, delete, or sharing workflows and permissions exist? No document control was activated. |
+| MDO-UNK-007 | UNKNOWN | What access, retention, deletion, audit, legal, or compliance rules apply to employee documents? |
+| MDO-UNK-008 | UNKNOWN | What loading, empty, and error states appear? Message text was not inspected; no alert, status, progress, or busy indicator was detected. |
+| MDO-UNK-009 | UNKNOWN | What accessible names and keyboard interactions are intended for the view's links and controls? Keyboard behavior was not tested. |
+| MDO-UNK-010 | UNKNOWN | What are the original Documents data ownership, database schema, API contracts, and integrations? No database or API was inspected. |

@@ -81,3 +81,14 @@ Priority is a proposed replacement-project priority, not an observed portal sett
 | MEX-FR-002 | PROPOSED replacement safeguard: expose expense or reimbursement information only after the data inventory, privacy controls, and role-level authorization are explicitly approved. | `FYHBA-MEX-002` | PROPOSED | P1 — the production content was withheld because it may contain sensitive financial and personal information. | Tests using synthetic data confirm that only explicitly approved fields are returned to authorized roles; no live values are used. | Approved data inventory, privacy policy, and RBAC decisions. | Which data fields and roles, if any, are approved for the replacement view? |
 
 No expense transaction or workflow requirements are established by this inspection.
+
+## Me → Documents
+
+Priority is a proposed replacement-project priority, not an observed portal setting. Classification separates verified navigation from replacement-only recommendations.
+
+| Requirement ID | Requirement description | Source evidence ID | Classification | Priority and justification | Acceptance criteria | Dependencies | Open questions |
+|---|---|---|---|---|---|---|---|
+| MDO-FR-001 | An authenticated Employee must be able to reach the Documents subsection through Me navigation. | `FYHBA-MDO-001`, `FYHBA-MDO-002` | VERIFIED | P1 — preserves observed employee navigation. | Selecting the Me Documents secondary-navigation item marks it active while the URL remains `MyDetails.aspx`. | Authentication and employee navigation. | What content and access scope does this view provide? |
+| MDO-FR-002 | PROPOSED replacement safeguard: make document metadata or content visible only under an explicitly approved data and role-access policy; do not use live production values in documentation or test fixtures. | `FYHBA-MDO-002` | PROPOSED | P1 — employee documents may contain highly sensitive information. | Synthetic-data tests confirm that only explicitly approved information is available to authorized roles; no live values are used. | Approved data inventory, privacy policy, and RBAC decisions. | Which document information and roles, if any, are approved for the replacement view? |
+
+No document type, content, or operational workflow requirement is established by this inspection.

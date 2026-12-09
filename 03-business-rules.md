@@ -69,3 +69,10 @@ No Expenses-domain or validation business rule was confirmed. Expense
 categories, transaction lifecycle, approvals, reimbursement, currencies,
 limits, required fields or attachments, and validation remain **UNKNOWN**.
 No expense values or transaction contents were read.
+
+## Me → Documents
+
+No document-domain or validation business rule was confirmed. Document types,
+categories, file formats, requiredness, access, approval, retention, and
+deletion rules remain **UNKNOWN**. No document names, metadata, or contents
+were inspected.

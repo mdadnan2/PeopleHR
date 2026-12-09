@@ -10,6 +10,7 @@
 | `FYHBA-SAL-001` | [FYHBA-SAL-001.png](./FYHBA-SAL-001.png) | Cropped to the Salary Details navigation tab only; no financial or employee values are included. |
 | `FYHBA-MPL-001` | [FYHBA-MPL-001.png](./FYHBA-MPL-001.png) | Cropped to the Me secondary-navigation Planner link; no calendar content is included. |
 | `FYHBA-MEX-001` | [FYHBA-MEX-001.png](./FYHBA-MEX-001.png) | Cropped to the active Me secondary-navigation Expenses link; no claim content is included. |
+| `FYHBA-MDO-001` | [FYHBA-MDO-001.png](./FYHBA-MDO-001.png) | Cropped to the active Me secondary-navigation Documents link; no employee document content is included. |
 
 ## Restricted captures
 

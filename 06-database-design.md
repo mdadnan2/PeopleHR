@@ -112,3 +112,10 @@ No expense fields, values, transaction relationships, or data ownership were
 established by the privacy-safe inspection. The original database schema is
 **UNKNOWN**. No replacement entity or attributes are proposed from the
 available evidence.
+
+## Me → Documents data concepts
+
+No document fields, metadata, record relationships, or data ownership were
+established by the privacy-safe inspection. The original database schema is
+**UNKNOWN**. No replacement entity or attributes are proposed from the
+available evidence.

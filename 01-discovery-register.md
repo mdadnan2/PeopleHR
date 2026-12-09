@@ -6,7 +6,7 @@
 | News | Identified; detailed documentation pending | Previously observed empty-state page. |
 | Me — Planner | Documented | Employee-session inspection; see [module notes](./modules/employee-planner.md) and evidence IDs `FYHBA-MPL-001`–`FYHBA-MPL-002`. Calendar cell contents were not transcribed. |
 | Me — Expenses | Documented | Employee-session inspection; see [module notes](./modules/employee-expenses.md) and evidence IDs `FYHBA-MEX-001`–`FYHBA-MEX-002`. Financial and personal content was not transcribed. |
-| Me — Documents | Identified; detailed documentation pending | Secondary section visible in Me navigation. |
+| Me — Documents | Documented | Employee-session inspection; see [module notes](./modules/employee-documents.md) and evidence IDs `FYHBA-MDO-001`–`FYHBA-MDO-002`. Document labels and contents were not inspected. |
 | Me — Personal | Documented | Employee-session inspection; see [module notes](./modules/employee-personal.md) and evidence IDs `FYHBA-PER-001`–`FYHBA-PER-003`. |
 | Me — Salary Details | Documented | Employee-session inspection; see [module notes](./modules/employee-salary-details.md) and evidence IDs `FYHBA-SAL-001`–`FYHBA-SAL-002`. Detailed financial content intentionally not transcribed. |
 | Me — Contacts | Documented | Employee-session inspection; see [module notes](./modules/employee-contacts.md) and evidence IDs `FYHBA-CON-001`–`FYHBA-CON-002`. |
@@ -97,3 +97,10 @@
 |---|---|---|---|
 | MEX-OBS-001 | VERIFIED | An authenticated Employee session can navigate to the Expenses item within Me; it becomes active and the URL remains `MyDetails.aspx`. | `FYHBA-MEX-001`, `FYHBA-MEX-002` |
 | MEX-OBS-002 | OBSERVED | The view has one visible section and three heading elements; no visible native form or table was found. One enabled native button and 36 visible links occur on the page; content labels and transaction text were not read. | `FYHBA-MEX-002` |
+
+## Me → Documents findings
+
+| Finding ID | Classification | Summary | Evidence |
+|---|---|---|---|
+| MDO-OBS-001 | VERIFIED | An authenticated Employee session can navigate to the Documents item within Me; it becomes active and the URL remains `MyDetails.aspx`. | `FYHBA-MDO-001`, `FYHBA-MDO-002` |
+| MDO-OBS-002 | OBSERVED | The view has three visible heading elements and one section; no visible native form, table, button, input, select, or textarea was found. There are 24 visible links across the page; labels and document metadata were not inspected. | `FYHBA-MDO-002` |

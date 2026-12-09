@@ -115,3 +115,22 @@ area was not opened. The URL remained `MyDetails.aspx`.
 **Not verified:** Any transaction content, filter, document access,
 create/edit/submit/cancel/approve action, validation, or expense workflow. No
 control other than normal navigation was activated.
+
+## Me → Documents — verified read-only navigation
+
+```mermaid
+flowchart LR
+    A[Authenticated Employee session] --> B[Select Me]
+    B --> C[MyDetails page]
+    C --> D[Select Me secondary Documents]
+    D --> E[Documents navigation becomes active]
+    E --> F[Inspect structure without reading document information]
+```
+
+**Evidence:** `FYHBA-MDO-001` and `FYHBA-MDO-002`. The Me secondary
+navigation Documents link was selected; the separate top-level Documents
+section was not opened. The URL remained `MyDetails.aspx`.
+
+**Not verified:** Any document content, metadata, category, file format,
+upload/download/preview/print/edit/delete/share action, validation, or
+document workflow. No document link or control was activated.

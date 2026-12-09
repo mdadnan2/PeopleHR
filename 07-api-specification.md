@@ -70,3 +70,10 @@ No production endpoint was called or inferred from the page URL. The original
 Me → Expenses API, request/response contracts, and permissions remain
 **UNKNOWN**. No replacement endpoint is proposed because financial fields,
 data ownership, and authorization requirements were not established safely.
+
+## Me → Documents — API boundary
+
+No production endpoint was called or inferred from the page URL. The original
+Me → Documents API, request/response contracts, and permissions remain
+**UNKNOWN**. No replacement endpoint is proposed because document data,
+ownership, and authorization requirements were not established safely.

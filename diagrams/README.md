@@ -47,3 +47,9 @@ relationships are not inferred.
 [Employee Expenses diagrams](./employee-expenses.md) shows the verified
 navigation path only. Expense content, transaction structure, and workflows
 are not inferred.
+
+## Me → Documents
+
+[Employee Documents diagrams](./employee-documents.md) shows the verified
+navigation path only. Document contents, metadata, relationships, and
+workflows are not inferred.

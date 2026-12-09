@@ -74,3 +74,14 @@ permissions or data scope for either destination.
 
 Navigation and visible controls do not establish permission to view or change
 financial records.
+
+## Me → Documents
+
+| Capability | Employee | Manager | HR | Administrator | Evidence |
+|---|---|---|---|---|---|
+| Navigate to Me → Documents in the inspected session | VERIFIED for the available Employee account | UNKNOWN | UNKNOWN | UNKNOWN | `FYHBA-MDO-001`, `FYHBA-MDO-002` |
+| View employee documents or their metadata | UNKNOWN; document labels, rows, and contents were not inspected | UNKNOWN | UNKNOWN | UNKNOWN | `FYHBA-MDO-002` |
+| Upload, download, preview, print, edit, delete, or share documents | UNKNOWN; no document action was attempted | UNKNOWN | UNKNOWN | UNKNOWN | `FYHBA-MDO-002` |
+
+Navigation visibility does not establish access to documents or authorization
+for document actions.

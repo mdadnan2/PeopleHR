@@ -19,6 +19,8 @@ reproduced in shareable evidence.
 | `FYHBA-MPL-002` | Me → Planner content | Sanitized Playwright DOM inspection/transcription | [FYHBA-MPL-002-planner-dom.redacted.md](./FYHBA-MPL-002-planner-dom.redacted.md) | Value-free page, table, and control structure; calendar cell content and unsafe labels omitted. | Sanitized transcription only; no raw DOM or event values included. | [Planner module](../modules/employee-planner.md), [requirements](../02-functional-requirements.md), [RBAC](../04-rbac-matrix.md). |
 | `FYHBA-MEX-001` | Me → Expenses navigation | Playwright element screenshot | [FYHBA-MEX-001.png](../screenshots/FYHBA-MEX-001.png) | Screenshot cropped to the active Me secondary-navigation Expenses link; no claim content visible. | Sanitized by capture scope. | [Expenses module](../modules/employee-expenses.md), [discovery register](../01-discovery-register.md). |
 | `FYHBA-MEX-002` | Me → Expenses content | Sanitized DOM-derived structural transcription | [FYHBA-MEX-002-expenses-dom.redacted.md](./FYHBA-MEX-002-expenses-dom.redacted.md) | Value-free structure, navigation, and control metadata; no financial or personal content transcribed. | Sanitized transcription only; no raw DOM, table-cell content, or financial values included. | [Expenses module](../modules/employee-expenses.md), [requirements](../02-functional-requirements.md), [RBAC](../04-rbac-matrix.md). |
+| `FYHBA-MDO-001` | Me → Documents navigation | Playwright element screenshot | [FYHBA-MDO-001.png](../screenshots/FYHBA-MDO-001.png) | Screenshot cropped to the active Me secondary-navigation Documents link; no employee document content visible. | Sanitized by capture scope. | [Documents module](../modules/employee-documents.md), [discovery register](../01-discovery-register.md). |
+| `FYHBA-MDO-002` | Me → Documents content | Sanitized DOM-derived structural transcription | [FYHBA-MDO-002-documents-dom.redacted.md](./FYHBA-MDO-002-documents-dom.redacted.md) | Value-free structure and control metadata; document rows, labels, metadata, and contents were not inspected. | Sanitized transcription only; no raw DOM or employee document information included. | [Documents module](../modules/employee-documents.md), [requirements](../02-functional-requirements.md), [RBAC](../04-rbac-matrix.md). |
 
 ## Capture context
 
@@ -51,3 +53,7 @@ reproduced in shareable evidence.
   only; expense values, transaction contents, heading text, and non-navigation
   link labels were not read or transcribed. Raw browser captures remain
   private under `.playwright-mcp/`.
+- **Me → Documents capture:** `FYHBA-MDO-001` is cropped to the active
+  secondary-navigation link. `FYHBA-MDO-002` records structural metadata
+  only; document rows, filenames, labels, metadata, and contents were not
+  inspected. Raw browser captures remain private under `.playwright-mcp/`.
