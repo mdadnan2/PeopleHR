@@ -11,6 +11,7 @@
 | `FYHBA-MPL-001` | [FYHBA-MPL-001.png](./FYHBA-MPL-001.png) | Cropped to the Me secondary-navigation Planner link; no calendar content is included. |
 | `FYHBA-MEX-001` | [FYHBA-MEX-001.png](./FYHBA-MEX-001.png) | Cropped to the active Me secondary-navigation Expenses link; no claim content is included. |
 | `FYHBA-MDO-001` | [FYHBA-MDO-001.png](./FYHBA-MDO-001.png) | Cropped to the active Me secondary-navigation Documents link; no employee document content is included. |
+| `FYHBA-MTH-001` | [FYHBA-MTH-001.png](./FYHBA-MTH-001.png) | Cropped to the Me secondary-navigation Thanks link only; no appreciation or employee content is included. |
 
 ## Restricted captures
 

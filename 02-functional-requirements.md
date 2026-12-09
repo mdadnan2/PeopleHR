@@ -92,3 +92,14 @@ Priority is a proposed replacement-project priority, not an observed portal sett
 | MDO-FR-002 | PROPOSED replacement safeguard: make document metadata or content visible only under an explicitly approved data and role-access policy; do not use live production values in documentation or test fixtures. | `FYHBA-MDO-002` | PROPOSED | P1 — employee documents may contain highly sensitive information. | Synthetic-data tests confirm that only explicitly approved information is available to authorized roles; no live values are used. | Approved data inventory, privacy policy, and RBAC decisions. | Which document information and roles, if any, are approved for the replacement view? |
 
 No document type, content, or operational workflow requirement is established by this inspection.
+
+## Me → Thanks
+
+Priority is a proposed replacement-project priority, not an observed portal setting. Classification separates verified navigation from replacement-only recommendations.
+
+| Requirement ID | Requirement description | Source evidence ID | Classification | Priority and justification | Acceptance criteria | Dependencies | Open questions |
+|---|---|---|---|---|---|---|---|
+| MTH-FR-001 | An authenticated Employee must be able to reach the Thanks subsection through the Me secondary navigation. | `FYHBA-MTH-001`, `FYHBA-MTH-002` | VERIFIED | P1 — preserves observed employee navigation. | Selecting Me → Thanks marks that secondary-navigation item active while the URL remains `MyDetails.aspx`. | Authentication and employee navigation. | What content and access scope does this view provide? |
+| MTH-FR-002 | PROPOSED replacement safeguard: expose appreciation or employee-related content only under an explicitly approved privacy and role-access policy; do not use live production content in documentation or test fixtures. | `FYHBA-MTH-002` | PROPOSED | P1 — the content may contain personal information. | Synthetic-data tests confirm that only explicitly approved information is available to authorized roles; no live values are used. | Approved data inventory, privacy policy, and RBAC decisions. | Which content and roles, if any, are approved for the replacement view? |
+
+No appreciation content, posting, commenting, reaction, or other operational workflow requirement is established by this inspection.

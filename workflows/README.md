@@ -134,3 +134,19 @@ section was not opened. The URL remained `MyDetails.aspx`.
 **Not verified:** Any document content, metadata, category, file format,
 upload/download/preview/print/edit/delete/share action, validation, or
 document workflow. No document link or control was activated.
+
+## Me → Thanks — verified read-only navigation
+
+```mermaid
+flowchart LR
+    A[Authenticated Employee session] --> B[Me primary navigation]
+    B --> C[Select Me secondary-navigation Thanks]
+    C --> D[Thanks link becomes active]
+```
+
+**Evidence:** `FYHBA-MTH-001` and `FYHBA-MTH-002`. The separate top-level
+Thanks destination was not opened. No appreciation post or comment was
+opened, and no content-level action was activated.
+
+**Not verified:** Any content, posting, commenting, reaction, moderation,
+notification, permission, or other Thanks workflow.

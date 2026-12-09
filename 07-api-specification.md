@@ -77,3 +77,10 @@ No production endpoint was called or inferred from the page URL. The original
 Me → Documents API, request/response contracts, and permissions remain
 **UNKNOWN**. No replacement endpoint is proposed because document data,
 ownership, and authorization requirements were not established safely.
+
+## Me → Thanks — API boundary
+
+No production endpoint was called or inferred from the page URL. The original
+Me → Thanks API, request/response contracts, and permissions remain
+**UNKNOWN**. No replacement endpoint is proposed because content, data
+ownership, and authorization requirements were not established safely.

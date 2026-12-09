@@ -122,3 +122,16 @@ for its restricted location and sanitized evidence references.
 | MDO-UNK-008 | UNKNOWN | What loading, empty, and error states appear? Message text was not inspected; no alert, status, progress, or busy indicator was detected. |
 | MDO-UNK-009 | UNKNOWN | What accessible names and keyboard interactions are intended for the view's links and controls? Keyboard behavior was not tested. |
 | MDO-UNK-010 | UNKNOWN | What are the original Documents data ownership, database schema, API contracts, and integrations? No database or API was inspected. |
+
+## Me → Thanks
+
+| Question ID | Classification | Open question |
+|---|---|---|
+| MTH-UNK-001 | UNKNOWN | What safe, generic headings and content structure are intended for this view? Heading text and content-bearing elements were not inspected. |
+| MTH-UNK-002 | UNKNOWN | What appreciation-related information, if any, does Me → Thanks present, and how is it organized? No post or comment content was inspected. |
+| MTH-UNK-003 | UNKNOWN | Which content-level actions, if any, are available in this subsection, and what are their authorization and behavior? No content-level control was activated. |
+| MTH-UNK-004 | UNKNOWN | What content scope is available to the Employee session, and what are the Manager, HR, and Administrator permissions? |
+| MTH-UNK-005 | UNKNOWN | What categories, posting, commenting, reaction, moderation, notification, or other business rules apply? None were established by safe navigation inspection. |
+| MTH-UNK-006 | UNKNOWN | What loading, empty, and error states appear? Content and message text were not inspected; no alert, status, progress, busy, or live-region indicator was detected. |
+| MTH-UNK-007 | UNKNOWN | What accessible names and keyboard interactions are intended for any content-level controls? No such control was activated or behaviorally tested. |
+| MTH-UNK-008 | UNKNOWN | What are the original Thanks data ownership, database schema, API contracts, and integrations? No database or API was inspected. |

@@ -11,7 +11,7 @@
 | Me — Salary Details | Documented | Employee-session inspection; see [module notes](./modules/employee-salary-details.md) and evidence IDs `FYHBA-SAL-001`–`FYHBA-SAL-002`. Detailed financial content intentionally not transcribed. |
 | Me — Contacts | Documented | Employee-session inspection; see [module notes](./modules/employee-contacts.md) and evidence IDs `FYHBA-CON-001`–`FYHBA-CON-002`. |
 | Me — Skills | Documented | Employee-session inspection; see [module notes](./modules/employee-skills.md) and evidence IDs `FYHBA-SKL-001`–`FYHBA-SKL-002`. |
-| Me — Thanks | Identified; detailed documentation pending | Secondary section visible in Me navigation. |
+| Me — Thanks | Documented | Employee-session inspection; see [module notes](./modules/employee-thanks.md) and evidence IDs `FYHBA-MTH-001`–`FYHBA-MTH-002`. Appreciation content was not inspected. The separate top-level Thanks module was not opened. |
 | Me — TDS Declaration | Identified; detailed documentation pending | Secondary section visible in Me navigation. |
 | Me — Salary Loan | Identified; detailed documentation pending | Secondary section visible in Me navigation. |
 | Documents | Identified; detailed documentation pending | Previously observed company-document page with no documents listed. |
@@ -104,3 +104,10 @@
 |---|---|---|---|
 | MDO-OBS-001 | VERIFIED | An authenticated Employee session can navigate to the Documents item within Me; it becomes active and the URL remains `MyDetails.aspx`. | `FYHBA-MDO-001`, `FYHBA-MDO-002` |
 | MDO-OBS-002 | OBSERVED | The view has three visible heading elements and one section; no visible native form, table, button, input, select, or textarea was found. There are 24 visible links across the page; labels and document metadata were not inspected. | `FYHBA-MDO-002` |
+
+## Me → Thanks findings
+
+| Finding ID | Classification | Summary | Evidence |
+|---|---|---|---|
+| MTH-OBS-001 | VERIFIED | An authenticated Employee session can navigate to Thanks within the Me secondary navigation; it becomes active and the URL remains `MyDetails.aspx`. The separate top-level Thanks link was not opened. | `FYHBA-MTH-001`, `FYHBA-MTH-002` |
+| MTH-OBS-002 | OBSERVED | The view has one visible section and three heading elements; no visible native form, table, button, or input control was found. There are 23 visible links across the page. Content text and non-navigation link labels were not inspected. | `FYHBA-MTH-002` |

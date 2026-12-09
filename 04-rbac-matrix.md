@@ -85,3 +85,14 @@ financial records.
 
 Navigation visibility does not establish access to documents or authorization
 for document actions.
+
+## Me → Thanks
+
+| Capability | Employee | Manager | HR | Administrator | Evidence |
+|---|---|---|---|---|---|
+| Navigate to Me → Thanks in the inspected session | VERIFIED for the available Employee account | UNKNOWN | UNKNOWN | UNKNOWN | `FYHBA-MTH-001`, `FYHBA-MTH-002` |
+| View appreciation or employee-specific content | UNKNOWN; content was not inspected | UNKNOWN | UNKNOWN | UNKNOWN | `FYHBA-MTH-002` |
+| Post, comment, react, or otherwise interact with content | UNKNOWN; no content-level action was activated | UNKNOWN | UNKNOWN | UNKNOWN | `FYHBA-MTH-002` |
+
+Navigation visibility does not establish content access, data scope, or
+authorization for any action.

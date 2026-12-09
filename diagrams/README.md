@@ -53,3 +53,9 @@ are not inferred.
 [Employee Documents diagrams](./employee-documents.md) shows the verified
 navigation path only. Document contents, metadata, relationships, and
 workflows are not inferred.
+
+## Me → Thanks
+
+[Employee Thanks diagram](./employee-thanks.md) shows only the verified
+Me → Thanks navigation path. Appreciation content and interactions are not
+inferred; the separate top-level Thanks destination was not opened.

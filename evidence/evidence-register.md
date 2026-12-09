@@ -21,6 +21,8 @@ reproduced in shareable evidence.
 | `FYHBA-MEX-002` | Me → Expenses content | Sanitized DOM-derived structural transcription | [FYHBA-MEX-002-expenses-dom.redacted.md](./FYHBA-MEX-002-expenses-dom.redacted.md) | Value-free structure, navigation, and control metadata; no financial or personal content transcribed. | Sanitized transcription only; no raw DOM, table-cell content, or financial values included. | [Expenses module](../modules/employee-expenses.md), [requirements](../02-functional-requirements.md), [RBAC](../04-rbac-matrix.md). |
 | `FYHBA-MDO-001` | Me → Documents navigation | Playwright element screenshot | [FYHBA-MDO-001.png](../screenshots/FYHBA-MDO-001.png) | Screenshot cropped to the active Me secondary-navigation Documents link; no employee document content visible. | Sanitized by capture scope. | [Documents module](../modules/employee-documents.md), [discovery register](../01-discovery-register.md). |
 | `FYHBA-MDO-002` | Me → Documents content | Sanitized DOM-derived structural transcription | [FYHBA-MDO-002-documents-dom.redacted.md](./FYHBA-MDO-002-documents-dom.redacted.md) | Value-free structure and control metadata; document rows, labels, metadata, and contents were not inspected. | Sanitized transcription only; no raw DOM or employee document information included. | [Documents module](../modules/employee-documents.md), [requirements](../02-functional-requirements.md), [RBAC](../04-rbac-matrix.md). |
+| `FYHBA-MTH-001` | Me → Thanks navigation | Playwright element screenshot | [FYHBA-MTH-001.png](../screenshots/FYHBA-MTH-001.png) | Cropped to the Me secondary-navigation Thanks link only; excludes appreciation content. | Sanitized by capture scope; no employee or appreciation content visible. | [Thanks module](../modules/employee-thanks.md), [discovery register](../01-discovery-register.md). |
+| `FYHBA-MTH-002` | Me → Thanks view structure | Sanitized DOM-derived structural transcription | [FYHBA-MTH-002-thanks-dom.redacted.md](./FYHBA-MTH-002-thanks-dom.redacted.md) | Value-free structure and navigation metadata; no posts, comments, or personal content transcribed. | Sanitized transcription only; no raw DOM or appreciation content included. | [Thanks module](../modules/employee-thanks.md), [requirements](../02-functional-requirements.md), [RBAC](../04-rbac-matrix.md). |
 
 ## Capture context
 
@@ -57,3 +59,9 @@ reproduced in shareable evidence.
   secondary-navigation link. `FYHBA-MDO-002` records structural metadata
   only; document rows, filenames, labels, metadata, and contents were not
   inspected. Raw browser captures remain private under `.playwright-mcp/`.
+- **Me → Thanks capture:** `FYHBA-MTH-001` is cropped to the Me
+  secondary-navigation Thanks link only. `FYHBA-MTH-002` records aggregate
+  structure and the verified navigation state; appreciation content,
+  employee details, and non-navigation link labels were not inspected. The
+  separate top-level Thanks destination was not opened. Raw browser captures
+  remain private under `.playwright-mcp/`.
