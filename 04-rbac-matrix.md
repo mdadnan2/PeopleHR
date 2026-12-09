@@ -17,3 +17,14 @@ permissions. The following entries are deliberately conservative.
 
 Do not treat the current authenticated session as proof of role-specific
 authorization behavior.
+
+## Me → Contacts
+
+| Capability | Employee | Manager | HR | Administrator | Evidence |
+|---|---|---|---|---|---|
+| Open Me → Contacts in the inspected session | VERIFIED for the available Employee account; does not establish self-only data scope | UNKNOWN | UNKNOWN | UNKNOWN | `FYHBA-CON-001`, `FYHBA-CON-002` |
+| View the Contacts panel in the inspected session | OBSERVED; personal values intentionally omitted | UNKNOWN | UNKNOWN | UNKNOWN | `FYHBA-CON-002` |
+| Edit address/contact fields or activate Add New | UNKNOWN; visible affordances were not activated | UNKNOWN | UNKNOWN | UNKNOWN | `FYHBA-CON-002` |
+
+The visible Add New and edit-style controls do not establish permission or
+successful behavior for any role.

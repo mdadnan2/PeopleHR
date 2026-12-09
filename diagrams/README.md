@@ -17,3 +17,9 @@ save/upload workflow or original database relationship is represented.
 
 The Dashboard read-only workflow remains embedded in
 [the Dashboard module](../modules/dashboard.md).
+
+## Me → Contacts
+
+[Employee Contacts diagrams](./employee-contacts.md) shows the observed
+navigation and visible component groups. It does not infer a contact
+relationship model or an add/edit workflow.

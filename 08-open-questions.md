@@ -39,3 +39,18 @@ For Me → Personal, a full-page screenshot contains employee data and remains
 local in the git-ignored `.playwright-mcp/` directory; it is not copied into
 shareable evidence. See [the evidence register](./evidence/evidence-register.md)
 for its restricted location and sanitized evidence references.
+
+## Me → Contacts
+
+| Question ID | Classification | Open question |
+|---|---|---|
+| CON-UNK-001 | UNKNOWN | Does Employee access guarantee that only the signed-in employee's own Contacts data is displayed? |
+| CON-UNK-002 | UNKNOWN | What are the exact labels, meanings, and groupings of the additional contact-form controls whose text was withheld to avoid recording private contact information? |
+| CON-UNK-003 | UNKNOWN | Which address/contact controls can be edited in normal use, and what save/update workflow exists? No action was activated. |
+| CON-UNK-004 | UNKNOWN | What do the two address-edit-style icons and thirteen unlabeled `icntime` links do? None were activated. |
+| CON-UNK-005 | UNKNOWN | What does Add New initiate, and what authorization, validation, and audit rules apply? It was not activated. |
+| CON-UNK-006 | UNKNOWN | Does Family / Emergency Contacts expose distinct categories or relationship types, and what are their rules? The section was not expanded or edited. |
+| CON-UNK-007 | UNKNOWN | Are any fields required, and what client/server validation, uniqueness, or conditional rules apply? The inspected native `required` attributes were false; validation was not tested. |
+| CON-UNK-008 | UNKNOWN | What accessible names and keyboard interactions are intended for the fields, icon links, phone-country controls, and Add New? Keyboard behavior was not tested. |
+| CON-UNK-009 | UNKNOWN | What are the original data ownership, schema, API, privacy, and retention rules for contact information? No database or API was inspected. |
+| CON-UNK-010 | UNKNOWN | What loading, empty, validation, and error states appear when Contacts data is unavailable? None were observed during this inspection. |

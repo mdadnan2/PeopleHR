@@ -24,3 +24,14 @@ No production endpoint was called or inferred from the page URL.
 No update, upload, or delete endpoint is specified. Any such endpoint must wait
 for verified field ownership, authorization, validation, audit, and workflow
 requirements. The original system's API remains UNKNOWN.
+
+## Me → Contacts — replacement proposal only
+
+No production endpoint was called or inferred from the page URL.
+
+| Method | Proposed endpoint | Purpose | Request / response | Proposed permission | Status |
+|---|---|---|---|---|---|
+| GET | `/api/v1/me/contacts` | Return the authenticated user's approved Contacts view fields. | No request body. Response schema, field allowlist, and redaction rules require approval. | `contacts:read:self` (PROPOSED; not verified) | PROPOSED replacement API only. |
+
+No write, upload, or delete endpoint is proposed. Original endpoints and
+request/response schemas remain **UNKNOWN**.

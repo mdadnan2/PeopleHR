@@ -5,6 +5,7 @@
 | Evidence ID | File | Content |
 |---|---|---|
 | `FYHBA-PER-001` | [FYHBA-PER-001.png](./FYHBA-PER-001.png) | Cropped to the Personal secondary-navigation link; no employee values are included. |
+| `FYHBA-CON-001` | [FYHBA-CON-001.png](./FYHBA-CON-001.png) | Cropped to the Contacts secondary-navigation tab; no contact values are included. |
 
 ## Restricted captures
 
@@ -13,3 +14,6 @@ The full-page Me → Personal screenshot `FYHBA-PER-003` is retained only at
 data, is git-ignored, and must not be copied, committed, or distributed.
 Other raw Playwright snapshots in that directory are subject to the same
 restriction. No Dashboard screenshot was captured.
+
+No full-page Contacts screenshot was committed because the live page contains
+private employee contact information.

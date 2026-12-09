@@ -57,3 +57,18 @@ relationships, persistence, or update model was observed.
 
 Prisma models are deferred until module discovery and shared entity rules are
 documented. Do not infer the original schema from the proposed concepts above.
+
+## Me → Contacts data concepts
+
+**OBSERVED UI concepts only:** current and permanent address fields; Work
+Phone, Mobile, Personal Mobile Number, and Personal Email; additional
+contact-form controls whose labels were not safely transcribed; and a
+Family / Emergency Contacts section. No values are recorded. The displayed
+sections do not establish data ownership, relationships, keys, or persistence.
+
+**PROPOSED replacement design, not the original schema:** an employee-owned
+`EmployeeContact` concept may represent separately permissioned contact
+details and relationship metadata. Confirm ownership, relationship categories,
+emergency designation, effective dating, retention, access, and audit
+requirements before defining fields or relationships. Do not create an
+emergency-contact relationship or cardinality from the section heading alone.

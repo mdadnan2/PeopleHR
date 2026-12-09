@@ -24,3 +24,15 @@ Priority is a proposed replacement-project priority, not an observed portal sett
 | PER-FR-004 | Replacement Personal controls should expose accessible names that correspond to their visible labels. | `FYHBA-PER-002` | INFERRED | P2 — the accessibility snapshot did not expose the Personal field controls. | Automated accessibility inspection finds an accessible name for each field/control matching its visible label or approved equivalent. | Accessible component design and validated field labels. | Is the snapshot omission caused by custom markup, hidden controls, or another accessibility-layer issue? |
 
 The requirements above do not establish original-system update behavior or validation rules.
+
+## Me → Contacts
+
+Priority is a proposed replacement-project priority, not an observed portal setting. Classification describes the source status; proposed replacement behavior remains separate from original-system facts.
+
+| Requirement ID | Requirement description | Source evidence ID | Classification | Priority and justification | Acceptance criteria | Dependencies | Open questions |
+|---|---|---|---|---|---|---|---|
+| CON-FR-001 | An authenticated Employee must be able to reach the Contacts view through Me → Contacts. | `FYHBA-CON-001`, `FYHBA-CON-002` | VERIFIED | P1 — core employee self-service navigation. | From the signed-in portal, selecting Me and then Contacts displays the Contacts view and marks Contacts active. | Authentication and employee navigation. | Does access guarantee the view is limited to the signed-in employee's own contact data? |
+| CON-FR-002 | The replacement Contacts view should represent the observed address, phone/email, and Family / Emergency Contacts categories without copying production values into documentation or test fixtures. | `FYHBA-CON-002` | OBSERVED | P1 — contact details are sensitive employee data. | A synthetic-data test confirms the documented visible labels and categories are represented; no live values are used. | Approved field ownership, privacy policy, and data model. | What are the labels and meanings of the additional controls whose text was withheld? |
+| CON-FR-003 | Replacement contact controls must expose accessible names and programmatic label associations for their visible field labels. | `FYHBA-CON-002` | INFERRED | P1 — no programmatic names were found for the inspected controls. | Automated accessibility inspection confirms each contact input has an accessible name and each visible field label is programmatically associated or has an approved equivalent. | Accessible component design and verified field labels. | What are the intended labels and keyboard interactions for each control? |
+
+These requirements do not verify original-system save, edit, add, or validation behavior.

@@ -9,7 +9,7 @@
 | Me — Documents | Identified; detailed documentation pending | Secondary section visible in Me navigation. |
 | Me — Personal | Documented | Employee-session inspection; see [module notes](./modules/employee-personal.md) and evidence IDs `FYHBA-PER-001`–`FYHBA-PER-003`. |
 | Me — Salary Details | Identified; detailed documentation pending | Secondary section visible in Me navigation. |
-| Me — Contacts | Identified; detailed documentation pending | Secondary section visible in Me navigation. |
+| Me — Contacts | Documented | Employee-session inspection; see [module notes](./modules/employee-contacts.md) and evidence IDs `FYHBA-CON-001`–`FYHBA-CON-002`. |
 | Me — Skills | Identified; detailed documentation pending | Secondary section visible in Me navigation. |
 | Me — Thanks | Identified; detailed documentation pending | Secondary section visible in Me navigation. |
 | Me — TDS Declaration | Identified; detailed documentation pending | Secondary section visible in Me navigation. |
@@ -48,3 +48,14 @@
 | PER-OBS-004 | FYHBA-OBSERVED | Asterisk markers are visible on First Name, Last Name, Job Role, Company, Location, Department, and Employment Type. Their validation/policy meaning is not verified. | `FYHBA-PER-002` |
 | PER-OBS-005 | FYHBA-OBSERVED | An Employee Photo file input and unlabeled icon links are present. Their effects are unknown and they were not activated. | `FYHBA-PER-002` |
 | PER-OBS-006 | UNKNOWN | Whether fields that appear editable can be saved, which role may update them, and what validation applies are not established. | `FYHBA-PER-002`; see `PER-UNK-*` in [open questions](./08-open-questions.md). |
+
+## Me → Contacts findings
+
+| Finding ID | Classification | Summary | Evidence |
+|---|---|---|---|
+| CON-OBS-001 | VERIFIED | An authenticated Employee session can navigate Me → Contacts; Contacts becomes the active secondary-navigation item while the URL remains `MyDetails.aspx`. | `FYHBA-CON-001`, `FYHBA-CON-002` |
+| CON-OBS-002 | OBSERVED | The Contacts panel visibly groups current/permanent address and phone/email fields, followed by a Family / Emergency Contacts section. Values are omitted. | `FYHBA-CON-002` |
+| CON-OBS-003 | OBSERVED | Thirteen visible form controls were inspected: nine text inputs and four textareas. Two address textareas are read-only in the DOM; all other visible controls are enabled and not read-only in the DOM. | `FYHBA-CON-002` |
+| CON-OBS-004 | OBSERVED | The page exposes two address-edit-style icon links, thirteen unlabeled `icntime` icon links, and an Add New link. No action was activated. | `FYHBA-CON-002` |
+| CON-OBS-005 | OBSERVED | No visible control had a programmatically associated label or an `aria-label`/`aria-labelledby` name in the inspected DOM. Keyboard and assistive-technology behavior were not tested. | `FYHBA-CON-002` |
+| CON-OBS-006 | UNKNOWN | The text of six additional field labels and the exact behavior of visible edit/add affordances were not established safely. | `FYHBA-CON-002`; see `CON-UNK-*` in [open questions](./08-open-questions.md). |

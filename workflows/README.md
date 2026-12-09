@@ -21,3 +21,21 @@ the production behavior and authorization rules are unknown.
 
 Other workflows remain pending. Only directly observed steps are represented
 as confirmed.
+
+## Me → Contacts — observed and verified read-only navigation
+
+```mermaid
+flowchart LR
+    A[Authenticated Employee session] --> B[Select Me]
+    B --> C[MyDetails page]
+    C --> D[Select Contacts]
+    D --> E[Contacts navigation becomes active]
+    E --> F[Read displayed Contacts structure]
+```
+
+**Evidence:** `FYHBA-CON-001` and `FYHBA-CON-002`. Navigation was exercised
+through the authorized UI; the Contacts panel and its structural metadata
+were read without recording values.
+
+**Not verified:** Any edit, save, add, delete, upload, relationship, or
+validation workflow. No control other than normal navigation was activated.
