@@ -239,3 +239,54 @@ for its restricted location and sanitized evidence references.
 | TAUTH-UNK-012 | UNKNOWN | What loading, empty, error, and accessibility states apply? The structural checks do not establish all such states. |
 | TAUTH-UNK-013 | UNKNOWN | What are the original Authorizations data ownership, database schema, API contracts, integrations, and retention rules? No database or API was inspected. |
 | TAUTH-UNK-014 | UNKNOWN | Are any additional Authorizations submodules available in other roles, states, or contexts? No further label appeared in the inspected Employee session. |
+
+## Top-level News
+
+| Question ID | Classification | Open question |
+|---|---|---|
+| TNEWS-UNK-001 | UNKNOWN | What content, if any, is present, and what is the purpose of the observed empty/placeholder marker? Its content was not inspected. |
+| TNEWS-UNK-002 | UNKNOWN | What are the purposes of the two list items and additional non-navigation link? Labels and destinations were not inspected. |
+| TNEWS-UNK-003 | UNKNOWN | Are News categories or secondary destinations available? None was verified from safe navigation structure. |
+| TNEWS-UNK-004 | UNKNOWN | What content and data scope may an Employee view, and what permissions apply to Manager, HR, and Administrator? |
+| TNEWS-UNK-005 | UNKNOWN | What publication, moderation, visibility, retention, and validation rules apply? |
+| TNEWS-UNK-006 | UNKNOWN | What loading, empty, error, and accessibility states apply? The marker meaning remains unknown. |
+| TNEWS-UNK-007 | UNKNOWN | What are the original News data ownership, schema, API contracts, integrations, and retention model? No database or API was inspected. |
+
+## Top-level Reports
+
+| Question ID | Classification | Open question |
+|---|---|---|
+| TREP-UNK-001 | UNKNOWN | What categories or hierarchy, if any, are represented by the two list-linked items? Their labels and destinations were not inspected. |
+| TREP-UNK-002 | UNKNOWN | What do the nine semantic article elements and their links represent? No article or report label was read. |
+| TREP-UNK-003 | UNKNOWN | What report results, fields, data scope, or employee-level information, if any, are available? No report was opened. |
+| TREP-UNK-004 | UNKNOWN | What are the purpose and effects of non-navigation links and any report controls? They were not activated. |
+| TREP-UNK-005 | UNKNOWN | What report access and data-scope permissions apply to Employee, Manager, HR, and Administrator? |
+| TREP-UNK-006 | UNKNOWN | What report eligibility, calculation, filtering, generation, export, and validation rules apply? |
+| TREP-UNK-007 | UNKNOWN | What loading, empty, error, and accessibility states apply to catalog and report results? |
+| TREP-UNK-008 | UNKNOWN | What are the original report data sources, schema, API contracts, integrations, and retention model? No database or API was inspected. |
+
+## Top-level Notifications
+
+| Question ID | Classification | Open question |
+|---|---|---|
+| TNOTIF-UNK-001 | UNKNOWN | What do the visible table rows, list items, and links represent? No message or record content was inspected. |
+| TNOTIF-UNK-002 | UNKNOWN | Are notification categories or secondary destinations available? None was verified from safe navigation structure. |
+| TNOTIF-UNK-003 | UNKNOWN | What messages, dates, read/unread state, or linked records are represented? Content was not inspected. |
+| TNOTIF-UNK-004 | UNKNOWN | What are the purpose and effects of the visible button and non-navigation links? No content-level control was activated. |
+| TNOTIF-UNK-005 | UNKNOWN | What notification access and data-scope permissions apply to Employee, Manager, HR, and Administrator? |
+| TNOTIF-UNK-006 | UNKNOWN | What delivery, ordering, read/unread, dismissal, deletion, retention, and validation rules apply? |
+| TNOTIF-UNK-007 | UNKNOWN | What loading, empty, error, and accessibility states apply? Structural checks do not establish them. |
+| TNOTIF-UNK-008 | UNKNOWN | What are the original notification data ownership, schema, API contracts, integrations, and retention model? No database or API was inspected. |
+
+## Top-level Org Chart
+
+| Question ID | Classification | Open question |
+|---|---|---|
+| TORG-UNK-001 | UNKNOWN | What hierarchy, reporting relationships, chart nodes, or employee data are represented? Chart content was not inspected. |
+| TORG-UNK-002 | UNKNOWN | What search, location, department, and job-role filter behavior and option scope apply? Controls were not activated. |
+| TORG-UNK-003 | UNKNOWN | What does Show future starters include, and what effective-date or visibility rules apply? |
+| TORG-UNK-004 | UNKNOWN | What are the purpose and effects of Clear Filters, Download PDF, Preview PDF, zoom, and unclassified input-type buttons? No control was activated. |
+| TORG-UNK-005 | UNKNOWN | What employee-data and chart permissions apply to Employee, Manager, HR, and Administrator? |
+| TORG-UNK-006 | UNKNOWN | What hierarchy, search, filtering, future-starter, orientation, export, and validation rules apply? |
+| TORG-UNK-007 | UNKNOWN | What loading, empty, error, and accessibility states apply? The chart contents and control behavior were not tested. |
+| TORG-UNK-008 | UNKNOWN | What are the original organization data ownership, schema, API contracts, integrations, and retention model? No database or API was inspected. |

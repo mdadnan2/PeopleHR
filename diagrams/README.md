@@ -104,3 +104,27 @@ task semantics or workflows.
 the verified primary-navigation path and its five visible submodules. It does
 not represent approval, attendance, timesheet, logbook, or expense
 workflows.
+
+## Top-level News
+
+[Top-level News diagram](./top-level-news.md) shows only the verified
+primary-navigation path. It does not represent news content, categories, or
+publication workflows.
+
+## Top-level Reports
+
+[Top-level Reports diagram](./top-level-reports.md) shows only the verified
+primary-navigation path. It does not represent report categories, execution,
+results, or workflows.
+
+## Top-level Notifications
+
+[Top-level Notifications diagram](./top-level-notifications.md) shows only
+the verified primary-navigation path. It does not represent notification
+messages, lifecycle, or actions.
+
+## Top-level Org Chart
+
+[Top-level Org Chart diagram](./top-level-org-chart.md) shows only the
+verified primary-navigation path. It does not represent chart nodes,
+employee relationships, or control workflows.

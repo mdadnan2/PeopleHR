@@ -115,7 +115,52 @@ behavior is inferred.
 | TAUTH-FR-001 | An authenticated Employee must be able to reach Top-level Authorizations through primary navigation. | `FYHBA-TAUTH-001`, `FYHBA-TAUTH-002` | VERIFIED | P1 — preserves observed Employee navigation. | Selecting the primary Authorizations item marks it active and reaches the observed Authorizations route. | Authentication and primary navigation. | What record content and data scope does the destination provide? |
 | TAUTH-FR-002 | An authenticated Employee must be able to select each of the five observed Authorizations submodules. | `FYHBA-TAUTH-002` | VERIFIED | P1 — preserves observed subnavigation. | Selecting Leave & Other Event, Timesheet, Timesheet - Week View, Logbook, or Expenses marks that item active. | Authentication and Top-level Authorizations navigation. | What does each submodule include or mean? |
 
-No request processing, approval, attendance, timesheet, logbook, or expense workflow requirement is established by this inspection.
+No request processing, approval, attendance, timesheet, logbook, or expense
+workflow requirement is established by this inspection.
+
+## Top-level News
+
+Only the verified primary-navigation requirement is recorded. The P1
+priority is a proposed replacement-project priority, not an observed portal
+setting. News content and content-level actions were not tested.
+
+| Requirement ID | Requirement description | Source evidence ID | Classification | Priority and justification | Acceptance criteria | Dependencies | Open questions |
+|---|---|---|---|---|---|---|---|
+| TNEWS-FR-001 | An authenticated Employee must be able to reach Top-level News through primary navigation. | `FYHBA-TNEWS-001`, `FYHBA-TNEWS-002` | VERIFIED | P1 — preserves observed Employee navigation only. | Selecting the primary News item marks it active and reaches the observed News route. | Authentication and primary navigation. | What page content, categories, and access scope are intended? |
+
+## Top-level Reports
+
+Priority is a proposed replacement-project priority, not an observed portal
+setting. Classification describes verified navigation only.
+
+| Requirement ID | Requirement description | Source evidence ID | Classification | Priority and justification | Acceptance criteria | Dependencies | Open questions |
+|---|---|---|---|---|---|---|---|
+| TREP-FR-001 | An authenticated Employee must be able to reach Top-level Reports through primary navigation. | `FYHBA-TREP-001`, `FYHBA-TREP-002` | VERIFIED | P1 — preserves observed Employee navigation only. | Selecting the primary Reports item marks it active and reaches the observed Reports route. | Authentication and primary navigation. | What do the catalog entries represent, and what access is authorized? |
+
+No report listing, execution, or result requirement is verified.
+
+## Top-level Notifications
+
+Priority is a proposed replacement-project priority, not an observed portal
+setting. Classification describes verified navigation only.
+
+| Requirement ID | Requirement description | Source evidence ID | Classification | Priority and justification | Acceptance criteria | Dependencies | Open questions |
+|---|---|---|---|---|---|---|---|
+| TNOTIF-FR-001 | An authenticated Employee must be able to reach Top-level Notifications through primary navigation. | `FYHBA-TNOTIF-001`, `FYHBA-TNOTIF-002` | VERIFIED | P1 — preserves observed Employee navigation only. | Selecting the primary Notifications item marks it active and reaches the observed Notifications route. | Authentication and primary navigation. | What notification content and actions, if any, are authorized? |
+
+No notification viewing, reading, dismissal, or deletion requirement is
+verified.
+
+## Top-level Org Chart
+
+Priority is a proposed replacement-project priority, not an observed portal
+setting. Classification describes verified navigation only.
+
+| Requirement ID | Requirement description | Source evidence ID | Classification | Priority and justification | Acceptance criteria | Dependencies | Open questions |
+|---|---|---|---|---|---|---|---|
+| TORG-FR-001 | An authenticated Employee must be able to reach Top-level Org Chart through primary navigation. | `FYHBA-TORG-001`, `FYHBA-TORG-002` | VERIFIED | P1 — preserves observed Employee navigation only. | Selecting the primary Org Chart item marks it active and reaches the observed Org Chart route. | Authentication and primary navigation. | What chart information and access scope are intended? |
+
+No search, filtering, hierarchy, or export requirement is verified.
 
 ## Top-level Planner
 

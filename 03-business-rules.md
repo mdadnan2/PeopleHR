@@ -128,3 +128,28 @@ expense, calculation, eligibility, or validation rule was verified. The
 visible subnavigation labels do not establish record status, date rules,
 approval routing, reimbursement, or any other business rule. These remain
 **UNKNOWN**.
+
+## Top-level News
+
+No News-specific publication, visibility, moderation, categorization,
+retention, or validation rule was verified. The page structure and primary
+navigation do not establish content behavior; these rules remain
+**UNKNOWN**.
+
+## Top-level Reports
+
+No report eligibility, data-scope, calculation, filtering, generation,
+export, or authorization rule was verified. Catalog structure does not
+establish report behavior; all such rules remain **UNKNOWN**.
+
+## Top-level Notifications
+
+No delivery, ordering, read/unread, dismissal, deletion, retention, or
+validation rule was verified. The table/list structure does not establish
+notification lifecycle behavior; all such rules remain **UNKNOWN**.
+
+## Top-level Org Chart
+
+No hierarchy, reporting, search, filter, future-starter, orientation, PDF,
+zoom, or validation rule was verified. Visible controls do not establish
+their effects; all such rules remain **UNKNOWN**.

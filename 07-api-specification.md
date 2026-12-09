@@ -135,3 +135,11 @@ No production endpoint was called or inferred from the page URL. The
 original Authorizations API, request/response contracts, permissions, and
 integrations remain **UNKNOWN**. The five visible submodules do not establish
 separate API operations. No replacement endpoint is proposed.
+
+## Top-level News, Reports, Notifications, and Org Chart — API boundary
+
+No production endpoint was called or inferred from the page URLs. Original
+endpoints, request/response contracts, data scopes, permissions, and
+integrations remain **UNKNOWN** for all four modules. The visible page
+structure and controls do not establish API operations. No replacement
+endpoint is proposed.

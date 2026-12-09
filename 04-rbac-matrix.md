@@ -183,3 +183,47 @@ scope. Manager, HR, and Administrator permissions remain **UNKNOWN**.
 Navigation visibility does not establish record access, data scope, or
 authorization for any action. Top-level Authorizations → Expenses is a
 separate destination from Me → Expenses.
+
+## Top-level News
+
+| Capability | Employee | Manager | HR | Administrator | Evidence |
+|---|---|---|---|---|---|
+| Navigate to Top-level News in the inspected session | VERIFIED for the available Employee account | UNKNOWN | UNKNOWN | UNKNOWN | `FYHBA-TNEWS-001`, `FYHBA-TNEWS-002` |
+| View News content or data scope | UNKNOWN; content was not inspected | UNKNOWN | UNKNOWN | UNKNOWN | `FYHBA-TNEWS-002` |
+| Publish, edit, moderate, or otherwise interact with content | UNKNOWN; no content-level action was activated | UNKNOWN | UNKNOWN | UNKNOWN | `FYHBA-TNEWS-002` |
+
+Navigation visibility does not establish News content access, data scope, or
+authorization for any action.
+
+## Top-level Reports
+
+| Capability | Employee | Manager | HR | Administrator | Evidence |
+|---|---|---|---|---|---|
+| Navigate to Top-level Reports in the inspected session | VERIFIED for the available Employee account | UNKNOWN | UNKNOWN | UNKNOWN | `FYHBA-TREP-001`, `FYHBA-TREP-002` |
+| View catalog entries, report results, or data scope | UNKNOWN; labels and results were not inspected | UNKNOWN | UNKNOWN | UNKNOWN | `FYHBA-TREP-002` |
+| Execute, export, or otherwise process reports | UNKNOWN; no report was opened or executed | UNKNOWN | UNKNOWN | UNKNOWN | `FYHBA-TREP-002` |
+
+Navigation visibility does not establish report or result access, data scope,
+or authorization for any action.
+
+## Top-level Notifications
+
+| Capability | Employee | Manager | HR | Administrator | Evidence |
+|---|---|---|---|---|---|
+| Navigate to Top-level Notifications in the inspected session | VERIFIED for the available Employee account | UNKNOWN | UNKNOWN | UNKNOWN | `FYHBA-TNOTIF-001`, `FYHBA-TNOTIF-002` |
+| View notification messages or linked records | UNKNOWN; content was not inspected | UNKNOWN | UNKNOWN | UNKNOWN | `FYHBA-TNOTIF-002` |
+| Mark read/unread, dismiss, delete, or otherwise process notifications | UNKNOWN; no content-level action was activated | UNKNOWN | UNKNOWN | UNKNOWN | `FYHBA-TNOTIF-002` |
+
+Navigation visibility does not establish notification access, data scope, or
+authorization for any action.
+
+## Top-level Org Chart
+
+| Capability | Employee | Manager | HR | Administrator | Evidence |
+|---|---|---|---|---|---|
+| Navigate to Top-level Org Chart in the inspected session | VERIFIED for the available Employee account | UNKNOWN | UNKNOWN | UNKNOWN | `FYHBA-TORG-001`, `FYHBA-TORG-002` |
+| View employee information or organization hierarchy | UNKNOWN; chart content was not inspected | UNKNOWN | UNKNOWN | UNKNOWN | `FYHBA-TORG-002` |
+| Search, filter, download, preview, or otherwise act on chart data | UNKNOWN; no chart control was activated | UNKNOWN | UNKNOWN | UNKNOWN | `FYHBA-TORG-002` |
+
+Navigation visibility does not establish employee-data access, chart scope,
+or authorization for any action.

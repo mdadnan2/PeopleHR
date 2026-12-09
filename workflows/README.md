@@ -277,3 +277,27 @@ timesheet, logbook, or expense action was activated.
 
 **Not verified:** Record contents, authorization rules, calculations,
 approval routing, and all operational workflows.
+
+## Top-level News — verified navigation only
+
+The [Top-level News module](../modules/top-level-news.md) documents the
+verified primary-navigation path only. No article, post, or content-level
+action was opened or activated.
+
+## Top-level Reports — verified navigation only
+
+The [Top-level Reports module](../modules/top-level-reports.md) documents
+the verified primary-navigation path and safe aggregate catalog structure.
+No report was opened, previewed, generated, or executed.
+
+## Top-level Notifications — verified navigation only
+
+The [Top-level Notifications module](../modules/top-level-notifications.md)
+documents the verified primary-navigation path and aggregate structure only.
+No notification message or record was opened or acted on.
+
+## Top-level Org Chart — verified navigation only
+
+The [Top-level Org Chart module](../modules/top-level-org-chart.md)
+documents the verified primary-navigation path and safe control-panel
+structure only. No chart node or employee information was inspected.

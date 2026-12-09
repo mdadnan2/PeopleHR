@@ -20,16 +20,16 @@ portal, to inform a separately proposed HRMS implementation.
 
 Dashboard, Me → Personal, Me → Contacts, Me → Skills, Me → Salary Details,
 Me → Planner, Me → Expenses, Me → Documents, Me → Thanks, Me → TDS
-Declaration, Me → Salary Loan, top-level Documents, top-level Thanks, and
-top-level Planner and top-level Tasks are documented from read-only
-inspection.
+Declaration, Me → Salary Loan, top-level Documents, Thanks, Planner, Tasks,
+Authorizations, News, Reports, Notifications, and Org Chart are documented
+from read-only inspection.
 Top-level Documents, Thanks, and Planner are separate from their respective
 Me subsections. Top-level Tasks is distinct from task-related references in
 Planner, Me, and Authorizations. The seven visible Tasks subnavigation
 destinations are documented structurally; their task semantics remain
 unknown. Top-level Authorizations and its five visible submodules are
 documented structurally; record content, permissions, and operational
-behavior remain unknown. Other modules are identified in
+behavior remain unknown. Remaining coverage is tracked in the
 [01-discovery-register.md](./01-discovery-register.md) and will be documented
 incrementally.
 
@@ -53,6 +53,10 @@ incrementally.
 - [Top-level Planner module](./modules/top-level-planner.md)
 - [Top-level Tasks module](./modules/top-level-tasks.md)
 - [Top-level Authorizations module](./modules/top-level-authorizations.md)
+- [Top-level News module](./modules/top-level-news.md)
+- [Top-level Reports module](./modules/top-level-reports.md)
+- [Top-level Notifications module](./modules/top-level-notifications.md)
+- [Top-level Org Chart module](./modules/top-level-org-chart.md)
 - [Me → Expenses module](./modules/employee-expenses.md)
 - [Me → Documents module](./modules/employee-documents.md)
 - [Top-level Documents module](./modules/top-level-documents.md)

@@ -3,7 +3,7 @@
 | Module | Discovery status | Evidence / notes |
 |---|---|---|
 | Dashboard | Documented | `OBSERVED`; see [module notes](./modules/dashboard.md) and [redacted snapshot transcription](./evidence/dashboard.snapshot.redacted.md). |
-| News | Identified; detailed documentation pending | Previously observed empty-state page. |
+| Top-level News | Documented | Employee-session inspection; see [module notes](./modules/top-level-news.md) and evidence IDs `FYHBA-TNEWS-001`–`FYHBA-TNEWS-002`. A broad empty/placeholder marker was observed but its purpose and the page's content state remain unknown. |
 | Me — Planner | Documented | Employee-session inspection; see [module notes](./modules/employee-planner.md) and evidence IDs `FYHBA-MPL-001`–`FYHBA-MPL-002`. Calendar cell contents were not transcribed. |
 | Me — Expenses | Documented | Employee-session inspection; see [module notes](./modules/employee-expenses.md) and evidence IDs `FYHBA-MEX-001`–`FYHBA-MEX-002`. Financial and personal content was not transcribed. |
 | Me — Documents | Documented | Employee-session inspection; see [module notes](./modules/employee-documents.md) and evidence IDs `FYHBA-MDO-001`–`FYHBA-MDO-002`. Document labels and contents were not inspected. |
@@ -19,9 +19,9 @@
 | Top-level Planner | Documented | Employee-session inspection; see [module notes](./modules/top-level-planner.md) and evidence IDs `FYHBA-TPLAN-001`–`FYHBA-TPLAN-002`. This primary-navigation destination is separate from Me → Planner. Calendar cell and event/task content was not inspected. |
 | Top-level Tasks | Documented | Employee-session inspection; see [module notes](./modules/top-level-tasks.md) and evidence IDs `FYHBA-TTASK-001`–`FYHBA-TTASK-002`. The prior register noted task categories and an empty list; these were not re-inspected or used as evidence here. This primary-navigation destination is distinct from task-related references in Planner, Me, and Authorizations. |
 | Top-level Authorizations | Documented | Employee-session inspection; see [module notes](./modules/top-level-authorizations.md) and evidence IDs `FYHBA-TAUTH-001`–`FYHBA-TAUTH-002`. Includes five verified subnavigation children: Leave & Other Event, Timesheet, Timesheet - Week View, Logbook, and Expenses. Top-level Authorizations → Expenses is distinct from Me → Expenses. |
-| Reports | Identified; detailed documentation pending | Previously observed report catalog. |
-| Notifications | Identified; detailed documentation pending | Previously observed notification page and filters. |
-| Org Chart | Identified; detailed documentation pending | Previously observed chart and filter controls. |
+| Top-level Reports | Documented | Employee-session inspection; see [module notes](./modules/top-level-reports.md) and evidence IDs `FYHBA-TREP-001`–`FYHBA-TREP-002`. Catalog structure only; report labels, results, and actions were not inspected. |
+| Top-level Notifications | Documented | Employee-session inspection; see [module notes](./modules/top-level-notifications.md) and evidence IDs `FYHBA-TNOTIF-001`–`FYHBA-TNOTIF-002`. Message and record content were not inspected. |
+| Top-level Org Chart | Documented | Employee-session inspection; see [module notes](./modules/top-level-org-chart.md) and evidence IDs `FYHBA-TORG-001`–`FYHBA-TORG-002`. Chart nodes and employee information were not inspected. |
 
 ## Dashboard findings
 
@@ -180,3 +180,31 @@
 | TAUTH-OBS-008 | OBSERVED | Live structural checks found Leave Type and Quick Filters as link-shaped controls in Leave & Other Event; Quick Filters also appeared in Timesheet, Logbook, and Expenses. An enabled unnamed button was present in Leave & Other Event and Timesheet; an enabled unnamed checkbox was present in Expenses. No control was activated. | `FYHBA-TAUTH-002` |
 | TAUTH-OBS-009 | OBSERVED | No visible loading/spinner marker, busy element, alert, status region, or progressbar was detected in the five inspected views. | `FYHBA-TAUTH-002` |
 | TAUTH-OBS-010 | OBSERVED | `FYHBA-TAUTH-001` is a reviewed navigation-only composite of the active Authorizations primary item and the subnavigation panel; no record content is visible. | `FYHBA-TAUTH-001` |
+
+## Top-level News findings
+
+| Finding ID | Classification | Summary | Evidence |
+|---|---|---|---|
+| TNEWS-OBS-001 | VERIFIED | An authenticated Employee session can navigate to Top-level News; the primary-navigation item becomes active. The page title is People and the route is `NewsFeed.aspx`. | `FYHBA-TNEWS-001`, `FYHBA-TNEWS-002` |
+| TNEWS-OBS-002 | OBSERVED | The view has one heading, 12 links, one list with two items, and two images. No section, form, button, table, input, select, or textarea was detected. A broad empty/placeholder marker was present, but its meaning and content state remain unknown. | `FYHBA-TNEWS-002` |
+
+## Top-level Reports findings
+
+| Finding ID | Classification | Summary | Evidence |
+|---|---|---|---|
+| TREP-OBS-001 | VERIFIED | An authenticated Employee session can navigate to Top-level Reports; the primary-navigation item becomes active. The page title is People and the route is `Report.aspx`. | `FYHBA-TREP-001`, `FYHBA-TREP-002` |
+| TREP-OBS-002 | OBSERVED | The view has one heading, one section, 30 links, one list with two items, 17 images, and nine visible semantic article elements. Report labels, article content, and link destinations were not inspected. | `FYHBA-TREP-002` |
+
+## Top-level Notifications findings
+
+| Finding ID | Classification | Summary | Evidence |
+|---|---|---|---|
+| TNOTIF-OBS-001 | VERIFIED | An authenticated Employee session can navigate to Top-level Notifications; the primary-navigation item becomes active. The page title is People and the route is `Notification.aspx`. | `FYHBA-TNOTIF-001`, `FYHBA-TNOTIF-002` |
+| TNOTIF-OBS-002 | OBSERVED | The view has one heading, one button, 13 links, one table with two visible row elements, one list with five items, and two images. Message and row/list contents were not inspected; these structural counts do not establish a notification count. | `FYHBA-TNOTIF-002` |
+
+## Top-level Org Chart findings
+
+| Finding ID | Classification | Summary | Evidence |
+|---|---|---|---|
+| TORG-OBS-001 | VERIFIED | An authenticated Employee session can navigate to Top-level Org Chart; the primary-navigation item becomes active. The page title is People and the route is `OrganisationChart.aspx`. | `FYHBA-TORG-001`, `FYHBA-TORG-002` |
+| TORG-OBS-002 | OBSERVED | A generic Organisation Chart heading, a chart-like region, and a related scrollable container were detected without inspecting chart contents. The safe control panel has one text input, three selects, one checkbox, five input-type buttons, and two native buttons. | `FYHBA-TORG-002` |

@@ -176,3 +176,10 @@ No Authorizations records, fields, relationships, or data ownership were
 established by the privacy-safe inspection. The original schema is
 **UNKNOWN**. The subnavigation labels do not establish separate entities or
 relationships, and no replacement schema is proposed.
+
+## Top-level News, Reports, Notifications, and Org Chart
+
+No records, field values, relationships, data ownership, persistence model,
+or original schema were established for these modules. Their structural
+elements do not establish database entities or fields. No replacement
+entities or attributes are proposed from the available evidence.

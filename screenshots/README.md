@@ -19,6 +19,10 @@
 | `FYHBA-TPLAN-001` | [FYHBA-TPLAN-001.png](./FYHBA-TPLAN-001.png) | Cropped to the active top-level primary-navigation Planner item only; no calendar or employee content is included. |
 | `FYHBA-TTASK-001` | [FYHBA-TTASK-001.png](./FYHBA-TTASK-001.png) | Cropped to the active top-level primary-navigation Tasks item only; no task or employee content is included. |
 | `FYHBA-TAUTH-001` | [FYHBA-TAUTH-001.png](./FYHBA-TAUTH-001.png) | Reviewed navigation-only composite of the active primary Authorizations item and the five visible subnavigation labels; no record content is included. |
+| `FYHBA-TNEWS-001` | [FYHBA-TNEWS-001.png](./FYHBA-TNEWS-001.png) | Cropped to the active primary-navigation News item only; no article or employee content is included. |
+| `FYHBA-TREP-001` | [FYHBA-TREP-001.png](./FYHBA-TREP-001.png) | Cropped to the active primary-navigation Reports item only; no report catalog content is included. |
+| `FYHBA-TNOTIF-001` | [FYHBA-TNOTIF-001.png](./FYHBA-TNOTIF-001.png) | Cropped to the active primary-navigation Notifications item only; no message content is included. |
+| `FYHBA-TORG-001` | [FYHBA-TORG-001.png](./FYHBA-TORG-001.png) | Cropped to the active primary-navigation Org Chart item only; no chart or employee content is included. |
 
 ## Restricted captures
 
