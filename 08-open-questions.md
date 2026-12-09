@@ -161,3 +161,16 @@ for its restricted location and sanitized evidence references.
 | SLOAN-UNK-006 | UNKNOWN | What eligibility, loan terms, interest, repayment, deduction, required-document, or validation rules apply? None were established by safe inspection. |
 | SLOAN-UNK-007 | UNKNOWN | What loading, empty, error, and accessibility states apply? Content text and control labels were not inspected. |
 | SLOAN-UNK-008 | UNKNOWN | What are the original Salary Loan data ownership, database schema, API contracts, and integrations? No database or API was inspected. |
+
+## Top-level Documents
+
+| Question ID | Classification | Open question |
+|---|---|---|
+| TDOC-UNK-001 | UNKNOWN | What safe, generic headings and content structure are intended for this destination? Heading text and content-bearing elements were not inspected. |
+| TDOC-UNK-002 | UNKNOWN | What document information, if any, does top-level Documents present, and how is it organized? No rows or cards were inspected. |
+| TDOC-UNK-003 | UNKNOWN | Which visible controls and links relate to documents, and what are their purposes? No content labels or document links were inspected or activated. |
+| TDOC-UNK-004 | UNKNOWN | What document information may the Employee session view, and what are the Manager, HR, and Administrator permissions and data scopes? |
+| TDOC-UNK-005 | UNKNOWN | What upload, download, preview, print, export, sharing, or other document workflows and authorization requirements exist? No document action was activated. |
+| TDOC-UNK-006 | UNKNOWN | What document types, categories, formats, access, retention, deletion, or validation rules apply? None were established safely. |
+| TDOC-UNK-007 | UNKNOWN | What loading, empty, error, and accessibility states apply? Content text and control labels were not inspected. |
+| TDOC-UNK-008 | UNKNOWN | What are the original top-level Documents data ownership, database schema, API contracts, storage design, and integrations? No database or API was inspected. |

@@ -89,3 +89,9 @@ inspected.
 No loan-domain or validation business rule was confirmed. Loan eligibility,
 terms, interest, repayment, salary deductions, required documents, and
 validation remain **UNKNOWN**. No loan or financial values were inspected.
+
+## Top-level Documents
+
+No document-domain or validation business rule was confirmed. Document
+types, categories, access, sharing, approval, retention, and deletion rules
+remain **UNKNOWN**. No document content or metadata was inspected.

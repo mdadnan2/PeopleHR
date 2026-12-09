@@ -182,3 +182,21 @@ was opened; no financial or data-changing control was activated.
 
 **Not verified:** Any loan application, approval, disbursement, repayment,
 deduction, document, or other financial workflow.
+
+## Top-level Documents — verified read-only navigation
+
+```mermaid
+flowchart LR
+    A[Authenticated Employee session] --> B[Top-level primary navigation]
+    B --> C[Select Documents]
+    C --> D[Top-level Documents becomes active]
+```
+
+**Evidence:** `FYHBA-TDOC-001` and `FYHBA-TDOC-002`. The primary-navigation
+Documents item was selected. Me → Documents is a separate destination and
+was not selected during this inspection. No document or attachment was
+opened, and no document action was activated.
+
+**Not verified:** Any document content, metadata, access scope, upload,
+download, preview, print, export, sharing, approval, retention, or storage
+workflow.

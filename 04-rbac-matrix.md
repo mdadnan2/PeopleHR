@@ -118,3 +118,15 @@ scope, or authorization for any declaration or proof action.
 
 Navigation visibility does not establish access to loan information, data
 scope, or authorization for any financial or document action.
+
+## Top-level Documents
+
+| Capability | Employee | Manager | HR | Administrator | Evidence |
+|---|---|---|---|---|---|
+| Navigate to top-level Documents in the inspected session | VERIFIED for the available Employee account | UNKNOWN | UNKNOWN | UNKNOWN | `FYHBA-TDOC-001`, `FYHBA-TDOC-002` |
+| View documents or document metadata | UNKNOWN; no document rows, cards, or metadata were inspected | UNKNOWN | UNKNOWN | UNKNOWN | `FYHBA-TDOC-002` |
+| Upload, download, preview, print, export, or share documents | UNKNOWN; no document action was attempted | UNKNOWN | UNKNOWN | UNKNOWN | `FYHBA-TDOC-002` |
+
+Top-level navigation visibility does not establish document access, data
+scope, or authorization for any document action. Me → Documents is a separate
+navigation destination.

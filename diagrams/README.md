@@ -71,3 +71,9 @@ tax, or payroll workflow is inferred.
 [Employee Salary Loan diagram](./employee-salary-loan.md) shows only the
 verified Me → Salary Loan navigation path. Loan records, financial
 information, documents, and workflows are not inferred.
+
+## Top-level Documents
+
+[Top-level Documents diagram](./top-level-documents.md) shows only the
+verified primary-navigation path. It is separate from Me → Documents;
+document content, metadata, storage, and workflows are not inferred.

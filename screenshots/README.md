@@ -14,6 +14,7 @@
 | `FYHBA-MTH-001` | [FYHBA-MTH-001.png](./FYHBA-MTH-001.png) | Cropped to the Me secondary-navigation Thanks link only; no appreciation or employee content is included. |
 | `FYHBA-TDS-001` | [FYHBA-TDS-001.png](./FYHBA-TDS-001.png) | Cropped to the active Me secondary-navigation TDS Declaration link only; no declaration content is included. |
 | `FYHBA-SLOAN-001` | [FYHBA-SLOAN-001.png](./FYHBA-SLOAN-001.png) | Cropped to the active Me secondary-navigation Salary Loan link only; no loan content is included. |
+| `FYHBA-TDOC-001` | [FYHBA-TDOC-001.png](./FYHBA-TDOC-001.png) | Cropped to the active top-level primary-navigation Documents link only; no document content is included. |
 
 ## Restricted captures
 

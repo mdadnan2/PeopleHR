@@ -123,3 +123,13 @@ Priority is a proposed replacement-project priority, not an observed portal sett
 | SLOAN-FR-001 | An authenticated Employee must be able to reach the Salary Loan subsection through Me navigation. | `FYHBA-SLOAN-001`, `FYHBA-SLOAN-002` | VERIFIED | P1 — preserves observed Employee navigation. | Selecting the Me secondary-navigation Salary Loan item marks it active while the URL remains `MyDetails.aspx`. | Authentication and employee navigation. | What content and access scope does this view provide? |
 
 No loan application, approval, repayment, deduction, or other operational workflow requirement is established by this inspection.
+
+## Top-level Documents
+
+Priority is a proposed replacement-project priority, not an observed portal setting. Classification describes the source status; no document behavior is inferred.
+
+| Requirement ID | Requirement description | Source evidence ID | Classification | Priority and justification | Acceptance criteria | Dependencies | Open questions |
+|---|---|---|---|---|---|---|---|
+| TDOC-FR-001 | An authenticated Employee must be able to reach the top-level Documents destination through primary navigation. | `FYHBA-TDOC-001`, `FYHBA-TDOC-002` | VERIFIED | P1 — preserves observed Employee navigation. | Selecting the top-level primary-navigation Documents item marks it active; Me → Documents remains a separate destination. | Authentication and primary navigation. | What content and access scope does this destination provide? |
+
+No document access, upload, download, preview, print, export, sharing, or other operational workflow requirement is established by this inspection.

@@ -98,3 +98,10 @@ No production endpoint was called or inferred from the page URL. The original
 Me → Salary Loan API, request/response contracts, and permissions remain
 **UNKNOWN**. No replacement endpoint is proposed because loan data, ownership,
 and authorization requirements were not established safely.
+
+## Top-level Documents — API boundary
+
+No production endpoint was called or inferred from the page URL. The original
+top-level Documents API, request/response contracts, and permissions remain
+**UNKNOWN**. No replacement endpoint is proposed because document data,
+ownership, and authorization requirements were not established safely.
