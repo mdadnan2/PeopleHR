@@ -8,7 +8,7 @@
 | Me — Expenses | Identified; detailed documentation pending | Secondary section visible in Me navigation. |
 | Me — Documents | Identified; detailed documentation pending | Secondary section visible in Me navigation. |
 | Me — Personal | Documented | Employee-session inspection; see [module notes](./modules/employee-personal.md) and evidence IDs `FYHBA-PER-001`–`FYHBA-PER-003`. |
-| Me — Salary Details | Identified; detailed documentation pending | Secondary section visible in Me navigation. |
+| Me — Salary Details | Documented | Employee-session inspection; see [module notes](./modules/employee-salary-details.md) and evidence IDs `FYHBA-SAL-001`–`FYHBA-SAL-002`. Detailed financial content intentionally not transcribed. |
 | Me — Contacts | Documented | Employee-session inspection; see [module notes](./modules/employee-contacts.md) and evidence IDs `FYHBA-CON-001`–`FYHBA-CON-002`. |
 | Me — Skills | Documented | Employee-session inspection; see [module notes](./modules/employee-skills.md) and evidence IDs `FYHBA-SKL-001`–`FYHBA-SKL-002`. |
 | Me — Thanks | Identified; detailed documentation pending | Secondary section visible in Me navigation. |
@@ -70,3 +70,13 @@
 | SKL-OBS-004 | OBSERVED | A Select link and two unlabeled icon links are visible. No control was activated. | `FYHBA-SKL-002` |
 | SKL-OBS-005 | OBSERVED | The three visible text inputs have no associated labels or `aria-label`/`aria-labelledby` names in the inspected DOM. | `FYHBA-SKL-002` |
 | SKL-OBS-006 | UNKNOWN | Skill categories, proficiency/rating labels, record layout, and control purposes were not established without inspecting individual skill values or activating controls. | `FYHBA-SKL-002`; see `SKL-UNK-*` in [open questions](./08-open-questions.md). |
+
+## Me → Salary Details findings
+
+| Finding ID | Classification | Summary | Evidence |
+|---|---|---|---|
+| SAL-OBS-001 | VERIFIED | An authenticated Employee session can navigate Me → Salary Details; the navigation item becomes current while the URL remains `MyDetails.aspx`. | `FYHBA-SAL-001`, `FYHBA-SAL-002` |
+| SAL-OBS-002 | OBSERVED | The page title is People. A value-filtered structural inspection found three visible headings, one form, four visible text inputs, and no native table rows; heading text and input values were not read or recorded. | `FYHBA-SAL-002` |
+| SAL-OBS-003 | OBSERVED | Four visible text inputs were enabled, not read-only, and not natively required; none had an associated label, `aria-label`, `aria-labelledby`, or title. | `FYHBA-SAL-002` |
+| SAL-OBS-004 | OBSERVED | Twenty-seven visible links and no visible native buttons, selects, or textareas were counted. Only the Salary Details navigation label was transcribed; other link labels were withheld and no action was activated. | `FYHBA-SAL-002` |
+| SAL-OBS-005 | UNKNOWN | Salary-specific sections, field labels, payroll documents, payment/tax details, and any calculations were not established safely. | `FYHBA-SAL-002`; see `SAL-UNK-*` in [open questions](./08-open-questions.md). |

@@ -58,3 +58,22 @@ was not opened.
 
 **Not verified:** Any skill data change, add/edit/delete, save, proficiency,
 or validation workflow. No action other than normal navigation was activated.
+
+## Me → Salary Details — verified read-only navigation
+
+```mermaid
+flowchart LR
+    A[Authenticated Employee session] --> B[Select Me]
+    B --> C[MyDetails page]
+    C --> D[Select Salary Details]
+    D --> E[Salary Details navigation becomes current]
+    E --> F[Inspect value-free structural metadata only]
+```
+
+**Evidence:** `FYHBA-SAL-001` and `FYHBA-SAL-002`. Navigation was exercised
+through the authorized UI. The URL remained `MyDetails.aspx`; sensitive
+headings, values, and unapproved link labels were not transcribed.
+
+**Not verified:** Any salary calculation, payroll-document access, edit,
+tax/declaration, save, validation, or approval workflow. No financial action
+or content link was activated.

@@ -48,3 +48,9 @@ No Skills-domain or validation business rule was confirmed. The Personal
 Skills/Team Skills tabs and visible control states are UI observations only.
 Skill categories, proficiency calculations, requiredness, rating rules,
 validation, approval, and save behavior remain **UNKNOWN**.
+
+## Me → Salary Details
+
+No salary, payroll, tax, payment, calculation, requiredness, validation,
+approval, or retention business rule was confirmed. The Salary Details
+navigation state and sanitized DOM control metadata are UI observations only.

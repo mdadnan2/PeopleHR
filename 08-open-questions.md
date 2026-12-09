@@ -67,3 +67,16 @@ for its restricted location and sanitized evidence references.
 | SKL-UNK-006 | UNKNOWN | What accessible names and keyboard interactions are intended for the three visible text inputs and icon links? Keyboard behavior was not tested. |
 | SKL-UNK-007 | UNKNOWN | What loading, empty, validation, and error states appear when Skills data is unavailable? No state could be safely established from the inspected view. |
 | SKL-UNK-008 | UNKNOWN | What are the original Skills data model, ownership, retention rules, and API contracts? No database or API was inspected. |
+
+## Me → Salary Details
+
+| Question ID | Classification | Open question |
+|---|---|---|
+| SAL-UNK-001 | UNKNOWN | Which Salary Details fields and sections are present, and which employee/role may view each? Their labels and values were withheld from transcription. |
+| SAL-UNK-002 | UNKNOWN | What are the intended names, purposes, and accessible labels for the four visible text inputs? Their values were not read. |
+| SAL-UNK-003 | UNKNOWN | Are payroll documents or payslips available from this view, and what are their access, retention, and audit rules? Link labels were not safely transcribed and no link was activated. |
+| SAL-UNK-004 | UNKNOWN | Which controls, if any, edit salary, payment, bank, tax, or declaration data, and what authorization applies? No control was activated. |
+| SAL-UNK-005 | UNKNOWN | What payroll periods, salary calculations, component rules, or effective-date rules apply? No values or calculations were inspected. |
+| SAL-UNK-006 | UNKNOWN | What tax or declaration workflows, validation, and approval processes exist? They were not tested. |
+| SAL-UNK-007 | UNKNOWN | What are the financial-data ownership, retention, history, and audit requirements? |
+| SAL-UNK-008 | UNKNOWN | What are the original Salary Details database schema and API contracts? No database or API was inspected. |

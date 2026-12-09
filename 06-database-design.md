@@ -85,3 +85,14 @@ attributes, categories, proficiency/experience measures, source, history,
 visibility, and audit requirements only after stakeholder and authorization
 decisions. Do not infer the original schema or Team Skills data scope from the
 visible tab.
+
+## Me → Salary Details data concepts
+
+**OBSERVED UI concept only:** a Salary Details navigation destination was
+opened. No salary-specific field labels, values, relationships, or data
+ownership were safely established. The original schema remains **UNKNOWN**.
+
+No replacement entity or attributes are proposed from this limited evidence.
+Any future compensation/payroll model must be explicitly **PROPOSED** and
+requires approved field definitions, ownership, access, retention, history,
+and audit requirements.

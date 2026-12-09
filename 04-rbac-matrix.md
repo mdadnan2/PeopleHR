@@ -40,3 +40,15 @@ successful behavior for any role.
 
 Visibility of the Team Skills tab does not establish access to other
 employees' skill records or permissions for any role.
+
+## Me → Salary Details
+
+| Capability | Employee | Manager | HR | Administrator | Evidence |
+|---|---|---|---|---|---|
+| Open Me → Salary Details in the inspected session | VERIFIED for the available Employee account | UNKNOWN | UNKNOWN | UNKNOWN | `FYHBA-SAL-001`, `FYHBA-SAL-002` |
+| View particular salary, payroll, tax, or payment fields | UNKNOWN; content values and field labels were not transcribed | UNKNOWN | UNKNOWN | UNKNOWN | `FYHBA-SAL-002` |
+| Open or download payroll documents | UNKNOWN; link labels were withheld and no link was activated | UNKNOWN | UNKNOWN | UNKNOWN | `FYHBA-SAL-002` |
+| Edit or submit financial information | UNKNOWN; no control was activated | UNKNOWN | UNKNOWN | UNKNOWN | `FYHBA-SAL-002` |
+
+Page access in this Employee session does not establish field-level access or
+authorization for any financial action.

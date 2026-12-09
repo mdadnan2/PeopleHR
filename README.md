@@ -18,8 +18,8 @@ portal, to inform a separately proposed HRMS implementation.
 
 ## Progress
 
-Dashboard, Me → Personal, Me → Contacts, and Me → Skills are documented from
-read-only inspection. Other modules are identified in
+Dashboard, Me → Personal, Me → Contacts, Me → Skills, and Me → Salary Details
+are documented from read-only inspection. Other modules are identified in
 [01-discovery-register.md](./01-discovery-register.md) and will be documented
 incrementally.
 
@@ -38,4 +38,5 @@ incrementally.
 - [Me → Personal module](./modules/employee-personal.md)
 - [Me → Contacts module](./modules/employee-contacts.md)
 - [Me → Skills module](./modules/employee-skills.md)
+- [Me → Salary Details module](./modules/employee-salary-details.md)
 - [Evidence register](./evidence/evidence-register.md)

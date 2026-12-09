@@ -48,3 +48,14 @@ Priority is a proposed replacement-project priority, not an observed portal sett
 | SKL-FR-003 | Replacement Skills controls must expose accessible names and programmatic label associations. | `FYHBA-SKL-002` | INFERRED | P2 — none of the three visible text inputs had a programmatic name. | Automated accessibility inspection confirms each Skills input and action has an accessible name and each visible field label is associated or has an approved equivalent. | Accessible component design and verified field labels. | What are the intended names and keyboard interactions for each control? |
 
 These requirements do not verify original-system skill editing, proficiency rules, or validation.
+
+## Me → Salary Details
+
+Priority is a proposed replacement-project priority, not an observed portal setting. Classification describes the source status; replacement safeguards remain proposals.
+
+| Requirement ID | Requirement description | Source evidence ID | Classification | Priority and justification | Acceptance criteria | Dependencies | Open questions |
+|---|---|---|---|---|---|---|---|
+| SAL-FR-001 | An authenticated Employee must be able to reach the Salary Details view through Me → Salary Details. | `FYHBA-SAL-001`, `FYHBA-SAL-002` | VERIFIED | P1 — preserves observed employee navigation. | From the signed-in portal, selecting Me and then Salary Details displays the module with Salary Details current. | Authentication and employee navigation. | Does page access establish any permission to view individual financial fields? |
+| SAL-FR-002 | PROPOSED replacement safeguard: Do not expose salary, payroll, tax, or payment data until field-level visibility and role authorization are explicitly approved. | `FYHBA-SAL-002` | INFERRED | P1 — financial and employment data is highly sensitive. | Given an approved field/role access matrix, tests confirm unauthorized roles and requests receive no protected fields; no unapproved field is returned. | Approved data inventory, privacy policy, and RBAC decisions. | Which data categories and roles are authorized? |
+
+These requirements do not establish original-system salary visibility, editing, document access, or validation behavior.

@@ -46,3 +46,13 @@ No production endpoint was called or inferred from the page URL.
 
 No write endpoint is proposed. Original Skills endpoints and request/response
 schemas remain **UNKNOWN**.
+
+## Me → Salary Details — replacement boundary
+
+No production endpoint was called or inferred from the page URL. The original
+Salary Details API and response schema remain **UNKNOWN**.
+
+No replacement endpoint is proposed yet because safe inspection did not
+establish field names, response scope, or authorization. Any future API must
+be explicitly **PROPOSED** and wait for approved field-level privacy and
+RBAC requirements. No financial write endpoint is specified.

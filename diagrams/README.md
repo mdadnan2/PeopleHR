@@ -29,3 +29,9 @@ relationship model or an add/edit workflow.
 [Employee Skills diagrams](./employee-skills.md) shows the verified
 navigation and observed Skills navigation hierarchy. It does not represent
 skill values, original data relationships, or an edit workflow.
+
+## Me → Salary Details
+
+[Employee Salary Details diagrams](./employee-salary-details.md) shows only
+the verified navigation path. Financial sections and data relationships were
+not safely established and are not diagrammed.

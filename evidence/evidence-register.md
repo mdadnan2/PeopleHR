@@ -13,6 +13,8 @@ reproduced in shareable evidence.
 | `FYHBA-CON-002` | Me → Contacts content | Sanitized Playwright DOM inspection/transcription | [FYHBA-CON-002-contacts-dom.redacted.md](./FYHBA-CON-002-contacts-dom.redacted.md) | Value-free transcription of visible structure, recognized labels, control metadata, and limitations. | Contact names, values, and label text that could identify a person are omitted; not a raw browser snapshot. | [Contacts module](../modules/employee-contacts.md), [requirements](../02-functional-requirements.md), [RBAC](../04-rbac-matrix.md). |
 | `FYHBA-SKL-001` | Me → Skills navigation | Playwright element screenshot | [FYHBA-SKL-001.png](../screenshots/FYHBA-SKL-001.png) | Screenshot cropped to the active Skills secondary-navigation tab; no employee or skill values visible. | Sanitized by capture scope. | [Skills module](../modules/employee-skills.md), [discovery register](../01-discovery-register.md). |
 | `FYHBA-SKL-002` | Me → Skills / Personal Skills | Sanitized Playwright DOM inspection/transcription | [FYHBA-SKL-002-skills-dom.redacted.md](./FYHBA-SKL-002-skills-dom.redacted.md) | Value-free structure, navigation, control metadata, and inspection limitations. | Employee identifiers and individual skill values omitted; not a raw browser snapshot. | [Skills module](../modules/employee-skills.md), [requirements](../02-functional-requirements.md), [RBAC](../04-rbac-matrix.md). |
+| `FYHBA-SAL-001` | Me → Salary Details navigation | Playwright element screenshot | [FYHBA-SAL-001.png](../screenshots/FYHBA-SAL-001.png) | Screenshot cropped to the Salary Details navigation tab only. | Sanitized by capture scope; no financial or employee values visible. | [Salary Details module](../modules/employee-salary-details.md), [discovery register](../01-discovery-register.md). |
+| `FYHBA-SAL-002` | Me → Salary Details content | Sanitized Playwright DOM inspection/transcription | [FYHBA-SAL-002-salary-details-dom.redacted.md](./FYHBA-SAL-002-salary-details-dom.redacted.md) | Value-free structure and control metadata; sensitive headings, values, and unapproved link labels omitted. | Sanitized transcription only; no raw DOM or financial values included. | [Salary Details module](../modules/employee-salary-details.md), [requirements](../02-functional-requirements.md), [RBAC](../04-rbac-matrix.md). |
 
 ## Capture context
 
@@ -32,3 +34,7 @@ reproduced in shareable evidence.
 - **Skills capture:** `FYHBA-SKL-001` is cropped to the Skills navigation
   tab. Raw browser snapshots remain private under `.playwright-mcp/`; only
   the sanitized transcription `FYHBA-SKL-002` is shareable.
+- **Salary Details capture:** `FYHBA-SAL-001` is cropped to the navigation
+  tab. `FYHBA-SAL-002` records structural metadata only; headings and other
+  link labels that could contain financial or personal data were omitted.
+  Raw browser snapshots remain private under `.playwright-mcp/`.
